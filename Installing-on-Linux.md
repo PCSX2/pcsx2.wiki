@@ -1,0 +1,195 @@
+NOTE: Only 32-bit architectures are supported, or distributions that allow the installation of 32-bit packages under a 64-bit architecture.
+
+## Index
+1. [Introduction](#introduction)
+2. [CMake Build System](#cmake-build-system)
+4. [Ubuntu PPA](#ubuntu-ppa)
+5. [Arch Linux](#arch-linux)
+
+## Introduction
+
+This is intended to give you an idea of how to compile PCSX2 from git in Linux. Some of the steps may be different on some versions of Linux, and this is not generally supported by the PCSX2 team. If you have issues following this guide, I'd recommend going through this thread for help: http://forums.pcsx2.net/Thread-Linux-Compile-Guide-and-Support
+
+## CMake Build System
+
+### Debian/Ubuntu build dependencies
+
+#### Build system
+`gcc-4.5`, `gcc-4.5-multilib`, `g++-4.5`, `g++-4.5-multilib`, `cmake`
+ 
+#### 32-bit libraries on x86
+`libaio-dev:i386`, `libasound2-dev:i386`, `libbz2-dev:i386`, `libcg:i386`, `libcggl:i386`, `libegl1-mesa-dev:i386`, `libgl1-mesa-dev:i386`, `libglew-dev:i386`, `libglu1-mesa-dev:i386`, `libgtk2.0-dev:i386`, `libjpeg-dev:i386`, `libsdl1.2-dev:i386`, `libsoundtouch-dev:i386`, `libsparsehash-dev`, `libwxbase2.8-dev:i386`, `libwxgtk2.8-dev:i386`, `libx11-dev:i386`, `nvidia-cg-dev:i386`, `nvidia-cg-toolkit`, `portaudio19-dev:i386`, `zlib1g-dev:i386`
+
+### Arch Linux build dependencies
+
+Some of the required packages to build PCSX2 are available only in the [AUR](https://aur.archlinux.org), so the use of an [AUR helper](https://wiki.archlinux.org/index.php/AUR_Helpers) (ex: yaourt) is highly advised!
+
+#### Build system
+`gcc`, `gcc-multilib`, `cmake` 
+    
+#### 32-bit libraries on x86
+`alsa-lib`, `bzip2`, `glew`, `wxgtk`, `libjpeg`, `portaudio`, `sdl`, `google-sparsehash`, `nvidia-cg-toolkit`
+
+#### 32-bit libraries on x86_64
+Add or uncomment the following lines in `/etc/pacman.conf`:
+```
+[Multilib]
+Include = /etc/pacman.d/mirrorlist
+```
+Refresh package list:
+```
+pacman -Sy
+```
+
+`lib32-alsa-lib`, `lib32-bzip2`, `lib32-libjpeg`, `lib32-glew`, `lib32-nvidia-cg-toolkit`, `lib32-portaudio`, `lib32-sdl`, `lib32-wxgtk`
+
+### Using CMake
+
+#### Basic mode: straightforward compilation
+Run the `build.sh` script.
+You can view the available options with `build.sh -help`
+
+#### Expert mode: CMake build parameters
+Basic parameters:
+- Use Release/Devel/Debug : `-DCMAKE_BUILD_TYPE=Release|Devel|Debug`
+  - `Release`: Best in speed, but provides little or no debug/crash info.
+  - `Devel`: Adds detailed trace logging abilities, but still lacks debug/crash info.
+  - `Debug`: No compiler optimizations. Very good for debug/crash info but also very slooowww. 
+- Enable/disable the stipping : `-DCMAKE_BUILD_STRIP=TRUE|FALSE`
+  - `TRUE`: Remove debugging information.
+  - `FALSE`: Keep symbols. Better for debug. (recommended since it should not have any impact on speed) 
+
+Expert parameters (not supported, the best is to use the default options):
+- Tune C flags : `-DUSER_CMAKE_C_FLAGS:STRING="cflags"`
+- Tune C++ flags : `-DUSER_CMAKE_CXX_FLAGS:STRING="cxxflags"`
+- Tune linker flags : `-DUSER_CMAKE_LD_FLAGS:STRING="ldflags"`
+- Use GLSL (experimental) for shading instead of nvidia cg (zzogl only) : `-DGLSL_API=TRUE`
+- Use EGL (experimental) to replace GLX (zzogl only) : `-DEGL_API=TRUE`
+- Update po (translation file) : `-DCMAKE_BUILD_PO=TRUE`
+- Follow XDG standard : `-DXDG_STD=TRUE`
+
+Expert options for package creation
+- Enable package mode : `-DPACKAGE_MODE=TRUE`
+- Plugin install path in package mode : `-DPLUGIN_DIR="/usr/lib/pcsx2"`
+- GameDB install path in package mode : `-DGAMEINDEX_DIR="/usr/share/games/pcsx2"`
+- GLSL shader install directory : `-DGLSL_SHADER_DIR="/usr/share/games/pcsx2"`
+
+### Running CMake to generate the makefile:
+
+It is advised to use a build method that places build files outside the PCSX2 sources directory, as it makes it easier to delete all CMake build files:
+```
+mkdir build && cd build
+cmake .. <other options>
+```
+
+#### Do the compilation:
+```
+make 
+```
+
+#### Install files:
+```
+make install 
+```
+
+### Reporting Cmake bugs
+
+Not all distributions and configurations were tested. In case you encounter a CMake bug that is really a CMake issue, you can report it. Please provide the following information:
+
+1. Linux distribution, the current kernel version, and architecture (32-bit or 64-bit)
+2. The CMake commands. For example: `cmake CMakeLists.txt`
+3. **All** of CMake's output. Something like this is good:
+
+```
+-- The C compiler identification is GNU
+-- The CXX compiler identification is GNU
+-- Check for working C compiler: /usr/bin/gcc
+-- Check for working C compiler: /usr/bin/gcc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Found GTK2_GTK: /usr/lib/libgtk-x11-2.0.so
+-- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so
+-- Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- Found X11: /usr/lib/libX11.so
+-- Found ALSA: /usr/lib/libasound.so
+-- Found BZip2: /usr/lib/libbz2.so
+-- Looking for BZ2_bzCompressInit in /usr/lib/libbz2.so
+-- Looking for BZ2_bzCompressInit in /usr/lib/libbz2.so - found
+-- Looking for include files CMAKE_HAVE_PTHREAD_H
+-- Looking for include files CMAKE_HAVE_PTHREAD_H - found
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE
+-- Found wxWidgets: TRUE
+-- Found ZLIB: /usr/lib/libz.so
+-- Found Cg: /usr/lib/libCg.so;/usr/lib/libCgGL.so
+-- Found PortAudio: /usr/lib/libportaudio.so
+-- Found SoundTouch: /usr/lib/libSoundTouch.so
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/playstation/emulateur/package/pcsx2.snapshot-4810
+```
+
+## Ubuntu PPA
+
+With multiarch functionality, you can install a 32-bit PPA on a 64-bit Ubuntu. You need at least Ubuntu 12.04 (Precise) to do this.
+
+#### Add the PCSX2 PPA to your software sources
+
+In a terminal, type:  
+```
+sudo add-apt-repository ppa:gregory-hainaut/pcsx2.official.ppa
+sudo apt-get update
+```
+
+#### Install the package on your system
+ 
+```
+sudo apt-get install pcsx2
+```
+
+## Arch Linux
+NOTE: for 64-bit architectures, multilib must be enabled in order to install PCSX2. 
+
+### PCSX2 Stable
+
+Open a terminal, and type: 
+```
+sudo pacman -S pcsx2
+```
+
+### PCSX2 Unstable
+Add or uncomment the following lines in `/etc/pacman.conf`:
+```
+[Multilib]
+Include = /etc/pacman.d/mirrorlist
+```
+Refresh package list:
+```
+pacman -Sy
+```
+
+Download the tarball from the [AUR package page](https://aur.archlinux.org/packages/pcsx2-git), and unpack it.
+Open the folder that you just unpacked in a terminal, and type: 
+```
+makepkg -csi
+```
+This will build the package, automatically installing all dependencies. It will then prompt for your password to install the package with pacman. 
+
+
