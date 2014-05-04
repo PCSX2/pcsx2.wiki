@@ -26,11 +26,8 @@ Some of the required packages to build PCSX2 are available only in the [AUR](htt
 
 #### Build system
 `gcc`, `gcc-multilib`, `cmake` 
-    
-#### 32-bit libraries on x86
-`alsa-lib`, `bzip2`, `glew`, `wxgtk`, `libjpeg`, `portaudio`, `sdl`, `google-sparsehash`, `nvidia-cg-toolkit`
 
-#### 32-bit libraries on x86_64
+#### 32-bit libraries
 Add or uncomment the following lines in `/etc/pacman.conf`:
 ```
 [Multilib]
@@ -41,7 +38,7 @@ Refresh package list:
 pacman -Sy
 ```
 
-`lib32-alsa-lib`, `lib32-bzip2`, `lib32-libjpeg`, `lib32-glew`, `lib32-nvidia-cg-toolkit`, `lib32-portaudio`, `lib32-sdl`, `lib32-wxgtk`
+`lib32-libaio`, `lib32-libcanberra`, `lib32-libjpeg-turbo`, `lib32-glew`, `lib32-nvidia-cg-toolkit`, `lib32-portaudio`, `lib32-soundtouch`, `lib32-wxgtk2.8`
 
 ### Using CMake
 
