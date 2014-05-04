@@ -15,10 +15,10 @@ This is intended to give you an idea of how to compile PCSX2 from git in Linux. 
 ### Debian/Ubuntu build dependencies
 
 #### Build system
-`gcc-4.5`, `gcc-4.5-multilib`, `g++-4.5`, `g++-4.5-multilib`, `cmake`
+`gcc`, `gcc-multilib`, `g++`, `g++-multilib`, `cmake`
  
 #### 32-bit libraries on x86
-`libaio-dev:i386`, `libasound2-dev:i386`, `libbz2-dev:i386`, `libcg:i386`, `libcggl:i386`, `libegl1-mesa-dev:i386`, `libgl1-mesa-dev:i386`, `libglew-dev:i386`, `libglu1-mesa-dev:i386`, `libgtk2.0-dev:i386`, `libjpeg-dev:i386`, `libsdl1.2-dev:i386`, `libsoundtouch-dev:i386`, `libsparsehash-dev`, `libwxbase2.8-dev:i386`, `libwxgtk2.8-dev:i386`, `libx11-dev:i386`, `nvidia-cg-dev:i386`, `nvidia-cg-toolkit`, `portaudio19-dev:i386`, `zlib1g-dev:i386`
+`libaio-dev:i386`, `libasound2-dev:i386`, `libbz2-dev:i386`, `libcg:i386`, `libcggl:i386`, `libegl1-mesa-dev:i386`, `libglew-dev:i386`, `libgtk2.0-dev:i386`, `libjpeg-dev:i386`, `libsdl1.2-dev:i386`, `libsoundtouch-dev:i386`, `libsparsehash-dev`, `libwxbase2.8-dev:i386`, `libwxgtk2.8-dev:i386`, `nvidia-cg-dev:i386`, `nvidia-cg-toolkit`, `portaudio19-dev:i386`, `zlib1g-dev:i386`
 
 ### Arch Linux build dependencies
 
