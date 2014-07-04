@@ -39,7 +39,7 @@ In general it looks like the ELF of the switched disc isn't detected properly.
 Graphics issue:
 
 
-Issue title:  Rule of Rose NTSC - SLUS-21448
+Issue title:  Rule of Rose NTSC - SLUS-21448 - Black videos in GSdx HW renderers
 
 -PCSX2 version: 1.3.0 GIT 25-6-2014
 
