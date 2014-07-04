@@ -4,7 +4,10 @@ Unfortunately, most people just want their games fixed and simply post some imag
 
 So here are 2 example issues for you, so you can copy/paste this template and use it on your own issue. One is for a core problem and another for a graphics problem.
 
+***
+
 Core:
+
 Issue title: Disc swapping issues (Dynasty Warriors XL-Samurai Warriors XL series)
 
 -PCSX2 version: 1.3.0 GIT 25-6-2014
@@ -30,7 +33,11 @@ OS: Windows 7 SP1
 http://forums.pcsx2.net/Thread-Dynasty-Warriors-XL-problem-SOLVED
 In general it looks like the ELF of the switched disc isn't detected properly.
 
+
+***
+
 Graphics issue:
+
 
 Issue title:  Rule of Rose NTSC - SLUS-21448
 
