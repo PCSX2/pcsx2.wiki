@@ -2,6 +2,8 @@ Since Github has a very nice issues feature with labeling and tracking, we reall
 
 Unfortunately, most people just want their games fixed and simply post some image of the problem or some vague description, which are both completely useless to the developers.
 
+You must make sure that **all speed hacks are off** and always check that your testing system is stable (for example not overheating, no unstable overclock etc)
+
 So here are 2 example issues for you, so you can copy/paste this template and use it on your own issue. One is for a core problem and another for a graphics problem.
 
 ***
