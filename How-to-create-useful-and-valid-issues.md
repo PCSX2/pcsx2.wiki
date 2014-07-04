@@ -6,7 +6,7 @@ So here are 2 example issues for you, so you can copy/paste this template and us
 
 ***
 
-Core:
+Core issue:
 
 Issue title: Disc swapping issues (Dynasty Warriors XL-Samurai Warriors XL series)
 
