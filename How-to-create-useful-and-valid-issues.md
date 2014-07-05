@@ -4,6 +4,11 @@ Unfortunately, most people just want their games fixed and simply post some imag
 
 You must make sure that **all speed hacks are off** and always check that your testing system is stable (for example not overheating, no unstable overclock etc)
 
+Here are some links so you can easily find older versions to test:
+You can find current GIT builds here: http://buildbot.orphis.net/pcsx2/index.php?m=fulllist
+and old legacy SVN builds here: http://buildbot.orphis.net/pcsx2svn/index.php?m=fulllist
+or you can find old PCSX2 stable releases on our archive section: http://pcsx2.net/download/releases/archive-download.html
+
 So here are 2 example issues for you, so you can copy/paste this template and use it on your own issue. One is for a core problem and another for a graphics problem.
 
 ***
