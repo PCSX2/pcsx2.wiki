@@ -15,6 +15,7 @@
 * address sanitizer (gcc or clang) and others sanitizer.
 * valgrind (not sure it can run PCSX2, maybe limit the scope to plugin)
 * reformat the core/plugin to a constant style with tool like astyle
+* support windows/osx in cmake
 
 # Window contribution possibility
 ## gui
