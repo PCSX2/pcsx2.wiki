@@ -73,5 +73,6 @@ You're welcome to the [linux contribution thread](http://forums.pcsx2.net/Thread
 # Very very long term feature
 Those features will require a lots of work! It would require months if not years. There are listed here for completeness ;)
 * PS2 ROM reimplementation (wrongly named HLE bios)
+* x86_64 port (x32 could yield better perf)
 * Android X86 port
 * Win/Linux ARM port
