@@ -1,6 +1,6 @@
-This is an extremely outdated version of pcsx2 from 2009 with a proof of concept quality rerecording implementation.
+Welcome to the pcsx2 wiki!
 
-It is bad, don't use it, don't fork it. It was version controlled in hopes of sparking development, many years ago but didn't.  Now it is so outdated I don't see the value.
+You can navigate to the various Wiki pages by using the menu on the right. Any additions/corrections are welcome
 
-
-It is here for historical purposes.
+*Note from Krysto- I am in the process of consolidating all of the documentation on the main PCSX2 wiki here:*
+http://wiki.pcsx2.net/index.php/PCSX2_Documentation_(WIP)
