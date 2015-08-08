@@ -1,294 +1,294 @@
-# Revision 1
+### Revision 1
 
 > Moved from CVS
 
-# Revision 7
+### Revision 7
 
 > 0.9.1 Release!
 > Includes new ee/vu/iop recopmilers.
 > 
 > zerofrog,
 
-# Revision 8
+### Revision 8
 
 > Fixed a small bug that executed sse2 code on nonsse2 machines.
 
-# Revision 9
+### Revision 9
 
 > Bad regression bugs. Fixes taito legends, rez, grandia II.
 
-# Revision 12
+### Revision 12
 
 > made a copy
 
-# Revision 13
+### Revision 13
 
 > More fixes for SSE only CPUs
 
-# Revision 14
+### Revision 14
 
 > More work towards non SSE and non SSE2 support.
 
-# Revision 15
+### Revision 15
 
 > nonsse builds broke with last change.
 
-# Revision 17
+### Revision 17
 
 > vc2k5 now compiles thanks to christoph_von_wittich@hotmail.com
 
-# Revision 18
+### Revision 18
 
 > small SuperVU rec crash
 > mmi op for athlon xp CPUs
 
-# Revision 20
+### Revision 20
 
 > fixes minor crash in supervu
 
-# Revision 22
+### Revision 22
 
 > mtgs not doesn't crash on gs local-&gt;host transfers for gsdx. (RetainSoftware)
 
-# Revision 27
+### Revision 27
 
 > ...to be continued
 
-# Revision 41
+### Revision 41
 
 > Moved some declarations from patch.c to patch.h so they can be shared with my
 > XML patch loader.
 > Also merged cheat finder WIP into the project.
 
-# Revision 42
+### Revision 42
 
 > Updated the changelog (not used to do that yet).
 
-# Revision 44
+### Revision 44
 
 > Updated devblog.txt as nvm info was a bit wrong and added serial number info.
 
-# Revision 45
+### Revision 45
 
 > Added plugins dir and dev9linuz
 
-# Revision 60
+### Revision 60
 
 > Finally fixed the finder...
 
-# Revision 63
+### Revision 63
 
 > Alignment fix
 
-# Revision 67
+### Revision 67
 
 > Performance Counter registers
 
-# Revision 70
+### Revision 70
 
 > EE double branch doesn't crash now.
 > PHMADH fixed (maxpayne)
 
-# Revision 73
+### Revision 73
 
 > Clean up old files
 
-# Revision 74
+### Revision 74
 
 > Initial support for for Linux builds.
 
-# Revision 78
+### Revision 78
 
 > More linux compat changes
 
-# Revision 79
+### Revision 79
 
 > fixed typo
 
-# Revision 80
+### Revision 80
 
 > More linux work - recompilers and gui is left.
 
-# Revision 83
+### Revision 83
 
 > updated for new files
 
-# Revision 84
+### Revision 84
 
 > Blockdumps now the same name as used ISO
 
-# Revision 86
+### Revision 86
 
 > superfisherman
 
-# Revision 95
+### Revision 95
 
 > Updated patches to support fastmemory and roundmode options.
 
-# Revision 96
+### Revision 96
 
 > ee fpu prob (summoner1 legs)
 
-# Revision 99
+### Revision 99
 
 > Changed a bit zero's additions to the pnach reader so the can be called from the
 > xml loader. Added fastmem and roundmode parsing to the xml loader.
 
-# Revision 101
+### Revision 101
 
 > unpack/vurec fixes
 
-# Revision 104
+### Revision 104
 
 > cop2 bug (truncate rounding)
 
-# Revision 105
+### Revision 105
 
 > roundmode default values
 
-# Revision 108
+### Revision 108
 
 > bad spu2 call
 
-# Revision 110
+### Revision 110
 
 > made a copy
 
-# Revision 112
+### Revision 112
 
 > roundmode patch option
 
-# Revision 115
+### Revision 115
 
 > Whiplash sse fix
 
-# Revision 118
+### Revision 118
 
 > whiplash sse fixes, vif1 stall fix
 
-# Revision 119
+### Revision 119
 
 > crc functionality for the gsplugin, vuskipping bug, gui
 
-# Revision 120
+### Revision 120
 
 > crc functionality for the gs plugin, vuskipping bug, gui
 
-# Revision 121
+### Revision 121
 
 > auto ffx hack for mtgs
 
-# Revision 123
+### Revision 123
 
 > auto ffx hack for mtgs
 
-# Revision 124
+### Revision 124
 
 > Patches via BIOS
 
-# Revision 125
+### Revision 125
 
 > Patches via BIOS
 
-# Revision 126
+### Revision 126
 
 > vurec bugs:
 > mgs2 teleportation, crazy taxi, dropship, sensible soccer (although still a
 > little buggy)
 
-# Revision 127
+### Revision 127
 
 > TLB Cache
 
-# Revision 128
+### Revision 128
 
 > TLB Cache
 
-# Revision 129
+### Revision 129
 
 > MCD Speedup
 
-# Revision 131
+### Revision 131
 
 > More linux compat
 
-# Revision 133
+### Revision 133
 
 > Almst all recompiled x86 code is in x86 folder/Linux compat
 
-# Revision 135
+### Revision 135
 
 > minor fixes to vc2003 proj file
 
-# Revision 136
+### Revision 136
 
 > more linux stuff
 
-# Revision 137
+### Revision 137
 
 > Fixed the VIF stall on end problem
 
-# Revision 138
+### Revision 138
 
 > Fixed the VIF stall on end problem
 
-# Revision 139
+### Revision 139
 
 > midnight club/malice crash fixes
 
-# Revision 140
+### Revision 140
 
 > Few Vif Changes, Added MFIFO Vif Stalls (Dark Summit)
 
-# Revision 141
+### Revision 141
 
 > Update from main branch
 
-# Revision 142
+### Revision 142
 
 > new vif stall fixes from ref
 
-# Revision 143
+### Revision 143
 
 > compilation errors
 
-# Revision 144
+### Revision 144
 
 > enable vurec in release builds
 
-# Revision 146
+### Revision 146
 
 > ffxhack for mtgs problems / vurec regression (vampire night)
 
-# Revision 149
+### Revision 149
 
 > frame limiting/ffx crcs/disabling screen saver
 
-# Revision 150
+### Revision 150
 
 > ffx crcs/screen saver disabling/frame limiting
 
-# Revision 151
+### Revision 151
 
 > Patch Browser crash fix
 
-# Revision 152
+### Revision 152
 
 > Patch Browser crash fix
 
-# Revision 153
+### Revision 153
 
 > added more ffx crcs and frame limiting stuff
 
-# Revision 155
+### Revision 155
 
 > Syphon Filter Filling Write fixes
 
-# Revision 157
+### Revision 157
 
 > pcsx2 debugging changes (by ibrown)
 
-# Revision 158
+### Revision 158
 
 > delete all of the old pcsx2 codebase
 > 
@@ -297,390 +297,390 @@
 > 
 > great
 
-# Revision 159
+### Revision 159
 
 > pcsx2 0.9.3 and a lot of other additions
 
-# Revision 164
+### Revision 164
 
 > turn recompilers on for default
 
-# Revision 165
+### Revision 165
 
 > Fixed compilation problem
 
-# Revision 167
+### Revision 167
 
 > zerogs crashing bugs
 
-# Revision 168
+### Revision 168
 
 > zerogsogl x86-64 bug
 
-# Revision 169
+### Revision 169
 
 > small build changes
 
-# Revision 170
+### Revision 170
 
 > vif bug
 
-# Revision 173
+### Revision 173
 
 > linux peops spu2 defaults to alsa (by popular demand)
 
-# Revision 174
+### Revision 174
 
 > temp linux zerogs crashing
 
-# Revision 175
+### Revision 175
 
 > zerogs ogl bug fixes. ffx won't crash anymore and textures will be better.
 > thanks to BirdFuzz for pointing the errors out.
 
-# Revision 176
+### Revision 176
 
 > added the 4096 pad for the mtgs buffer as suggested by BirdFuzz instead of 3
 > byte transfers (which are slow)
 
-# Revision 177
+### Revision 177
 
 > reverted back to 3 byte copy
 
-# Revision 179
+### Revision 179
 
 > fixed windows build
 
-# Revision 181
+### Revision 181
 
 > readded debugger fixes from ibrown
 
-# Revision 182
+### Revision 182
 
 > fixed a small rec bug - ffx ingame should be fine now
 
-# Revision 183
+### Revision 183
 
 > fixed a number of gtk crashes in the debugger display and re-enabled the logging
 > options window
 
-# Revision 186
+### Revision 186
 
 > 0.9.4 release
 
-# Revision 187
+### Revision 187
 
 > 0.9.4 release
 
-# Revision 188
+### Revision 188
 
 > bilinear filtering bug
 
-# Revision 189
+### Revision 189
 
 > linux fixes (thanks to birdfuzz)
 
-# Revision 190
+### Revision 190
 
 > StartPerfCounter had trailing reference on release builds
 
-# Revision 193
+### Revision 193
 
 > added sse3 enable option
 
-# Revision 194
+### Revision 194
 
 > removed padwin from builds
 
-# Revision 195
+### Revision 195
 
 > TLB Slowness bug, caused by VU memory check/clearing
 > Faster now, not sure on the physical impact (probably nothing!)
 
-# Revision 196
+### Revision 196
 
 > tlb real fix for the speed issue (thanks to refraction)
 
-# Revision 198
+### Revision 198
 
 > minor changes
 
-# Revision 199
+### Revision 199
 
 > zerogsogl: glew initialized too early (thanks to BirdFuzz)
 
-# Revision 201
+### Revision 201
 
 > reverting back
 
-# Revision 203
+### Revision 203
 
 > added better cpu detection support for linux
 
-# Revision 204
+### Revision 204
 
 > zerogs fixes
 
-# Revision 205
+### Revision 205
 
 > zerogs dx 0.97.1 and a few linux changes from ibrown
 
-# Revision 206
+### Revision 206
 
 > forgot to enable sse2
 
-# Revision 207
+### Revision 207
 
 > FFX Blue screen fix.  as a bonus it gets Gitarooman back to the best state it
 > was in when the patch worked, without killing katamari! result.
 
-# Revision 208
+### Revision 208
 
 > bios renaming prob in config
 
-# Revision 209
+### Revision 209
 
 > forgot some  fx files for opengl
 
-# Revision 210
+### Revision 210
 
 > supervu fixes for katamari (superman returns still broken)
 
-# Revision 211
+### Revision 211
 
 > eerec bug (socom)
 
-# Revision 212
+### Revision 212
 
 > vurec NaN handling changed (we love katamari fixed)...... might break a lot of
 > games
 
-# Revision 213
+### Revision 213
 
 > FPU value clamping
 
-# Revision 214
+### Revision 214
 
 > Made a new framelimiter code. It seems way more stable than the old one, and it
 > doesn't seem slower. There's also a change in thep roject file to make the .pdb
 > files go together with the exes in bin/.
 
-# Revision 215
+### Revision 215
 
 > Added an option to customize the framelimiter limit (as requested by bositman).
 > NEEDS LINUX SIDE IMPLEMENTED IN THE DIALOGS AND LOAD/SAVE SETTINGS.
 
-# Revision 216
+### Revision 216
 
 > new frame limiter was sleeping too much
 
-# Revision 217
+### Revision 217
 
 > zerogs linux GUI ehancements (from Barius)
 
-# Revision 218
+### Revision 218
 
 > cleaned up some iFPU changes
 
-# Revision 219
+### Revision 219
 
 > Properly fixed the framelimiter slowdowns. Now the speed drops are almost null,
 > as they should be.
 
-# Revision 220
+### Revision 220
 
 > Changed the frameskip code to a cleaner (but more limited) one. It hasn't been
 > too much tested and needs improvements I will do later based on feedback.
 
-# Revision 221
+### Revision 221
 
 > changed some things which made the release version actually run a lot slower
 > than the dev build, silly really!
 
-# Revision 222
+### Revision 222
 
 > Updated version number for revisions following the release of 0.9.4
 
-# Revision 223
+### Revision 223
 
 > Various timing changes to reducing passing about of values.
 > Counter fixes for the KH eye issue, Shadow Hearts hang, possibly Grandia 3 hang,
 > maybe others too. (and proper FFX loop fix, instead of my original hack :P)
 
-# Revision 224
+### Revision 224
 
 > cleaned up files from previous release, readded spu2 interrupt handling, and
 > added counter changes to ipswhw.c, also added a vunan handling patch option
 > (enabled by default)
 
-# Revision 225
+### Revision 225
 
 > forget some reverts
 
-# Revision 226
+### Revision 226
 
 > reverted a revert
 
-# Revision 227
+### Revision 227
 
 > turn off vunan handling for default
 
-# Revision 228
+### Revision 228
 
 > Rectify bug i made
 
-# Revision 229
+### Revision 229
 
 > Fixed USB Timing, shouldnt miss keys now
 
-# Revision 230
+### Revision 230
 
 > slight change to how the EE counters reset the counter on target, seems to help
 > videos a bit (Guitar Hero video no longer freezes)
 
-# Revision 231
+### Revision 231
 
 > whoops forgot somet
 
-# Revision 232
+### Revision 232
 
 > uff, ill remember everything one day. Forgot the USB timing trigger
 
-# Revision 233
+### Revision 233
 
 > More fixes, rethought my KH fix, was barking up the wrong tree, it was cdvd
 > timing.  Fixed some other overflow issues and checked some things on my PS2.
 
-# Revision 234
+### Revision 234
 
 > fixed some crashing with the Network Access Disc
 
-# Revision 235
+### Revision 235
 
 > fixed mistake in interrupt changes
 
-# Revision 236
+### Revision 236
 
 > more misc counter fixes for various video issues etc.
 
-# Revision 237
+### Revision 237
 
 > reverted back to fpu regcaching, added a nan handling patch to FPU (combined
 > with vunanhandling)
 
-# Revision 238
+### Revision 238
 
 > Changed FPU clamping so katamari still works but so does tekken 5, gitarooman
 > etc.  Also removed the disabling counters on 0 target as tekken 5 seemed to not
 > like it.
 
-# Revision 239
+### Revision 239
 
 > Fixed ffx, was me being a plum, 0x10 is the IOP target interrupt flag, 0x100 is
 > for the EE Counters!
 
-# Revision 240
+### Revision 240
 
 > couple of mods to the timing changes (not 100% sure on the effect, what ive
 > observed its for the better), implemented a more logical method of cdvd timing
 > which wont make x24 cd reading 6 times faster than a dvd at x4 :p
 
-# Revision 241
+### Revision 241
 
 > Extended the DMA logging a bit on IOP, re-enabled the EE dma logging
 
-# Revision 242
+### Revision 242
 
 > zeropad 0.2 - linux joystick support
 
-# Revision 243
+### Revision 243
 
 > cleanup
 
-# Revision 244
+### Revision 244
 
 > failed pad ff
 
-# Revision 245
+### Revision 245
 
 > zeropad minor bugs
 
-# Revision 246
+### Revision 246
 
 > small but with zeropad
 
-# Revision 247
+### Revision 247
 
 > forgot something
 
-# Revision 248
+### Revision 248
 
 > zeropad x86-64 compilation bug
 
-# Revision 249
+### Revision 249
 
 > bug with zspu2 that would cause it to freeze on close
 
-# Revision 250
+### Revision 250
 
 > Updated psx counter logging in register dump so it can read the 64bit values and
 > has some description
 
-# Revision 251
+### Revision 251
 
 > Removed most of the warnings when compiling. Going through the warnings I
 > noticed two buts with counter code, and a but in the &quot;Lock pages&quot; privilege
 > setting code.
 
-# Revision 252
+### Revision 252
 
 > Fix for We love Katamari bad textures
 
-# Revision 253
+### Revision 253
 
 > unbroke the linux build and reverted other stuff that shouldn't have been
 > touched in rev251
 
-# Revision 254
+### Revision 254
 
 > joysticks should be opend as readonly
 
-# Revision 255
+### Revision 255
 
 > zeropad uses SDL now
 
-# Revision 258
+### Revision 258
 
 > fixed broken saved states for old versions, zeropad was broken under windows,
 > updated some files...
 
-# Revision 259
+### Revision 259
 
 > bad SDL include?
 
-# Revision 260
+### Revision 260
 
 > Unscrewed again what zero screwed up, evidently he cant read english comments.
 > Spanish next time? maybe some italian? how about a touch if hebrew.
 
-# Revision 261
+### Revision 261
 
 > initial fps2bios, this includes some mods from Ian Brown. the bios does even
 > boot the pcsx2 at the moment
 
-# Revision 262
+### Revision 262
 
 > forgot to delete something...
 
-# Revision 263
+### Revision 263
 
 > bad makefile
 
-# Revision 264
+### Revision 264
 
 > new loadcore
 
-# Revision 265
+### Revision 265
 
 > Added an optional function to the spu2 plugin interface so I can read the IOP
 > cycles var from spu2.
@@ -689,97 +689,97 @@
 > The function is optional so older plugins still work fine, and only called once
 > every &quot;open&quot; so it doesn't make anything slower.
 
-# Revision 266
+### Revision 266
 
 > fps2bios: better loading of modules
 
-# Revision 267
+### Revision 267
 
 > fps2bios: fixed several bugs in loadcore module
 
-# Revision 268
+### Revision 268
 
 > Added a check to the &quot;superVU&quot; recompiler to stop Dirge of Cerberus from
 > crashing: a function was trying to use an uninitialized pointer.
 > This check could be avoided by properly initializing the values but I don't know
 > where would that be.
 
-# Revision 269
+### Revision 269
 
 > better fix for FF7: DoC, the start PC was outside VU memory range, now wrapping
 > it around the memory size.
 
-# Revision 270
+### Revision 270
 
 > fps2bios: restructured the ee kernel... doesn't compile yet\n
 
-# Revision 271
+### Revision 271
 
 > fps2bios: forgot some files
 
-# Revision 272
+### Revision 272
 
 > fps2bios: more work on the EE kernel
 
-# Revision 273
+### Revision 273
 
 > fps2bios: forgot a file
 
-# Revision 274
+### Revision 274
 
 > fixed some weird ffx bug, reverted VUSkip back to the original working version
 
-# Revision 275
+### Revision 275
 
 > Couple of counter gate fixes to stop normal updates of them.  Fixed a vif stall
 > issue, jiggled some mfifo stuff about to improve how it works slightly and
 > reduce the amount of silly condition checks needed
 
-# Revision 276
+### Revision 276
 
 > General MFIFO tidy up, removed pointless code (that should never be
 > reached/used) fixed a couple of bugs while i was in there. One caused a garbled
 > block in the top left of psychonauts videos.
 
-# Revision 277
+### Revision 277
 
 > Reverted SPR change for MFIFO timing, Tekken 4 hated it :(
 
-# Revision 278
+### Revision 278
 
 > Little tidbits (unimportant) and a fix for vif mark stalls on tags (neopets)
 
-# Revision 279
+### Revision 279
 
 > idiotic mistake by myself causing tenchu to loop
 
-# Revision 280
+### Revision 280
 
 > Small fix for GT4 crashes (only works with zerogs)
 > Small change to reduce timer checks (prolly does nothing)
 > put the reg freezing where its actually needed, instead of guessing.
 > (centralizes it a bit)
 
-# Revision 281
+### Revision 281
 
 > whoops forgot to revert something during my testing.
 > btw last commit had some pad calls removeed too as they were obsolete, 1 being
 > left in as it was calls for escape, gs shortcuts etc
 
-# Revision 282
+### Revision 282
 
 > yes, i am mentally dwarfed
 
-# Revision 283
+### Revision 283
 
 > dont do drugs kids.  oh and i forgot some for vu0, corrected stuff i did in
 > normal calls when it shoulda been rec code.
 
-# Revision 284
+### Revision 284
 
 > okay thats me done now
 
-# Revision 285
+### Revision 285
 
 > Created VS2008 project files from all the 32bit project files included in the
 > default pcsx2 solution.
@@ -789,224 +789,224 @@
 > only writes and the other end only reads), but I'm not completely sure if it
 > will give any reasonable speed improvement. Anyway it's there.
 
-# Revision 286
+### Revision 286
 
 > unbroke some stuff and add a forced check for regs
 
-# Revision 287
+### Revision 287
 
 > Moved a couple of things around, fixed a couple of bugs i made, removed some
 > unneeded/duplicate checks
 
-# Revision 288
+### Revision 288
 
 > other additions (had to do an svn update, was outdated :( )
 
-# Revision 289
+### Revision 289
 
 > it is NOT obsolete
 
-# Revision 290
+### Revision 290
 
 > slight reorder on zero's request
 
-# Revision 291
+### Revision 291
 
 > revised some of my changes a bit (after some profiling) performance seems to
 > vary game for game, the killer is cos we are using memcpy_fast, freezing them
 > MMX registers so often murders it on some games.
 
-# Revision 292
+### Revision 292
 
 > fixed linux compilation problems
 
-# Revision 293
+### Revision 293
 
 > I know this wasn't really a &quot;bug&quot; as it wasn't executing anything at all, but
 > now that I saw it, I don't see why should I leave it as it was...
 
-# Revision 294
+### Revision 294
 
 > fixed a couple of crusty rec bugs thanks to Rama1
 
-# Revision 295
+### Revision 295
 
 > giga missed one xD fixed a potential crash or two myself
 
-# Revision 296
+### Revision 296
 
 > fixed a couple of freeze issues i had still
 
-# Revision 297
+### Revision 297
 
 > fix for GH USA, was crashing.  Moved sif freezing to where its needed on SIF1,
 > its not required when called for the IOP (which SIF1 does most)
 
-# Revision 298
+### Revision 298
 
 > removed the forced &quot;default&quot; inline use, now using any suitable, provides a tiny
 > boost in speed.
 
-# Revision 299
+### Revision 299
 
 > DMC1 fix, didnt work before on some games, now it does, wierd!
 
-# Revision 300
+### Revision 300
 
 > Mojo Ribbon fix
 
-# Revision 301
+### Revision 301
 
 > Silly bug which broke tokyo road race
 
-# Revision 302
+### Revision 302
 
 > fix for the other versions of DMC1 :p
 
-# Revision 303
+### Revision 303
 
 > fixed a small silly bug
 
-# Revision 304
+### Revision 304
 
 > changed the pad thing back in winmain. anal people (aka emwearz) decided hed
 > have a problem when using lilypad
 
-# Revision 305
+### Revision 305
 
 > couple of changes to make doubly sure counters start right etc and alert me
 > (sorry if it floods on some games), accurate cycle counting to next interrupt
 > too.
 
-# Revision 306
+### Revision 306
 
 > A few speedup hacks now selectable via Config-&gt;Speed Up Hacks (original eh :P)
 > Thanks to Rama1 for those.
 
-# Revision 307
+### Revision 307
 
 > missed part of the hack, rama's fault ^_^
 
-# Revision 308
+### Revision 308
 
 > some test counter changes with some debug notes
 
-# Revision 309
+### Revision 309
 
 > Added the fantastic new patch browser and memorycard browser as written by
 > ihateregisterin. Good job man.  Oh and disabled one of my debug messages, seems
 > it really slows the bios xD
 
-# Revision 310
+### Revision 310
 
 > jiggled some stuff about and took out some dupe code in vif unpacks, saves
 > approx 25,000 cycles per frame in 3d. also along the lines ffxii videos got
 > smoother too so, good day for reffy! fixed a couple of little bugs too.
 
-# Revision 311
+### Revision 311
 
 > Fixed a small bug i made when data was left over. didnt increment dest
 
-# Revision 312
+### Revision 312
 
 > Fixed a couple of other bugs and an old bug where the destination wasnt being
 > incremented properly on split transfers.
 
-# Revision 313
+### Revision 313
 
 > small fix (dark summit)
 
-# Revision 315
+### Revision 315
 
 > Couple more unpack fixes. Sensible Soccer looks perfect when interpreting V3-8,
 > but SSE is broken. Looks less spikey than it did now anyway!
 
-# Revision 316
+### Revision 316
 
 > Fix for Shox + Whiplash regressions
 
-# Revision 317
+### Revision 317
 
 > Fixes sector reading problems on when using cd reads (growlanser games + simple
 > series games)
 
-# Revision 318
+### Revision 318
 
 > small detail missed, not sure how important it is, but id guess it helps towards
 > the sync/jumping of sound
 
-# Revision 319
+### Revision 319
 
 > changed version number to accomodate the change, which is reported to help some
 > skipping voices/sounds
 
-# Revision 320
+### Revision 320
 
 > Improved SPU2 timing sync a bit without hindering speed (like before) makes the
 > FFXII videos stutter less again, DMC (U and J) not loading seems related, but
 > that seems ok in this rev
 
-# Revision 321
+### Revision 321
 
 > was a bit too generous with the cycles, WA5 didnt like it.
 
-# Revision 322
+### Revision 322
 
 > Worked out my timing issue. needs new zerospu2 with dma timing changes (next
 > revision)
 
-# Revision 323
+### Revision 323
 
 > Some means of DMA timing in there now, some games were triggering too fast now
 > async gives cycles more often.
 
-# Revision 324
+### Revision 324
 
 > im committing this fix, needs to be done, but wild arms 5 is strange, different
 > pc's show different results
 
-# Revision 325
+### Revision 325
 
 > Rewrote my Hsync/Vsync code, improves sync on streamed videos and realtime
 > FMV's, also reduces graphical anomolies (flickering on Wild Arms 5).
 > Tweaked my SPU2 async changes, Also added an option to the speed hacks for
 > tighter timing, which stops the jumping/freezing in FFXII videos.
 
-# Revision 326
+### Revision 326
 
 > fix for memcard saving since new interface, never remembered the new selections.
 
-# Revision 327
+### Revision 327
 
 > i cleaned a comment out like a spaz, and it broke vsync completely xD
 
-# Revision 328
+### Revision 328
 
 > sorry bosit :( ill remove them counter printouts :(
 
-# Revision 329
+### Revision 329
 
 > some more counter changes, mojib ribbon seems to like them (at least here)
 > should help those picky games which constantly reset the hsync counter (dmc/wild
 > arms 5)
 
-# Revision 330
+### Revision 330
 
 > Fixed a PREVH, had the wrong shuffle codes. (king kong corrupt text)
 > Disabled QFSRV, most videos are 10-30% faster interpreted! itll do till it gets
 > fixed properly.
 
-# Revision 331
+### Revision 331
 
 > Improved DMA timing, should help with wild arms 5, DMC, Mojib Ribbon etc, the
 > picky ones, you know :p
 
-# Revision 332
+### Revision 332
 
 > removed a statement which did nothing but made the sound more choppy at high
 > speeds, thanks to rama and his hacking for finding that :p
 
-# Revision 333
+### Revision 333
 
 > Fixed a bug causing games that use Counter Gates to lock up/not load.
 > (Beatmania, possibly DDR games too)
@@ -1017,33 +1017,33 @@
 > came across a wierd situation with TTE on DMA's, trying soemthing, seems stable
 > on my games:p
 
-# Revision 334
+### Revision 334
 
 > stopped it logging sound constantly when you have logging on in debug.  Was
 > driving me bonkers! :P
 
-# Revision 335
+### Revision 335
 
 > just a small bug, probably not used very often.
 
-# Revision 336
+### Revision 336
 
 > stopped public release builds from forcing the recompilers regardless of
 > setting.
 
-# Revision 337
+### Revision 337
 
 > &quot;fixed&quot; the vs2008 project file based on rama's suggestions (I don't knwo if
 > they trul fix the problems but whatever...).
 
-# Revision 338
+### Revision 338
 
 > changed how a few IOP counter things work, reverted one of my VIF changes and
 > fixed another possible Unpack situation i hadnt accounted for.
 > Oh and the best news, SIF timing now exists, you know what that means? yes,
 > Okami no longer needs a patch
 
-# Revision 339
+### Revision 339
 
 > Fixed SIF bugs introduced in Persona, also reverted the VIF change that caused
 > problems with the graphics.
@@ -1051,86 +1051,86 @@
 > Tweaked the MCD manager so it doesnt infinate loop in places, also no longer
 > auto populates the list if the memcard is corrupt, which caused it to crash.
 
-# Revision 340
+### Revision 340
 
 > DMC didnt like the persona changes, so did a rethink ;p
 
-# Revision 341
+### Revision 341
 
 > Quick! Look behind you! a 3 headed monkey!
 
-# Revision 342
+### Revision 342
 
 > small error in unpacks, not sure how major it was.
 
-# Revision 343
+### Revision 343
 
 > reverted something i missed when reverting some path3 mask changes, so the
 > people using speed hacks leave me alone to chase REAL bugs.
 
-# Revision 344
+### Revision 344
 
 > cleaned up some of the defines in common.h for v/hsync. uncommented some code
 > which shouldnt have been commented for vsyncs, was causing supersonic speeds on
 > boot and probably throwing all that hard work out :p
 
-# Revision 345
+### Revision 345
 
 > small adjustment to h/vsync things. fpu clamping fix for NFS Carbon which was
 > crashing, managed to do it without breaking katamari, bet smth broke tho lol
 
-# Revision 346
+### Revision 346
 
 > Path 3 transfers now only use interleave mode if Path 3 Masking is used. This
 > stops Tekken Tag from randomly crashing (hopefully)
 
-# Revision 347
+### Revision 347
 
 > slight change to the interrupt status on cdvd
 
-# Revision 348
+### Revision 348
 
 > Ignore this commit. It was just a test.
 
-# Revision 349
+### Revision 349
 
 > IPU fixes. Corrected bitstream data positioning and removed redundant code.
 
-# Revision 350
+### Revision 350
 
 > fix for zerospu2 savestates
 
-# Revision 351
+### Revision 351
 
 > FFX video fix, reminents of stuff which shouldnt be there ;p
 
-# Revision 352
+### Revision 352
 
 > added some code for easy profiling of changes on the EE. can be enabled by
 > uncommenting the #define EEPROFILING in r5900.h
 
-# Revision 353
+### Revision 353
 
 > removed MMX freezing on IPU as its no longer used
 
-# Revision 354
+### Revision 354
 
 > SIF now uses normal memcpy's as it seems to take up less cpu time.
 
-# Revision 355
+### Revision 355
 
 > Very small misc changes,mainly in plugin about boxes and 2 pcsx2 console
 > messages
 
-# Revision 356
+### Revision 356
 
 > fixed slight overlap on &quot;Greetings to&quot; text
 
-# Revision 357
+### Revision 357
 
 > Fixed the broken fixes,sorry :P
 
-# Revision 358
+### Revision 358
 
 > Cleanup in docs: Removed old and unused docs while adding the new ones
 > Reduced compiling errors: Used #pragma warning(disable:4996) to ignore the
@@ -1138,11 +1138,11 @@
 > A couple of small fixes in Memcard viewer
 > (thx gigaherz and refraction)
 
-# Revision 359
+### Revision 359
 
 > Deleted old txts
 
-# Revision 360
+### Revision 360
 
 > Applied a patch from Pontifice with an improvement on the patch engine which
 > adds supprot for using codebreaker &quot;raw&quot; codes directly in the pnach.
@@ -1152,44 +1152,44 @@
 > [23:44] &lt;Pontifice&gt; where 400A0000 00DE002 would be the original RAW codebreaker
 > code
 
-# Revision 361
+### Revision 361
 
 > He forgot to change a few var types before diff'ing.
 
-# Revision 362
+### Revision 362
 
 > Improved vu skipping and frame skipping. frame skip changes by myself to make it
 > less jerky (more useable), vuskip changes by rama to cut down black screen
 > problems.  Frame skip still needs some tweaking, will work on it later.
 
-# Revision 363
+### Revision 363
 
 > More codebreaker code support from pontifice. He said the few code types
 > remaining don't make sense in pcsx2.
 
-# Revision 364
+### Revision 364
 
 > Re-enabled &quot;Denormals are Zero&quot; for the recs.  Seems to cause huge speed boosts.
 > for example Persona 3 went from 50fps on my rig to 103fps. reported the suikoden
 > games are now quicker. Also enthusia doesnt have invisible wall problems. Could
 > help with many misc FPU problems.
 
-# Revision 365
+### Revision 365
 
 > disabled denormals are zero on the VU's for now (thats the one that speeds it up
 > :( ) will probably add it as a hack option, tho it shouldnt be, the ps2 takes
 > denormals as zero :/
 
-# Revision 366
+### Revision 366
 
 > Reverted something which caused sound glitches, still not 100% sure its how it
 > should be, will look in to it.
 
-# Revision 367
+### Revision 367
 
 > GUI changes by bositman
 
-# Revision 368
+### Revision 368
 
 > Fixed some problems with MAC/Status Flag settings on VU. Fix list
 > 
@@ -1202,219 +1202,219 @@
 > 
 > Possibly more, testing as much as we can :p
 
-# Revision 369
+### Revision 369
 
 > Just a few changes to make RSQRT more accurate (Tales of Legendia), avoided some
 > bugz in DIV/SQRT/RSQRT, n made others :p
 
-# Revision 370
+### Revision 370
 
 > fixed some of the bugs i made, some changes by gabest in here too :)
 
-# Revision 371
+### Revision 371
 
 > Fixed dark cloud 2 missing text, some vurec changes by Gabest.  Reverted one
 > change from using the normal memcpy all the time as it uses SSE, we dont account
 > for this.
 
-# Revision 372
+### Revision 372
 
 > Fix for GT4 darkness
 
-# Revision 373
+### Revision 373
 
 > Normal RSQRT fixed by gabest, the mans on fire :p
 
-# Revision 374
+### Revision 374
 
 > Fix for God of War 1 &amp; 2, its not perfect, some FPU errors still, but a massive
 > improvement.  Fixed the overbright bug in some games (hopefully), removed the
 > annoying messages that flood the console.  Note: green screen on GoW is a GSDX
 > problem, use software mode or ZeroGS
 
-# Revision 375
+### Revision 375
 
 > couple of WIP FPU changes.
 
-# Revision 376
+### Revision 376
 
 > Fix for Donald Duck crash, some changes by gabest adding more SSE4 functionality
 
-# Revision 377
+### Revision 377
 
 > Fixed remaining Woody Woodpecker crashes. Oh and the MGS3 crash ;)
 
-# Revision 378
+### Revision 378
 
 > Massive update of the GPL license headers. I don't know if I missed something,
 > but I hope not.
 
-# Revision 379
+### Revision 379
 
 > Sorry I had DAZ enabled in my local copy and it slipped in.
 
-# Revision 380
+### Revision 380
 
 > updated some more licenses.
 
-# Revision 381
+### Revision 381
 
 > Added some source-level configurability to the paths... hope didn't break
 > anything ;)
 
-# Revision 382
+### Revision 382
 
 > allow also changing &quot;inis&quot; path.
 
-# Revision 383
+### Revision 383
 
 > tiny bug
 
-# Revision 384
+### Revision 384
 
 > fixed a typo which could have potentially slowed down the emu. Thanks goes to
 > cottonvibes for that one!
 
-# Revision 385
+### Revision 385
 
 > Different version of pcsx2 with recompiler only. Supported compilers include VS
 > 2008 and up. WIP
 
-# Revision 390
+### Revision 390
 
 > commenting out unneeded rpsxBASIC
 
-# Revision 392
+### Revision 392
 
 > got rid of abs error
 
-# Revision 393
+### Revision 393
 
 > changed qword to xmmword to fix gcc errors on newer distros
 
-# Revision 394
+### Revision 394
 
 > compilation problem
 
-# Revision 396
+### Revision 396
 
 > more asm fixes
 
-# Revision 398
+### Revision 398
 
 > Using standard SVN folder structure
 
-# Revision 400
+### Revision 400
 
 > Moving old pcsx2 src to tags
 
-# Revision 401
+### Revision 401
 
 > Moving pcsx2v2 to branches
 
-# Revision 402
+### Revision 402
 
 > updated GSSoft code to compile to help developing fpsbios under a virtualbox vm.
 > Does not work properly yet, but it compiles under xubuntu 8.10. Only useful for
 > devs.
 
-# Revision 403
+### Revision 403
 
 > change to allow compilation on latest linux. Only tested on xubuntu 8.10, 32 bit
 > so far.
 
-# Revision 405
+### Revision 405
 
 > added gsdx, xpad, cdvdolio
 
-# Revision 413
+### Revision 413
 
 > that didnt go right :P
 
-# Revision 426
+### Revision 426
 
 > Should be the last of the trunk, gotta finish the branches/tags, but thats the
 > main bulk transferred.
 
-# Revision 427
+### Revision 427
 
 > drk||Razi's bm test, apparently an old version, storing here for archiving sake
 
-# Revision 431
+### Revision 431
 
 > Removed &quot;Pg&quot; from filenames and project names.  Removed &quot;Vtlb&quot; from build target
 > names and pcsx2.exe (so the new pcsx2.exe is the same as the old pcsx2pg-
 > vtlb.exe)
 
-# Revision 432
+### Revision 432
 
 > Work on getting everything compiling properly in Linux.
 
-# Revision 433
+### Revision 433
 
 > Updated logo to remove the &quot;Playground&quot; stamp :) Welcome aboard guys!
 
-# Revision 434
+### Revision 434
 
 > Fixed release mode target for pcsx2_2008.sln (it was defaulting to debug after I
 > renamed the project targets)
 
-# Revision 435
+### Revision 435
 
 > Remove anything saying Playground from the Linux version. Minor change to the
 > Linux cpu code.
 
-# Revision 436
+### Revision 436
 
 > Pointed pthreads Intermediate folder to a location other than Pcsx2's.  This
 > resolves some linker warnings and other build issues.
 
-# Revision 437
+### Revision 437
 
 > ZeroSPU2: Fix the mixer issue properly, and get rid of the temporary code I'd
 > added back in.
 
-# Revision 438
+### Revision 438
 
 > Tweaked the Game Fixes GUI slightly so it was less ugly, buttons were hanging
 > off the edge etc.
 
-# Revision 439
+### Revision 439
 
 > - renamed pcsx2pg.ini to pcsx2.ini
 > - made pcsx2 to default to MTGS mode &quot;on&quot; instead of &quot;off&quot;
 > - renamed &quot;Mega VU&quot; recs to &quot;Micro VU&quot; recs since the team thought &quot;Mega&quot;
 > sounded lame ;p
 
-# Revision 440
+### Revision 440
 
 > minor update - i forgot to rename a few things
 
-# Revision 441
+### Revision 441
 
 > Reformat CDVDiso's code, and get it to use a real ini file instead of writing
 > inside one of the plugins binaries. Prep work for hunting down some bugs and
 > modernizing it that I've been procrastinating about doing.
 
-# Revision 442
+### Revision 442
 
 > CDVDiso: Add break statements.
 
-# Revision 443
+### Revision 443
 
 > Linux: Reorganized the files to a somewhat familiar file structure. Adjusted
 > some Linux code to be closer to the Windows version.
 
-# Revision 444
+### Revision 444
 
 > Fixes some various compilation problems (people without TortoiseSvn installed
 > won't get errors anymore)
 
-# Revision 446
+### Revision 446
 
 > Linux: Some cleanup on the Linux headers as followup to r443.
 
-# Revision 447
+### Revision 447
 
 > Modified the build system so that both the original and new &quot;revisioned&quot; copies
 > of EXE/DLL files are copied into the target build folder.  Example: When
@@ -1427,21 +1427,21 @@
 > Used a better method of clearing the errorlevel during the Pre/Post Build steps.
 > Should be a little less error-prone (pun?)
 
-# Revision 448
+### Revision 448
 
 > Linux: Save slots are now disabled in the menu unless a) a game is running, and
 > b) it was saved with the same game as you are running. So you should now be able
 > to tell at a glance which slots you've used. Experimental...
 
-# Revision 449
+### Revision 449
 
 > CDVDiso: Add the ability to create block dumps to the Linux port.
 
-# Revision 450
+### Revision 450
 
 > Hmmm... I remember adding this to svn. Oh well, it's in now.
 
-# Revision 451
+### Revision 451
 
 > Yay! Fixed a memory corruption bug in the SuperVU that caused several &quot;VU-
 > intense&quot; games to crash randomly: Tekken 5, Persona 4, and God of War to name a
@@ -1457,14 +1457,14 @@
 > Added some additional utility functions to the Path namespace, for splitting
 > paths into files/folders parts.
 
-# Revision 452
+### Revision 452
 
 > - fixed a warning from last revision
 > - made &quot;framelimit&quot; mode default, instead of &quot;normal&quot; mode (was discussed by
 > team)
 > - some more microVU rec work...
 
-# Revision 453
+### Revision 453
 
 > Fixed a foopah in r451 that caused most games to run at PAL framerates and
 > timings.  Oops, heh.
@@ -1472,16 +1472,16 @@
 > Squashed another race condition in the MTGS; this one when hitting escape to
 > close the GS window (very rare).
 
-# Revision 454
+### Revision 454
 
 > Fixes for Fatal Frame VIF errors and FF7 DoC grey screens. Experimental VIF
 > timings included
 
-# Revision 455
+### Revision 455
 
 > Small bug in the new VIF timing i forgot to fix :P
 
-# Revision 456
+### Revision 456
 
 > Added NTFS compression to the memcards folder and any memory cards used from
 > pcsx2.  Most memory cards compress exceptionally well (from 16M to 3M
@@ -1491,15 +1491,15 @@
 > setup code to the Iop Counters savestate loader; psxhblankgate and psxvblankgate
 > weren't being re-initialized.
 
-# Revision 457
+### Revision 457
 
 > Helps if I add all the files.. &gt;_&lt;
 
-# Revision 458
+### Revision 458
 
 > Removed various references to &quot;Playground&quot; in plugins and dialogs.
 
-# Revision 459
+### Revision 459
 
 > Added preliminary hotswapping and &quot;Memorycard Not Present&quot; support to the SIO.
 > Among other things, this fixes memcard problems when using savestates, where-by
@@ -1510,12 +1510,12 @@
 > Added several new files to organize some large files: HwRead.cpp, HwWrite.cpp,
 > MemoryCard.cpp, MemoryCard.h.
 
-# Revision 460
+### Revision 460
 
 > Changed the Magna Carta gamefix to something more plausible.
 > Thanks to tmkk for spotting this :)
 
-# Revision 461
+### Revision 461
 
 > A new VU MIN / MAX code by Nneeve allows more games to use DaZ on the VUs.
 > We'll test if any game still needs DaZ off, and if not so, make that default to
@@ -1526,13 +1526,13 @@
 > 
 > Thanks to Nneeve for his hard work :)
 
-# Revision 462
+### Revision 462
 
 > Removed my VIF tests, put some other means of protection in place that seems to
 > work. Should fix  Issue 22  which was introduced in r454.  Also fixed a vif mfifo
 > bug which has been there god knows how long..
 
-# Revision 463
+### Revision 463
 
 > Re-Added eol-style:native properties to the repository.  The settings got lost
 > when we merged from Playground to Official.
@@ -1540,11 +1540,11 @@
 > Added interface.cpp (plugin/pcsx2 interface) and savestate.cpp to SPU2ghz, to
 > help clean up SPU2.cpp.
 
-# Revision 464
+### Revision 464
 
 > Removed VSync INTC timing hack, could possibly sort others too
 
-# Revision 465
+### Revision 465
 
 > SPU2ghz: Bugfixed the update of the ENDX flag; fixes Summer Heat Beach
 > Volleyball.  Added afxresmw.h to the SPU2ghz project, so that VS Express folks
@@ -1552,11 +1552,11 @@
 > 
 > Reverted the Pg icon back to the Official Pcsx2 &quot;2&quot; icon.
 
-# Revision 466
+### Revision 466
 
 > some microVU work
 
-# Revision 467
+### Revision 467
 
 > Bugfixed the Elfloader; resolves a bootup crash in Psychonauts.
 > 
@@ -1565,18 +1565,18 @@
 > the solution so that I can more easily update Linux code when I make API changes
 > to the GUI)
 
-# Revision 468
+### Revision 468
 
 > Let's see: Fix Linux build so it compiles, both under normal and devbuilds. Add
 > the ZeroGS patch for SSE2, and preliminary work on the configuration issue. Get
 > build.sh postix compliant. And let's not feed C++ strings to WriteLn.
 
-# Revision 469
+### Revision 469
 
 > GSdx software renderer speed-up, using xbyak to JIT compile a few things, more
 > to follow.
 
-# Revision 470
+### Revision 470
 
 > SPU2ghz: Significant overhaul of the volume system!  Volumes for most games
 > should be much more accurate now, and distortion greatly reduced.  This is still
@@ -1588,35 +1588,35 @@
 > (dunno why my last attempt didn't commit, oh well).  Also improved the syntax of
 > the SourceLogs; fixing if/else statement scoping problems.
 
-# Revision 471
+### Revision 471
 
 > SPU2ghz: Reverted an experimental ASDR slider that broke way more than
 > expected.. &gt;_&lt;
 
-# Revision 472
+### Revision 472
 
 > LilyPad 0.9.9, more or less
 
-# Revision 473
+### Revision 473
 
 > SPU2ghz: Corrected another ADSR bug that muted audio in Shadow of the Colossus;
 > implemented some minor speedups.
 
-# Revision 474
+### Revision 474
 
 > Various minor cleanup. Get rid of those annoying extra newlines in Linux.
 
-# Revision 475
+### Revision 475
 
 > LilyPad: Hack to put save state number in window title, can set sensitivity of
 > multiple bindings at once, fixed issues with displaying disconnected devices,
 > some random code cleanup.
 
-# Revision 476
+### Revision 476
 
 > Minor changes to GSdx and fixed the SSE2 compiling error.
 
-# Revision 477
+### Revision 477
 
 > Fixed Fatal Frame once and for all due to a DMA issue which it shouldnt have
 > been doing ;p Also fixed the COP0 condition for the Recompiler and Interpreter,
@@ -1625,7 +1625,7 @@
 > 
 > Also fixed some Copy n Pasta typos
 
-# Revision 478
+### Revision 478
 
 > minor microVU rec changes
 > 
@@ -1635,43 +1635,43 @@
 > since currently they're not being used (when they're in a semi-working/usable
 > state, i'll be sure to put a note in the revision message ;p)
 
-# Revision 479
+### Revision 479
 
 > ZeroGS: Change the OpenGL conf screen to have radio buttons for No interlacing,
 > Interlace 0, and Interlace 1, and save all 3 values properly. ( Issue 26 )
 
-# Revision 480
+### Revision 480
 
 > Small hack (possibly) so the Katamari games boot from &quot;Run CD/DVD&quot; Fixed SRS so
 > it doesn't hang on loading ingame 3D (please report any broken games), also
 > moved one of the hwRead case statements for SPR logging.
 
-# Revision 481
+### Revision 481
 
 > Disabled a default EE Rec option, which shouldnt have been on in the first
 > place, fixes Enthusia freeze up (maybe others that froze in 3d)
 
-# Revision 482
+### Revision 482
 
 > More cleanup on Patch.cpp.
 
-# Revision 483
+### Revision 483
 
 > No wonder snapshots didn't work, the directory is not there. Renamed &quot;snap&quot; to
 > &quot;snaps&quot; for GSmakeSnapshot.
 
-# Revision 484
+### Revision 484
 
 > GSdx: more JIT code and a little clean-up
 
-# Revision 485
+### Revision 485
 
 > Linux/Plugins: Use spu2ghz's noise rng in ZeroSPU2, clean various plugins before
 > compiling them, put in better default values for the Linux port when
 > configuring, and go into pcsx2 after configuring for the first time, rather then
 > quitting. Oh, and disable the debugger for the moment in Linux.
 
-# Revision 486
+### Revision 486
 
 > Linux: A bit of work on memcard support in Linux. Disabled for the moment
 > because it seemed like the emulator wasn't seeing memcards being swapped till
@@ -1679,57 +1679,57 @@
 > it put in default values for memcards if you didn't have them in preferences
 > already.
 
-# Revision 487
+### Revision 487
 
 > Initial Revision!
 
-# Revision 488
+### Revision 488
 
 > Edited wiki page through web user interface.
 
-# Revision 489
+### Revision 489
 
 > Implemented a hackfix for FFX (I hate this game lol) also fixed a bug in VIF i
 > think i introduced during some tests.
 
-# Revision 490
+### Revision 490
 
 > Slight modification to the MFIFO's to prevent potential situations which could
 > cause bad data to be copied.
 
-# Revision 491
+### Revision 491
 
 > Linux: Moved the new memcard work to separate files, and enabled it, as it seems
 > to be about as safe as switching memcards in the Windows port. Cleaned up
 > Linux.h a bit, and started a bit of work on the debugger.
 
-# Revision 492
+### Revision 492
 
 > ZeroGS: fix up the dev build so it works, fix a typo in configure.ac that could
 > cause compilation issues, and bring in a fix of zedr0n's for newer Cg versions
 > when in dev mode.
 
-# Revision 493
+### Revision 493
 
 > Fixed an issue which caused savestates (or escaping) to freeze up the emu if
 > MFIFO was in use
 
-# Revision 494
+### Revision 494
 
 > Whoops, overdid that a bit (thanks for pointing it out Bositman :P)
 
-# Revision 495
+### Revision 495
 
 > ZeroGS: Commit Zeydlitz's bug fix from  Issue 11 , which seems to resolve most
 > problems with double images when antialiasing is on in the OpenGL version of
 > ZeroGS.
 
-# Revision 496
+### Revision 496
 
 > xpad: compatible with pcsx
 > GSdx: minor optimizations, +crcs
 
-# Revision 497
+### Revision 497
 
 > SPU2-X: Introducing the new SPU2-X!  After some talk with Gigaherz, It was
 > decided to branch and rename Playground's mod of SPU2ghz to SPU2-X.  This commit
@@ -1743,11 +1743,11 @@
 > * All new configuration panels.
 > * Improved/Bugfixed XAudio2 drivers.
 
-# Revision 498
+### Revision 498
 
 > coded the microVU opcode tables, this took me all-day to get right lol xD
 
-# Revision 499
+### Revision 499
 
 > SPU2-X: Cixed a tyop-ish error in the code that caused reverb static and
 > crackling.
@@ -1755,23 +1755,23 @@
 > Fixed some bugs in the config box.  Some checkboxes weren't being saved and
 > stuff.
 
-# Revision 500
+### Revision 500
 
 > Pcsx2 now correctly sends CRC info to the GS plugin when using Run-&gt;Execute to
 > boot games through the BIOS.  And, Omg!  The X button in the about box was
 > broken!  Thank goodness I fixed it before someone got hurt! ;)
 
-# Revision 501
+### Revision 501
 
 > SPU2-X: Couple more quick fixes to the config dialog box.
 
-# Revision 502
+### Revision 502
 
 > Updated the Copyright to reflect the passing of another year. :)
 > 
 > Updated the pcsx2_suite_2008.sln; changed SPU2ghz to SPU2-X.
 
-# Revision 503
+### Revision 503
 
 > Added GSdx to the pcsx2_suite_2008.sln.  It defaults to SSE2, you'll have to
 > manually configure the build targets to use SSSE3 or SSE4 (hopefully we'll find
@@ -1789,53 +1789,53 @@
 > SPU2-X: Fixed a minor overflow in the reverb that would cause infrequent
 > crackles in a select few games.
 
-# Revision 504
+### Revision 504
 
 > GSdx: Added a GSdx_vs2008.sln file in /plugins (convenience item), and fixed the
 > prebuild command to drop svnrev.h into the right location (oops).
 
-# Revision 505
+### Revision 505
 
 > Removing linux-specific svn property.  Will replace it with a hard copy in the
 > next commit.
 
-# Revision 506
+### Revision 506
 
 > ZeroGS/OpenGL: Moved zlib to 3rdparty folder.
 
-# Revision 507
+### Revision 507
 
 > xpad: fixed dependency on obsolete /common folder. :)
 
-# Revision 508
+### Revision 508
 
 > xpad: gah, forgot to add in the build scripts. &gt;_&lt;
 
-# Revision 509
+### Revision 509
 
 > SPU2-X: Added a lowpass filter to the reverb output, which should produce more
 > correct audio (still experimental).  Plus many code cleanups.
 
-# Revision 510
+### Revision 510
 
 > SPU2-X: Forgot a file (again).
 
-# Revision 511
+### Revision 511
 
 > SPU2-X: Fixed a screwup from the previous commit.  A bit of code cleanup got
 > lost in translation. ;)
 
-# Revision 512
+### Revision 512
 
 > SPU2-X: Switched over to what appears to be a much better ADSR table (we'll be
 > testing it to see what impact it has across all games).
 
-# Revision 513
+### Revision 513
 
 > SPU2-X: Better ADSR fix this time, by fixing some bad math on my part during the
 > ADSR Decay stage.
 
-# Revision 514
+### Revision 514
 
 > Fixed a bug that caused MTGS to throw &quot;pure virtual function called&quot; errors on
 > rare occasions, and cause crashes in Linux. ( Issue 31 )
@@ -1843,52 +1843,52 @@
 > Improved the Win32 build scripts to solve some end case scenarios on some
 > systems/configs, where they would fail due to missing path separators.
 
-# Revision 515
+### Revision 515
 
 > Fixed a pair of bugs with flipped controls and sensitivity &gt; 1. &quot;Ignore
 > keyboard&quot; removed from device list. Removed some unnecessary mouse capture code
 > for mouse raw input. Renamed some options to be more user friendly.
 
-# Revision 516
+### Revision 516
 
 > Left axis bug with last commit fixed.
 
-# Revision 517
+### Revision 517
 
 > Missed an important bit of last night's build script update. &gt;_&lt;
 
-# Revision 518
+### Revision 518
 
 > SPU2-X: Savestates work now. :)
 
-# Revision 519
+### Revision 519
 
 > - Disabled all broken memory card manager options
 > - Set DaZ to on for the VUs as default
 
-# Revision 520
+### Revision 520
 
 > VC 2008 release build no longer depends on ntdll.lib.  VC 2005 still uses it to
 > shrink dll size, as it comes with VC 2005 Pro.  &quot;GS Thread updates&quot; disabled and
 > grayed out for PSX emulators.
 
-# Revision 521
+### Revision 521
 
 > Disabled a superVU optimization that slowed down VU intense games lots.
 > Big speedup for Persona4 and Tekken5 :)
 
-# Revision 522
+### Revision 522
 
 > Lots of work from tmkk. This update adds recompiling for several MMI opcodes,
 > fixes bugs and adds SSSE3 detection.
 > 
 > Thanks again, tmkk! :)
 
-# Revision 523
+### Revision 523
 
 > A few minor changes to the Linux port, and a minor ZeroGS bugfix.
 
-# Revision 524
+### Revision 524
 
 > Re-enabled the superVU optimization (It had problems with FFX on non SSE4 cpus,
 > likely a bug in AssignVFRegs).
@@ -1896,32 +1896,32 @@
 > bigger.
 > This means another 10% more speed for Tekken, and a whooping 30% for Persona :)
 
-# Revision 525
+### Revision 525
 
 > SPU-X: Major code cleanups across the board, and optimizations to the reverb
 > effects generator (possibly buggy yet)
 
-# Revision 526
+### Revision 526
 
 > A few fixes for MMI stuff by tmkk, and disabled a logging printf in release
 > builds.
 
-# Revision 527
+### Revision 527
 
 > SPU2-X: Some bugfixes to reverb that were introduced in my last commit.  Still
 > some minor problems in this build.  I'll fix them soon.
 
-# Revision 528
+### Revision 528
 
 > Small change - removed 2 console logs from release builds
 
-# Revision 529
+### Revision 529
 
 > SPU2-X: more fixes to reverb.  Digital Devil Saga sounds a lot nicer now.
 > Updated savestate revision so that loading states from before my latest
 > cleanup/optimization won't crash.
 
-# Revision 530
+### Revision 530
 
 > Counters fix from tmkk -- a rarely used gate mode of the EE counters was being
 > handled incorrectly.
@@ -1932,11 +1932,11 @@
 > SPU2-X: Fixed another reverb bug, this one put too much reverb on voices and
 > sndfx.
 
-# Revision 531
+### Revision 531
 
 > fpu interpreter bugfix thanks to nneeve.
 
-# Revision 532
+### Revision 532
 
 > New Speed Hack!  And a good one!  This is an idea I had a while back, as
 > implemented by Pseudonym, and is intended as an eventual replacement for all EE
@@ -1951,7 +1951,7 @@
 > * Added memcard CRC checks to savestates, so that memory cards are only ejected
 > when needed (should fix Guitar Hero problems from  Issue 32 )
 
-# Revision 533
+### Revision 533
 
 > Added Nneeve's fix for recMADDU (it was using the IMUL instruction which would
 > have produced potentially incorrect results in rare cases).
@@ -1959,28 +1959,28 @@
 > Cleaned up some of the signed/unsigned ambiguity surrounding MULT/MULTU
 > instructions.
 
-# Revision 534
+### Revision 534
 
 > Moved an MTGS log to help troubleshoot some kind of rare system hard-crash
 > problem in MTGS, and removed an errant playground reference. :)
 
-# Revision 535
+### Revision 535
 
 > GSdx: upgraded the ps1 renderer to use runtime generated code, too.
 
-# Revision 536
+### Revision 536
 
 > Tmkk managed to fix a huge hack in the superVU delay slot handling.
 > This new code properly handles these situations now, removing the need
 > for the magna carta gamefix, and also fixing problems in dragon quest 8(jp).
 > Thanks again, tmkk :)
 
-# Revision 537
+### Revision 537
 
 > Fixed a small bug in FCOR under the VUrecs, also put a hack in there for ICO to
 > cure the SPS, this can be selected in the gamefixes dialog.
 
-# Revision 538
+### Revision 538
 
 > Added several important variables to the VIFdma savestate, relating to it's SSE
 > unpacker; which should make the gifdone savestate hack obsolete (it broke
@@ -2001,43 +2001,43 @@
 > Removed some code I added to the MULT/DIV instructions, since it wasn't needed
 > afterall, and fixed some typos in vtlb's API.
 
-# Revision 539
+### Revision 539
 
 > Seems my last commit change didnt quite do what i expected and broke FFXII.
 > Reverted it.
 
-# Revision 540
+### Revision 540
 
 > Linux/ZeroGS: Bring the memcard and gamefix dialogs up to date. Get rid of some
 > compilation warnings on ZeroGS, and some misspellings that were bugging me.
 
-# Revision 541
+### Revision 541
 
 > Added some more relevant persistent state vars from the GIF to the savestates.
 > There's still a known bug in the IPU's savestate however, so saving/loading
 > while FMVs are playing could result in bad states (not sure when the bug
 > started, and it could be very old, only noticed it today)
 
-# Revision 542
+### Revision 542
 
 > New svn branch: Release Candidate for 0.9.6. (designated for bugfix/stability
 > patches in preparation of a proper release to supersede the ageless 0.9.4 --
 > major code renovations will continue to be applied to /trunk)
 
-# Revision 543
+### Revision 543
 
 > minor change
 
-# Revision 544
+### Revision 544
 
 > Plugins: Devbuild and Debug should be separate, and let's use ZEROGS_DEVBUILD
 > and not RELEASE_TO_PUBLIC in ZeroGS.
 
-# Revision 545
+### Revision 545
 
 > Updated version information displayed in the window title for rc_0.9.6.
 
-# Revision 546
+### Revision 546
 
 > Fixed two bugs in the savestates.  Older savestate versions will work now, as
 > they should.
@@ -2048,85 +2048,85 @@
 > 
 > Spiffed up the about box a wee bit.
 
-# Revision 547
+### Revision 547
 
 > tweaked FPU compare opcode clamping.
 > this fixes a bug with Digimon rumble arena 2.
 > thanks to Nneeve for figuring out the problem.
 
-# Revision 548
+### Revision 548
 
 > minor FMAND VU opcode change thanks to nneeve
 
-# Revision 549
+### Revision 549
 
 > Merged some stable bugfixes from r543-&gt;548 into rc_0.9.6.
 
-# Revision 550
+### Revision 550
 
 > GSdx: completed the ps1 renderer conversion for xbyak, GSRasterizer::Draw*
 > functions should be next.
 
-# Revision 551
+### Revision 551
 
 > GSdx: forgot to disable some console output
 
-# Revision 552
+### Revision 552
 
 > SPU2-X: Squashed a bug that caused lots of crackle-pops on certain audio tracks
 > (most obvious during the KH2 intro); LoopStartA apparently should *not* be set
 > to NextA when KeyOn is issued.
 
-# Revision 553
+### Revision 553
 
 > Tri-Ace gamefix works again :p
 
-# Revision 554
+### Revision 554
 
 > Rc branch also needed the Tri-Ace gamefix fix :p
 
-# Revision 555
+### Revision 555
 
 > SPU2-X: Another bug stomped which caused sounds on Voice 15 to be silent
 > (introduced around r511).  Affected synth music in most games that have synth
 > music (Xenosagas, Final Fantasies, etc).
 
-# Revision 556
+### Revision 556
 
 > SPU2-X: These aren't the buildfiles you're looking for. Move along now.
 
-# Revision 557
+### Revision 557
 
 > SPU2-X: Added ConvertUTF.cpp (handy!), Changed instances of _T(&quot;&quot;) to the much
 > less ugly L&quot;&quot;, and removed references to _wfopen.
 
-# Revision 558
+### Revision 558
 
 > Tagged the SPU2-X 1.0 Release.
 
-# Revision 559
+### Revision 559
 
 > CDVDisoEFP: I'm not sure what happened in the mists of time to this folder that
 > caused all the source code in it to have the lines all become double-spaced and
 > unreadable... Got rid of all the extra blank lines, and reformated.
 
-# Revision 560
+### Revision 560
 
 > Minor cleanups to the order in which plugin init/open/close functions are called
 > (PADs are always closed before the GS now, for example, since they usually rely
 > on the GS's window handle).
 
-# Revision 561
+### Revision 561
 
 > Linux: A little more consistancy about using the System.h wrappers, restore the
 > bin symlink, and a few other minor changes to plugins.
 
-# Revision 562
+### Revision 562
 
 > Added some diagnostic and recovery checks to the MTGS queued frame counter, as
 > per problems expressed in  Issue 49 .
 
-# Revision 563
+### Revision 563
 
 > FPU fixes:
 > tweaked the fpu compare clamping so now gt4 works again.
@@ -2149,29 +2149,29 @@
 > 
 > so i fixed that ;p
 
-# Revision 564
+### Revision 564
 
 > Modified EE opcode table to make add/sub require sign-extended operands. This
 > fixes a crash in Unlimited SaGa.
 > 
 > WinGUI: Fixed a minor issue when changing language.
 
-# Revision 565
+### Revision 565
 
 > LilyPad: Version number updated in rc copy.  Refresh device list bug on device
 > insertion/removal fixed.  Attempt to resolve potential XInput/DirectInput
 > infighting by deleting DirectInput interfaces to disabled/bindingless
 > DirectInput devices.
 
-# Revision 566
+### Revision 566
 
 > minor vu changes
 
-# Revision 567
+### Revision 567
 
 > Not much to see here, just some patch cleanup and editing...
 
-# Revision 568
+### Revision 568
 
 > Linux: Get the locations of ini files for plugins mostly working again (I know
 > about the USB &amp; FW stubs). ( Issue 55 ). This is still somewhat hackish; I'll
@@ -2180,65 +2180,65 @@
 > care of  issue 54 . You may need to delete pcsx2.cfg for everything to work
 > properly.
 
-# Revision 569
+### Revision 569
 
 > Linux: Show the version number for release builds.
 
-# Revision 570
+### Revision 570
 
 > GSdx: vtune JIT code profiling support (somebody should implement this in pcsx2
 > too, see iJIT_NotifyEvent(iJVM_EVENT_TYPE_METHOD_LOAD_FINISHED, ...), plzkthx
 > :P) and other minor fixes/optimizations.
 
-# Revision 571
+### Revision 571
 
 > Clean up r568 a bit.
 
-# Revision 572
+### Revision 572
 
 > - nneeve fixed some bugs when VU extra/extra+sign clamp modes were enabled.
 > - i added paths.h to the vs2008 project file.
 
-# Revision 573
+### Revision 573
 
 > some more vu clamping fixes by nneeve (fixes problems with the non-sse4 code)
 
-# Revision 574
+### Revision 574
 
 > SPU2-X: Fix for bleepy sounds in FFX / FFXII.  Apparently effects processing is
 > much more sensitive to tight SPU2/IOP sync than any other part of the SPU2.
 > (good to know!)
 
-# Revision 575
+### Revision 575
 
 > Fixed some potential dangerous situations in VU rec
 
-# Revision 576
+### Revision 576
 
 > Code cleanup of some VU clamp functions for SSE4, and reverted my previous
 > useless commit :p
 
-# Revision 577
+### Revision 577
 
 > Assorted code cleanups to WinMain's message handling, and streamlined the
 > language selection 'gui restart' procedure.
 
-# Revision 578
+### Revision 578
 
 > Fixed a minor issue in MADDiq/MADDAiq VU opcode.
 > (when _Fs_ == 0)
 
-# Revision 579
+### Revision 579
 
 > Changed a behavior of recUpdateFlags a bit; now it also clamps results when flag
 > updating is skipped.
 
-# Revision 580
+### Revision 580
 
 > Implemented a fix for Art of Fighting, MFIFO was clearing our counted size when
 > it shouldn't have been.
 
-# Revision 581
+### Revision 581
 
 > Restructured the build system from the ground up.  3rdparty libs have been moved
 > back into a /3rdparty folder, and are compiled as libraries.  Most relevant
@@ -2255,33 +2255,33 @@
 > be copied to any destination of your choice (yay!) -- plus many other compiling
 > tips (if I can remember them all! &gt;_&lt;)
 
-# Revision 582
+### Revision 582
 
 > Added a compile guide to the wiki.
 
-# Revision 583
+### Revision 583
 
 > Fixed some small errors in the new solution file settings, and added gnu_gettext
 > to bin, since it's a dll dependency of Pcsx2.
 
-# Revision 584
+### Revision 584
 
 > Edited wiki page through web user interface.
 
-# Revision 585
+### Revision 585
 
 > Fixed image links in the new CompileGuide wiki page.
 
-# Revision 586
+### Revision 586
 
 > Forgot a set of quotes.  Build system should be able to cope with spaces in
 > project folders now.
 
-# Revision 587
+### Revision 587
 
 > Wiki: Added note about logging out to have environment var settings take effect.
 
-# Revision 589
+### Revision 589
 
 > Oops, hit OK instead of cancel on my last commit.  Here's the second part I
 > missed.
@@ -2291,11 +2291,11 @@
 > compatibility). Removed the compatibility list, which was just a local copy of
 > the online resource.  Replaced it with a link to Pcsx2 website. :)
 
-# Revision 590
+### Revision 590
 
 > Linux: Get the main program compiling again. I'll work on the plugins later.
 
-# Revision 591
+### Revision 591
 
 > Now calmping code added in r579 is enabled only in &quot;extra&quot; setting or above,
 > because it slows down some games
@@ -2303,45 +2303,45 @@
 > WinGUI: Disabled arguments menu in release build, for sure :p
 > Buildsystem: Made pcsx2 dependent on zlib, and changed post-build script a bit
 
-# Revision 592
+### Revision 592
 
 > Revert a cdvd timing change from playground. Fixes some games that depend on
 > longer seek times.
 > Also removed one more console log from release builds.
 
-# Revision 593
+### Revision 593
 
 > Added some better support for 8 bit VIFdma writes, cleaned up some logging
 > stuff, and added version resources to SPU2-X and ZeroSPU2.
 
-# Revision 595
+### Revision 595
 
 > New Feature: Press TAB to toggle the framelimiter on/off (as a substitute for
 > hitting F4 several times).  Usable as a &quot;turbo&quot; feature, similar to other emus.
 > 
 > Many minor code cleanups to logging and constants.
 
-# Revision 596
+### Revision 596
 
 > Applied SUPERVU_VIBRANCHDELAY fix to IBGEZ/IBGTZ/IBLEZ/IBLTZ opcodes. ICO SPS
 > will be gone without gamefix now :)
 > 
 > WinGUI: Added SSSE3 detection message into a CPU config dialog.
 
-# Revision 597
+### Revision 597
 
 > Linux: Get most of the plugins to build. ZeroSPU2 is being stubborn...
 
-# Revision 598
+### Revision 598
 
 > Ico gamefix not needed anymore.
 > (It's still there for Linux, I better don't touch that :p )
 
-# Revision 599
+### Revision 599
 
 > More work on patches removals and cleanups
 
-# Revision 600
+### Revision 600
 
 > Fixed bugs in LDL/LDR instructions; fixing various TLB Miss errors in assorted
 > games (namely ones that worked in the old VM builds). The instructions were not
@@ -2366,26 +2366,26 @@
 > 
 > QQ.
 
-# Revision 601
+### Revision 601
 
 > Completely botched my last commit.  Left the IPU's cleanup only half finished.
 > &gt;_&lt;
 
-# Revision 602
+### Revision 602
 
 > Fixed a foopah in the LWL fix from earlier. &gt;_&lt;
 
-# Revision 603
+### Revision 603
 
 > Damnit.  LWR() is a pita.
 
-# Revision 604
+### Revision 604
 
 > Modified the GIF and SPR in my wierd backward dma way :P should resolve problems
 > with the Avatar games, 24 videos and hopefully anything else which has broken
 > due to recent changes.
 
-# Revision 605
+### Revision 605
 
 > Small fix for a regression i caused in r604 with Ridge Racer V, also fixed a bug
 > in MAXbc on the VUrecs and added an optimization for MINIbc
@@ -2400,7 +2400,7 @@
 > 
 > That was caused by this revision.  It was fixed by a reversion in 607/608.
 
-# Revision 606
+### Revision 606
 
 > Merged all recent bugfixes and stable changes into RC branch.  (RC branch still
 > uses the old buildsystem)
@@ -2421,7 +2421,7 @@
 > You can change commit log easily in Windows with TortoiseSVN.
 > I wonder how we can continue programming without any comment :)
 
-# Revision 607
+### Revision 607
 
 > Merged Ref's latest bugfix/opt into RC, after he and cotton finished debating
 > it's validity.  (for score keepers: Ref won this one! ;)
@@ -2436,11 +2436,11 @@
 > 
 > lol
 
-# Revision 608
+### Revision 608
 
 > ... see above.
 
-# Revision 609
+### Revision 609
 
 > RC: Reverted SPR &quot;fix&quot; from r506 for now, since it turned many game FMVs into
 > green screens, followed by hard locks. &gt;_&lt;
@@ -2462,12 +2462,12 @@
 > 
 > fixed now... lol
 
-# Revision 610
+### Revision 610
 
 > RC: Some important changes didn't get merged right, thanks to TSVN glitches. -_-
 > (it's been a long night)
 
-# Revision 611
+### Revision 611
 
 > SPU2-X: Another sync regression fix.  My earlier experiments didn't fly, so I
 > reverted the TimeUpdate call in spu2_read also (negative impact on some dma-
@@ -2508,12 +2508,12 @@
 > Also I'm wondering if it's not worth to clip negative vals from
 > cubic interpolation.  Anyway if this bother you, I won't insist more, promised !
 
-# Revision 612
+### Revision 612
 
 > Fix for my earlier mistake causing green blocks on videos, remind me its never
 > good to alter memory that you arent suppose to alter ^_^
 
-# Revision 613
+### Revision 613
 
 > RC: Merged unbroken SPR fix, and set the version number back. ;)
 > 
@@ -2534,7 +2534,7 @@
 > PCSX2 is simply an incredible and unique piece of software - absolutely
 > astonishing. Keep up the wonderful work, guys! :)
 
-# Revision 614
+### Revision 614
 
 > Tagged SPU2-X v1.1 release.
 > 
@@ -2593,20 +2593,20 @@
 > strange, but we had a slight screwup with the code comments earlier.
 > Could be related :p
 
-# Revision 615
+### Revision 615
 
 > ZeroGS: Resolve  issue 71 .
 
-# Revision 616
+### Revision 616
 
 > Linux: Get ZeroSPU2 compiling. May be modified later, because I'm not sure I'm
 > happy about manually copying libSoundTouch.a in build.sh.
 
-# Revision 617
+### Revision 617
 
 > Linux: Missed a plugin or two. Now it should compile.
 
-# Revision 618
+### Revision 618
 
 > Fixed a bug in the savestate system that caused memcards to eject when they
 > shouldn't have (had uint instead of u64 &gt;_&lt;).
@@ -2615,7 +2615,7 @@
 > friendly to MSVC and Visual Assist X intellisense (more more red squigglies on
 > vars like cpuRegs!)
 
-# Revision 619
+### Revision 619
 
 > SPU2-X: Trying a new (experimental) DMA option which may fix problems in DMC1,
 > but might break more than it fixes?  (we'll find out!)
@@ -2665,7 +2665,7 @@
 > I havent seen anything bad related to other games.
 > SO you may consider reverting the dma.cpp and put my linee of code and wait for feedback from others.
 
-# Revision 620
+### Revision 620
 
 > Plugins: Add a check for libjpeg-dev to ZeroGS( Issue 60 ), and a few minor
 > tweaks.
@@ -2692,30 +2692,30 @@
 > 
 > Not sure; looks like it's been commented since at least pcsx2 0.9.4....
 
-# Revision 621
+### Revision 621
 
 > Quick tweaks to the Compile Guide to make it a little more clear regarding svn
 > revision tags.
 
-# Revision 622
+### Revision 622
 
 > ZeroSPU2: Change the ini file to be more easily editable by hand in Linux, and
 > assorted cleanup.
 
-# Revision 623
+### Revision 623
 
 > RC: SIO's memcard ejection fix from trunk.
 
-# Revision 624
+### Revision 624
 
 > Remove forceinlining on a few functions that won't inline, a few minor tweaks,
 > and add a warning in the build file for Linux x64 people trying to compile.
 
-# Revision 625
+### Revision 625
 
 > Linux: Remove the ICO Gamefix, since refraction took it out on Windows.
 
-# Revision 626
+### Revision 626
 
 > Linuz CDVD Iso: Fix a major Linux bug that was preventing certain titles from
 > loading in this plugin. Dark Cloud 2, Atelier Iris 3, and Xenosaga I for
@@ -2741,7 +2741,7 @@
 > 
 > Thanks. This bug has been a long standing pet peeve of mine; in fact, it was one of my bigger reservations about dropping 64 bit support, becase it only existed in 32 bit Linux...
 
-# Revision 627
+### Revision 627
 
 > Minor Optimization: Added Const support to Vtlb's Load and Store
 > implementations.
@@ -2782,7 +2782,7 @@
 > 
 > Few percent on suikoden5 here. Anything helps I guess ;)
 
-# Revision 628
+### Revision 628
 
 > IOP Fixes/Optimizations:
 > * Fixed the IOP's recExecute so that it correctly preserves X86 registers (EDI
@@ -2852,7 +2852,7 @@
 > 
 > Certainly explains why I'm the one always committing them. :)
 
-# Revision 629
+### Revision 629
 
 > Linux: Quick fix for the last revision.
 > 
@@ -2866,12 +2866,12 @@
 > 
 > Yep. And it was the same type of issue I see over and over again...
 
-# Revision 630
+### Revision 630
 
 > LilyPad: Minor dialog updates.  Display FF axis names, display version in config
 > screen.
 
-# Revision 631
+### Revision 631
 
 > Fix a segfault issue in ConvertTo16 on ZeroGS, and make a few changes in spu2-x
 > for later use.
@@ -2899,7 +2899,7 @@
 > 
 > I can understand needing to take a break, though. I cycle through different project a lot due to that...
 
-# Revision 632
+### Revision 632
 
 > MMI: Fixed a minor issue in PSUBUB/PSUBUH, and implemented recompiled opcodes
 > for PMTHL/PSUBUW.
@@ -2957,7 +2957,7 @@
 > 
 > Probably. There are still PS1 emulators being worked on up to this day.
 
-# Revision 633
+### Revision 633
 
 > Bring in the ICC patch that makes pcsx2 build on that compiler.
 > Thanks to fea for this one ;)
@@ -3036,7 +3036,7 @@
 > 
 > It depend HIGHLY on the game, on persona 3 i gained 1-7 FPS depending on the scene...(i have a Core Duo T7250 2 Ghz), on some other no gain. ;)
 
-# Revision 634
+### Revision 634
 
 > Yay more header file cleanup chores!  Removed most of the Windows.h dependencies
 > from non-Win32 specific files, and fixed the annoying ARRAYSIZE warnings.  Let's
@@ -3079,7 +3079,7 @@
 > 
 > Oh, and don't worry, anyone who uses Linux. I'll have this working in Linux again shortly...
 
-# Revision 635
+### Revision 635
 
 > Clean up Jakes commit in r634, and get rid of some dead code in the assembly
 > files.
@@ -3170,7 +3170,7 @@
 > 
 > Still looking at .S files. Interesting to see a file dedicated to a Linux version of memcpy_mmx, and then realize that it's only used once in the program, and that use is only done on Windows for some reason...
 
-# Revision 636
+### Revision 636
 
 > Re-re-fixed the Windows.h mess.  PsxCommon.h still had a win32 include, and
 > cdvd.cpp and misc.cpp had some win/linux code which I relocated.  Also, cleaned
@@ -3230,11 +3230,11 @@
 > 
 > Incidentally, the only thing preventing this commit from compiling on Linux was the capitalization of &quot;cdvd.h&quot;. :)
 
-# Revision 637
+### Revision 637
 
 > microVU rec stuff
 
-# Revision 638
+### Revision 638
 
 > Fix Linux. Move most of the externs for functions in .S files in Linux to one
 > header, and reenable using memcmp_mmx in Linux.
@@ -3337,16 +3337,16 @@
 > 
 > Posted on the last comment of the  issue69  . Review it and post it on the svn.
 
-# Revision 639
+### Revision 639
 
 > Enabled PCH for w32pthreads library.  It compiles a *lot* faster now. ;)  [whole
 > thing rebuilds in under a second on my machine, heh]
 
-# Revision 640
+### Revision 640
 
 > Linux: Fix the SysPageFaultExceptionFilter so that it aligns to the pagesize.
 
-# Revision 641
+### Revision 641
 
 > Ah fudge. -_-
 > 
@@ -3355,7 +3355,7 @@
 > 
 > That did it. Back to normal...
 
-# Revision 642
+### Revision 642
 
 > 90% of an implementation of memcpy_fast_ for Linux. And fix debug mode.
 > 
@@ -3373,7 +3373,7 @@
 > 
 > And now I can't reproduce that. Weird. Oh well, it'll probably be a short test period.
 
-# Revision 643
+### Revision 643
 
 > Finish the Linux implementation of memcpy_fast_. I've disabled it by default
 > until I'm sure it's working right, but it can easily be enabled in build.sh.
@@ -3392,7 +3392,7 @@
 > 
 > Oh well, I know the fix was right. I probably overlooked something minor.
 
-# Revision 644
+### Revision 644
 
 > Win32: One more foopah left over from r634 needed fixing, this one caused games
 > running at very high FPS to &quot;freeze&quot; for 2 second intervals at a time.
@@ -3404,7 +3404,7 @@
 > 
 > Oh well, it happens...
 
-# Revision 645
+### Revision 645
 
 > Get the Linux side of things ready for when cotton's done with microVU. I'm sure
 > I'll have to make significant changes at that point, but it's good to have the
@@ -3434,7 +3434,7 @@
 > 
 > And I'd already decided to comment out my changes to configure.ac next commit; I just haven't gotten to my next commit yet...
 
-# Revision 646
+### Revision 646
 
 > A few minor changes.
 > 
@@ -3453,7 +3453,7 @@
 > 
 > Don't worry, i'll remember and make patch for you whenever it happen. :D
 
-# Revision 647
+### Revision 647
 
 > major pcsx2 emitter change.
 > the emitter is now 'templified' so that you can run multiple instances such as:
@@ -3521,19 +3521,19 @@
 > 
 > You know, I just realised: eLEA32RStoRI should actually just be I. Must be an accidental paste. Never mind...
 
-# Revision 648
+### Revision 648
 
 > these files aren't needed anymore
 
-# Revision 649
+### Revision 649
 
 > accidentally deleted this file and didn't include some other file &gt;&lt;
 
-# Revision 650
+### Revision 650
 
 > minor VU fix thanks to nneeve
 
-# Revision 651
+### Revision 651
 
 > MMI: Added recompiled version of PPAC5/PEXT5, and optimized PADDUW a bit.
 > 
@@ -3542,7 +3542,7 @@
 > 
 > Another instructions is great always like such sort of commits
 
-# Revision 652
+### Revision 652
 
 > Added the second part of emitter macro functionality, by making the emitter
 > instance configurable.  We can't actually use it yet tho, since everything
@@ -3562,7 +3562,7 @@
 > 
 > Believe me, it is. Linux commit coming out shortly.
 
-# Revision 653
+### Revision 653
 
 > Fix a few typos, as well as Linux.
 > 
@@ -3578,7 +3578,7 @@
 > 
 > I like having all the files listed there anyways, and it doesn't really hurt; you'll notice I've got headers in the makefile, too...
 
-# Revision 654
+### Revision 654
 
 > Committing the beginnings of a new PS2 Exception Handler!  This is very much a
 > work in progress, but it shouldn't really break (or fix) anything in its current
@@ -3613,7 +3613,7 @@
 > 
 > Hopefully it should help use easier diagnose emulation problems and give more specific infos to pass to devs for looking at
 
-# Revision 655
+### Revision 655
 
 > Fix up the last revision for Linux.
 > 
@@ -3639,11 +3639,11 @@
 > 
 > Yeah that's fine.  I figured it was already included but couldn't really test to be sure, so I made the note so you'd know to delete it or whatever. :)
 
-# Revision 656
+### Revision 656
 
 > LilyPad:  fea...@yahoo.it's suggested changes for ICC compatibility
 
-# Revision 657
+### Revision 657
 
 > SPU2-X: Fix for DMC1, closing  Issue 17  once and for all; also added ICC patch
 > from  Issue 75 .
@@ -3703,7 +3703,7 @@
 > @jake hehe I know. Its was kinda random. I took some code from the working old revision in playground and patch them in.
 > I guess I just got ultra lucky.
 
-# Revision 658
+### Revision 658
 
 > Set up the x86 emitter so that it always uses MOVAPS over MOVDQA.  This
 > generates slightly faster code since movaps is 1 byte shorter than movdqa (both
@@ -3744,7 +3744,7 @@
 > 
 > FFXII problem is caussed by r651.  I'll fine an issue and assign it to tmkk.
 
-# Revision 659
+### Revision 659
 
 > Fixed a problem that VU clip flag wasn't propagated correctly between recompiled
 > blocks in some cases. SPS in Rule of Rose will be fixed by this.
@@ -3791,7 +3791,7 @@
 > 
 > Look's like yuo've broke old VU CLIP Gamefix for God of War *we need it once again*
 
-# Revision 660
+### Revision 660
 
 > Fixed a bug in r658 caused by some sloppy macros.
 > Win32: Moved various debugger-related dialogs into a new debugger.rc file, to
@@ -3807,20 +3807,20 @@
 > 
 > Woops, I totally botched the commit for the new .rc file. ;)
 
-# Revision 661
+### Revision 661
 
 > Proper uploading of new debugger.rc and it's header file. :)
 
-# Revision 662
+### Revision 662
 
 > Linux: Fix  Issue 78  (Pcsx2 crashing if you change graphical plugins).
 
-# Revision 663
+### Revision 663
 
 > Fixed the problem in recompiled version of PPAC5/PEXT5. I forgot about the case
 > with Rt == Rd.
 
-# Revision 664
+### Revision 664
 
 > SPU2-X (Linux): Did some preliminary work on the Alsa driver.
 > 
@@ -3829,7 +3829,7 @@
 > 
 > Cool. That'll help a lot...
 
-# Revision 665
+### Revision 665
 
 > Nneeve coded a new FPU clamp mode &quot;Full&quot; that can help some games which wouldn't
 > work with the other modes.
@@ -3851,7 +3851,7 @@
 > As said, a few games may have issues when &quot;full&quot; is enabled in EE but &quot;extra+sign&quot; isn't enabled in VU. Ar tonelico is one such game.
 > The games listed above seem fine even with EE at &quot;full&quot; and VU at &quot;normal&quot;.
 
-# Revision 666
+### Revision 666
 
 > You might need this one as well :p
 > 
@@ -3969,7 +3969,7 @@
 > 
 > Basically, EE's &quot;Full&quot; doesn't slow down things much (a few FPS might be gone for a few games). But it's not fully compatible with VU clamping options aside from &quot;Extra + sign&quot;. And that's slow (very slow if you don't have SSE4.1)
 
-# Revision 667
+### Revision 667
 
 > Added Nneeve's fix for some issues in VU pipeline. SPS in Arc The Lad will be
 > fixed.
@@ -4002,7 +4002,7 @@
 > 
 > Arc the lad fixed? AWESOME.
 
-# Revision 668
+### Revision 668
 
 > Fix Linux, and update to match gui changes.
 > 
@@ -4035,7 +4035,7 @@
 > 
 > Weird; the copy of glade 3 I have isn't letting me change radio groups; it just stays blanked out. Guess I'll use glade 2, instead...
 
-# Revision 669
+### Revision 669
 
 > Pontifice from our forums fixed some cheating related code he wrote for pcsx2
 > earlier.
@@ -4053,7 +4053,7 @@
 > 
 > Given what code was modified, it would be patchfiles.
 
-# Revision 670
+### Revision 670
 
 > minor emitter fix and dialog text tweaking.
 > 
@@ -4068,15 +4068,15 @@
 > nah they were added after your search/replace.
 > nneeve added new emitter instructions for his fpu fix, and forgot to change them ;p
 
-# Revision 671
+### Revision 671
 
 > Quick fix for r668; the new radio buttion hadn't been assigned to that group.
 
-# Revision 672
+### Revision 672
 
 > backup, just ignore this
 
-# Revision 673
+### Revision 673
 
 > necessary change to properly compile microVU's templates (c++ is picky with
 > templates :p)
@@ -4086,12 +4086,12 @@
 > 
 > How much longer do you suppose until this is actually integrated?
 
-# Revision 674
+### Revision 674
 
 > i assume these headers aren't needed anymore but were accidentally left in VS
 > project file :p
 
-# Revision 675
+### Revision 675
 
 > Major GUI API Cleanups.  Most likely buggy as all hell.
 > * Moved most of the shared code between the two GUIs into platform independent
@@ -4121,11 +4121,11 @@
 > 
 > This also tells me that a variable isn't being set properly somewhere in the Linux files...
 
-# Revision 676
+### Revision 676
 
 > Damn buggy TortoiseSVN &gt;_&lt;
 
-# Revision 677
+### Revision 677
 
 > Savestate version upgrade and stability fix -- added some vars that the SPRdma
 > might like to preserve between states, and removed some old hacky VM-related
@@ -4149,14 +4149,14 @@
 > 
 > Ah, fixed it; was the same issue as jdastridge; had to to enable restrict support.
 
-# Revision 678
+### Revision 678
 
 > Gah!  I forgot a line in my prev commit, so the SPRdma savestate fix wasn't
 > actually being used.  Btw, this *may* fix unstable savestate problems
 > experienced in many games, including FFX and SMT3:Nocturne (but it;s so random
 > it's hard to know for sure).
 
-# Revision 679
+### Revision 679
 
 > Linux: Get everything compiling again. There is still a nasty crahing bug or two
 > from r675, in particular when using the menus for load and save states rather
@@ -4179,7 +4179,7 @@
 > 
 > I mainly committed now rather then waiting because people start filing bugs if I leave the Linux version totally broken for more then a few hours...
 
-# Revision 680
+### Revision 680
 
 > SPU2-X: Resorted the mixer so that it's a little faster, and will be easier to
 > apply some SSE2 opts in the future.
@@ -4194,13 +4194,13 @@
 > 
 > I hope all that optimizations will not break DMC1 again... ;-) Good luck anyway...
 
-# Revision 681
+### Revision 681
 
 > SPU2-X: Fixes alignment condition for SSE2-dependent members of V_Core.  I
 > wanted to sneak this in quick since to do it later would have meant another
 > savestate version.
 
-# Revision 682
+### Revision 682
 
 > pork chop sandwiches!
 > 
@@ -4222,7 +4222,7 @@
 > 
 > ntcong.it: thanks :D
 
-# Revision 683
+### Revision 683
 
 > IPU Bug/Feature fix: Pseudonym has coded a new yuv2rgb decoder which is up to
 > IPU spec (which differs slightly from MPEG spec).  Improves color hue/saturation
@@ -4251,11 +4251,11 @@
 > 
 > As usual, I see the comment mentioning the problem after working it out... :)
 
-# Revision 684
+### Revision 684
 
 > Tagged the 0.9.6 Official Release, in all of its glory.
 
-# Revision 685
+### Revision 685
 
 > microVU stuff
 > 
@@ -4282,11 +4282,11 @@
 > @Wagnard28
 > sorry I had not seen who had been reinstated the GameFix
 
-# Revision 686
+### Revision 686
 
 > Linux: Fix compilation and a typo in my last commit.
 
-# Revision 687
+### Revision 687
 
 > Pseudonym Crazy-Opts Projects Inc presents: Improved block managers for EE/IOP
 > recompilers!  Basic asm optimizations combined with a technique of replacing
@@ -4345,7 +4345,7 @@
 > 
 > This breaks ICO
 
-# Revision 688
+### Revision 688
 
 > Linux: Quick fixes to the new .S files, and did a mild cleanup of the recLUT
 > macros.
@@ -4355,7 +4355,7 @@
 > 
 > these 2 revisions broke grandia 2.
 
-# Revision 689
+### Revision 689
 
 > Experimental commit!
 > Hacked in a way to make GSdx change the renderer on the fly.
@@ -4405,12 +4405,12 @@
 > RAMA! You did it! :P
 > Yeah, as I said: gabest doesn't accept any feature requests :P
 
-# Revision 690
+### Revision 690
 
 > Better implementation of MSVC's _SCL_SECURE macro, plus some PrecompiledHeader.h
 > cleanups.
 
-# Revision 691
+### Revision 691
 
 > Patch up the last few commits for Linux.
 > 
@@ -4446,11 +4446,11 @@
 > 
 > Plus, this is specific to Gsdx.  ZeroGS plays most FMVs well enough in either mode.  GSdx doesn't replay some vids correctly (sometimes not at all) in hardware mode.
 
-# Revision 692
+### Revision 692
 
 > Added Path::GetFilenameWithoutExt, and fixed some other PathUtil API layouts.
 
-# Revision 693
+### Revision 693
 
 > Remove lots of evil %'s.
 > 
@@ -4459,7 +4459,7 @@
 > 
 > I skipped any code that wasn't in intel syntax. And I'm pretty sure that first one should have been in intel syntax, but I wasn't as familiar with assembly in gcc at the time...
 
-# Revision 694
+### Revision 694
 
 > pcsx2: -highpriority switch, other processes generate too much noise and I
 > cannot trust my performance counters without it :P
@@ -4470,7 +4470,7 @@
 > harder to implement than a line drawing (which it is), and only adds a few extra
 > pixels here and there, should be fast at least.
 
-# Revision 695
+### Revision 695
 
 > Added googlecode's sparsehash / densehash classes, which may or may not be
 > useful in the future.
@@ -4483,7 +4483,7 @@
 > 
 > Missing HashTools.cpp
 
-# Revision 696
+### Revision 696
 
 > Added missing files from prev commit.
 > 
@@ -4497,11 +4497,11 @@
 > 
 > Break the ICC build, i've posted the patch in the  issue69  .
 
-# Revision 697
+### Revision 697
 
 > Linux: Some work on the plugin code.
 
-# Revision 698
+### Revision 698
 
 > Made the GSdx render switch thing a bit cleaner, moved it where it belongs
 > and changed the hotkey to F9. (Sure hope no plugin uses that yet :p )
@@ -4526,16 +4526,16 @@
 > It seems Ridge Racer V (PAL I think) doesn't like this hard/soft render
 > change mode on the fly at all. The game is hanging in the intro FMV.
 
-# Revision 699
+### Revision 699
 
 > Move the configuration section of Misc.h to a new file, Pcsx2Config.h.
 
-# Revision 700
+### Revision 700
 
 > Fixes for the new block manager optimizations by Pseudonym.
 > There's a bit more speed even :)
 
-# Revision 701
+### Revision 701
 
 > Nneeve patch for &quot;Full&quot; FPU, improves some clamping and adds missing values to
 > the savestate info.
@@ -4555,11 +4555,11 @@
 > 
 > You use IfDevBuild, that defined in System.h in SaveState.h, but I don't see any signs of #include &quot;System.h&quot; in it.
 
-# Revision 702
+### Revision 702
 
 > Buged my last commit (as usual).  This one fixes savestate support. :)
 
-# Revision 703
+### Revision 703
 
 > More block manager fixes/optimizations by Pseudonym.
 > This should be the last one (but you never know :p ).
@@ -4621,7 +4621,7 @@
 > 
 > I've been able to start up a few games; I'm just going to do a bit of cleanup before committing, though.
 
-# Revision 704
+### Revision 704
 
 > Fix for games which start VIF1 off while the DMA is paused (Crash of the Titans
 > being one of them)
@@ -4647,7 +4647,7 @@
 > 
 > the revision seems fix the unstability issue for fatal frame when framelimit disbaled
 
-# Revision 705
+### Revision 705
 
 > Fixed bug in VIF causing Tenchu &quot;weapons&quot; and some backgrounds not to be
 > displayed which was introduced in r454
@@ -4682,7 +4682,7 @@
 > 
 > tekken5 works on 713 again
 
-# Revision 706
+### Revision 706
 
 > Linux: Fix up the .S files to match recent changes. Make changes to SafeArray to
 > avoid compiler warnings on every file.
@@ -4727,7 +4727,7 @@
 > I have Multithreaded GS on.
 > If anyone can test those games on windows, it would be great.
 
-# Revision 707
+### Revision 707
 
 > wheeeeeee
 > time for some fun edits :D
@@ -4737,7 +4737,7 @@
 > 
 > wheeeeeeeeeeee!
 
-# Revision 708
+### Revision 708
 
 > implemented alot of microVU shit...
 > 
@@ -4786,13 +4786,13 @@
 > 
 > Don't forget the question if you're scarred was it more the &quot;I&quot; part or the part about excretes XD
 
-# Revision 709
+### Revision 709
 
 > LilyPad:  Safely exit fullscreen on escape hack now sends the escape back to
 > PCSX2 as well after un-maximizing the GS window.
 > Minor changes to the general config screen's hack section.
 
-# Revision 710
+### Revision 710
 
 > implemented more microVU 'crap' :D
 > 
@@ -4820,16 +4820,16 @@
 > 
 > yep, i already submitted a patch, but is waiting for someone to apply it. :D
 
-# Revision 711
+### Revision 711
 
 > A fix for some VU clamp functions, by Nneeve.
 
-# Revision 712
+### Revision 712
 
 > Fixed a bug in the new patch code introduced in r669, and applied a patch for
 > ICC from  Issue 69 . Thanks, feal87 :)
 
-# Revision 713
+### Revision 713
 
 > Fixed a silly error (on my part) which stopped the Gran Turismo games loading,
 > looks like it was the same reason Tekken 5 broke too.
@@ -4864,7 +4864,7 @@
 > 
 > Yay! Gran Turismo!
 
-# Revision 714
+### Revision 714
 
 > SPU2-X: Fixed some problems with saving/loading states, when loading from old
 > savestate versions.
@@ -4872,7 +4872,7 @@
 > Pcsx2: Small speedup for the IOP's recClearMem (used a forceinline to cure
 > MSVC's laxidazical inlining)
 
-# Revision 715
+### Revision 715
 
 > added some missing CRC's for the ffx hack when MTGS is enabled
 > 
@@ -4939,7 +4939,7 @@
 > 
 > I'd assume that since it's in the VU code, that function is slated to be rewritten at some point, anyways...
 
-# Revision 716
+### Revision 716
 
 > Don't try this.It will bite you.And it'll be your fault.
 > 
@@ -4994,7 +4994,7 @@
 > 
 > i tried it and it bit me :(
 
-# Revision 717
+### Revision 717
 
 > A frog in a well won't know the ocean.
 > 
@@ -5043,7 +5043,7 @@
 > 
 > Did you say mighty or nightly? :)
 
-# Revision 718
+### Revision 718
 
 > Linux: Straighten up or remove a few Windows/Linux differences in the code
 > (experamental), remove some dead code, fix a mistake in the Linux version of
@@ -5081,7 +5081,7 @@
 > 
 > I think because mpeg.h was written in 1997 or something ;)
 
-# Revision 719
+### Revision 719
 
 > Many small bugfixes and optimizations:
 > * Fixed Memcard init so that Memcard1 isn't default in both slots (oops!)
@@ -5133,7 +5133,7 @@
 > 
 > You should install Linux, where're you from, so I can send you my Ubuntu DVD as a gift ;).
 
-# Revision 720
+### Revision 720
 
 > Linux: inline asm fixes.
 > 
@@ -5162,7 +5162,7 @@
 > 
 > Actually, not FFXII, but I know I've been seeing it recently. I'd better get to bed, though...
 
-# Revision 721
+### Revision 721
 
 > GSdx: Implemented edge anti-aliasing (aa1) for software mode, bios or ffx are
 > good test subjects (not many other games use it). It's still a bit slow but
@@ -5234,13 +5234,13 @@
 > 
 > wtf, no text wrapping, google roxx.
 
-# Revision 722
+### Revision 722
 
 > LilyPad:  GSDX10 + fullscreen + escape workaround that's lamer than the last
 > one, but seems to work much better and should cause no issues with GSDX+DX9,
 > other than a slight delay.
 
-# Revision 723
+### Revision 723
 
 > microVU's upper instruction implementations (second pass) finished (except for
 > clip instruction)
@@ -5276,15 +5276,15 @@
 > 
 > only half part of it, the lower part is wip...
 
-# Revision 724
+### Revision 724
 
 > started on the lower instructions
 
-# Revision 725
+### Revision 725
 
 > more lower instructions implemented
 
-# Revision 726
+### Revision 726
 
 > something.
 > 
@@ -5303,7 +5303,7 @@
 > 
 > it seems that the lower part was completed
 
-# Revision 727
+### Revision 727
 
 > Fixed a bug in memcpy_fast that caused memory corruption on blocks not aligned
 > to 32-bits in length (this might fix the linux memcpy fast problem too).
@@ -5328,7 +5328,7 @@
 > 
 > That's why it wasn't working in Linux. Seems to work nicely now, and I just enabled fast_memcpy by default in Linux for testing.
 
-# Revision 728
+### Revision 728
 
 > nneeve improves the software-emulated FPU accuracy (&quot;Full&quot; mode in Advanced
 > Dialog).
@@ -5344,12 +5344,12 @@
 > 
 > It has nothing to do with &quot;Full&quot; mode. (&quot;Software Emulate MUL&quot; works both with and without &quot;Full&quot;.)
 
-# Revision 729
+### Revision 729
 
 > Minor cleanups to NTFS_CompressFile error handling, and the Linux YUV/RGB
 > thingie.
 
-# Revision 730
+### Revision 730
 
 > GSdx: sse2/ssse3 build fixed
 > 
@@ -5420,7 +5420,7 @@
 > Check your C:\Program Files\Microsoft Visual Studio\VC\include\emmintrin.h file. It looks like wrong\old version of this file. I have no any errors...
 > BTW, what MSVS version you are using?
 
-# Revision 731
+### Revision 731
 
 > wxgui -&gt; New Branch! This is to be an eventual replacement gui of the future for
 > Pcsx2, based on wxGui.  Initial content coming soon.
@@ -5470,7 +5470,7 @@
 > Choose Qt4, WxWidget or Gtk+ are depend on developer's choice, it's probally the same.
 > afaik, pcsx2 for linux is now using gtk, gtk is x-platform rite ?, why not use gtk+ for both linux and windows version
 
-# Revision 732
+### Revision 732
 
 > Pcsx2-wxGui: Initial commit of &quot;non-functional&quot; gui (WIP).  It compiles but
 > doesn't do anything yet (none of the menus have been bound to actions, except
@@ -5494,7 +5494,7 @@
 > 
 > the actual version included is the 2.8.9.
 
-# Revision 733
+### Revision 733
 
 > Folder Structure change: Renamed the 'Win32' folder to 'Windows' for several
 > plugins.  It's technically more correct and alleviates some confusion with the
@@ -5505,12 +5505,12 @@
 > 
 > Now how about consistancy on having the plugin source in src, Src, or directly in its directory? That one's bugged me...
 
-# Revision 734
+### Revision 734
 
 > Pcsx2-newgui: I missed *just one* file in my last commit to the newgui branch.
 > This'll fix it so it compiles. &gt;_&lt;
 
-# Revision 735
+### Revision 735
 
 > Fix the yuv2rgb.cpp issues, per Zeydlitz's patch in  issue 100 . fast_memcpy works
 > in Linux now as of r727, so I'll leave it enabled for a while, and if it seems
@@ -5544,7 +5544,7 @@
 > 
 > p.S. I think if you wrote assembly, you know better how to arrange data, than compiler?
 
-# Revision 736
+### Revision 736
 
 > R3000air; New branch housing my rewrite of the IOP's interpreters and
 > recompilers (also very much a WIP).  Initial commit of branched materials will
@@ -5577,7 +5577,7 @@
 > 
 > Are you trying to grow a PCSX2-tree with hundreds of branches?... :)
 
-# Revision 737
+### Revision 737
 
 > R3000air: A new IOP, from the ground up!  Currently it is Interpreted only, and
 > buggy (doesn't boot, but does run some thousands of instructions before
@@ -5674,7 +5674,7 @@
 > 
 > I think you already know this, but in case if not: http://members.at.infoseek.co.jp/DrHell/ps1/
 
-# Revision 738
+### Revision 738
 
 > Improved PCR/TIMR support -- fixed a case where games would try and read from
 > the PCR multiple times in the same recompiled block, reuslting in bogus values,
@@ -5692,7 +5692,7 @@
 > 
 > This fixes Orphen.
 
-# Revision 739
+### Revision 739
 
 > Fixed a problem in the new VU clip flag code that a history of the flag is
 > cleared wrongly in a certain situation. Unfortunately the problem in GoW is
@@ -5722,7 +5722,7 @@
 > 
 > The GOW problem is not the clip flag being forgotten, but it issues double CLIP's (one straight after the other) and it has to use the most recent result to get the next calculation correct, which is why i put that bit of code in to update the flag, but due to other recent changes this no longer functions (unless you tick the option)
 
-# Revision 740
+### Revision 740
 
 > Added some preliminary exception handler code to the PCR's.  No point in
 > finishing it right now since the rest of the EE's exception handler is still in
@@ -5733,11 +5733,11 @@
 > 
 > Causes the GS window to freeze on init with speed hacks on. Not fixed in later revisions until 744 at the time of writing this
 
-# Revision 741
+### Revision 741
 
 > Fixed my stupid mistakes in the previous commit.
 
-# Revision 742
+### Revision 742
 
 > cleaned up some code (knocked off 100+ lines in Alloc.inl), and implemented
 > 'ESUM' opcode.
@@ -5853,13 +5853,13 @@
 > It's his own rewrite project so nobody else has really to check whether the code is right or not or even when the code was implemented so i think
 > so long as he knows where he implemented what the commit log should not matter...
 
-# Revision 743
+### Revision 743
 
 > FPS2BIOS.
 > Small changes to makefile to enable code to compile out of the box. Fix to
 > romdir.c to avoid uninitialised data being written to output.
 
-# Revision 744
+### Revision 744
 
 > nneeve fixed min/max FPU opcodes to be more precise when running in &quot;Full&quot; clamp
 > mode.
@@ -5903,7 +5903,7 @@
 > 
 > Yeah I can confirm this. Pcsx2 break in BIOS loding from rev 739
 
-# Revision 745
+### Revision 745
 
 > Fixed the bug in r740 that broke speedhacks; and improved the PERF support a bit
 > more using bitfields and more correct mode tests.
@@ -5913,7 +5913,7 @@
 > 
 > Thanks! Ahh much better with speed hacks =P
 
-# Revision 746
+### Revision 746
 
 > More work on the PERF counters.  Counters now selectively count or don't count
 > depending on mode (which should keep some games happier which might try and use
@@ -5935,7 +5935,7 @@
 > 
 > I don't think I ever said that, but whatever :P
 
-# Revision 747
+### Revision 747
 
 > Added option to control PCSX2 volume only with volume keys, instead of global
 > windows volume.  Release shift, control, and alt on deactivate.  Fix for
@@ -5958,23 +5958,23 @@
 > 
 > For most apps, default volume level is 100% and can't be increased.  As a result, I keep my system volume a little on the high side so I can turn down app volume to suit me.  Problem is most everything has to be turned down a little, but at least I can adjust everything to a level I like.
 
-# Revision 748
+### Revision 748
 
 > Minor PERF fixups -- moved the diagnostic msg to a less spamming-like area (on
 > PCCR assignment, rather than on PCR update).
 
-# Revision 749
+### Revision 749
 
 > optimized some stuff, and implemented all EFU opcodes.
 > note: most of the microVU EFU opcodes are implemented with completely different
 > algorithms than zerorecs. this might prove to be more accurate, but i mainly did
 > it to avoid using x87 FPU instructions (since i'm using mmx regs for storage).
 
-# Revision 750
+### Revision 750
 
 > implemented ERCPR (seems i forgot about it on my last update).
 
-# Revision 751
+### Revision 751
 
 > some tweaks based on some optimization tips jake found.
 > the idea is that with SSE, doing operations that don't modify all the vectors
@@ -5989,7 +5989,7 @@
 > asm optimizations are always good
 > (on a side note ... funny how the many positive comments abruptly ended around the first normal change log^^)
 
-# Revision 752
+### Revision 752
 
 > Fixed a bug that caused pcsx2 to crash when loading/saving savestates using the
 > &quot;other...&quot; menu option.
@@ -6010,12 +6010,12 @@
 > 
 > TNX! But, ESC Hack not working, fix it, please.
 
-# Revision 753
+### Revision 753
 
 > R3000air branch updates -- added Instruction disassembler and diagnostic info.
 > (Merged all relevant trunk revisions.)
 
-# Revision 754
+### Revision 754
 
 > microVU recs: fixed a bug in LQ, and implemented LQI and LQD.
 > 
@@ -6024,12 +6024,12 @@
 > 
 > question: Any particular reason you nuked the const modifiers on the various SIMD tables?
 
-# Revision 755
+### Revision 755
 
 > R3000air branch: Interpreter working nicely now booting games.  IT's (inredibly
 > slow* but it's booting. :)
 
-# Revision 756
+### Revision 756
 
 > Linux: Bring in sync with recent changes. (as usual)
 > 
@@ -6060,7 +6060,7 @@
 > 
 > I'd thought about revising the command line args for a while. I'd just never gotten around to it...
 
-# Revision 757
+### Revision 757
 
 > Linux: Fix Final Fantasy XII. (memcmp_mmx appeared to be freezing MMX and not
 > thawing it, and it didn't freeze it in Windows.) Comment out some unused code.
@@ -6072,7 +6072,7 @@
 > 
 > Looks like I deleted a semicolon in IopDma.cpp without noticing it. I'll take care of that next commit...
 
-# Revision 758
+### Revision 758
 
 > Should warn when can't write to config files.  Getting sick of repeated posts by
 > the unwashed masses about this (Though also find it bizarre that Vista chooses
@@ -6142,16 +6142,16 @@
 > 
 > My only difficulty with that is where to store the location of the ini files...
 
-# Revision 759
+### Revision 759
 
 > Linux: memcpy_fast seems stable enough on Linux, so I'm removing the switch, and
 > turning it on by default.
 
-# Revision 760
+### Revision 760
 
 > implemented some more opcodes...
 
-# Revision 761
+### Revision 761
 
 > Minor fixes to the IOP Interpeter and const prop regarding the SLTIU
 > instruction.
@@ -6159,7 +6159,7 @@
 > Removed the rest of the references to the UseGui global boolean since it wasn't
 > used anymore.
 
-# Revision 762
+### Revision 762
 
 > Some header work, get rid of some dead code, and rename PsxCommon.h.
 > 
@@ -6168,7 +6168,7 @@
 > 
 > fatal frame is broken when take photo, 720 is ok.
 
-# Revision 763
+### Revision 763
 
 > R3000air branch: Interpreter is pretty much finished now (tho not extensively
 > tested at this point).  Performance is roughly 15-25% better than the old IOP
@@ -6201,17 +6201,17 @@
 > 
 > This is great can't wait it to be applyed in emu :P
 
-# Revision 764
+### Revision 764
 
 > pcsx2-wxgui: maintenence merging of trunk revisions into the brance (always a
 > good idea to update branches after header file renames)
 
-# Revision 765
+### Revision 765
 
 > cleanup: moved 'software emulate mul' to gamefixes section since it seems to
 > only be needed by 1 game.
 
-# Revision 766
+### Revision 766
 
 > Preliminary work on a new version of the plugin api. Not hooked up, and very
 > subject to change. Mainly committed both for backup, and for other devs to mess
@@ -6358,15 +6358,15 @@
 > 
 > SSSPSX's crashes are due to what I'd call an SSSPSX bug.  I suspect it's not opening the plugins and subclassing the GS window in the same order it closes them and unsubclasses the GS window.  As a result, any pad plugin that subclasses the GS window (Only mine?) causes a crash.  Without source code, hard to be sure.  Works perfectly with epsxe and PSXEven, though, both with and without the fullscreen escape hack enabled.
 
-# Revision 767
+### Revision 767
 
 > Forgot two files.
 
-# Revision 768
+### Revision 768
 
 > forgot to commit this...
 
-# Revision 769
+### Revision 769
 
 > wx: Get the wx port to compile in Linux. (Note: will not actually run games at
 > this stage.)
@@ -6398,14 +6398,14 @@
 > 
 > @ntcong.it: Keep in mind we're learning wx as we write this, so this may not be the best code in the world initially...
 
-# Revision 770
+### Revision 770
 
 > Further work on the block manager.
 > 
 > Grandia 2 is still broken but this is a little faster, less clear happy and
 > &quot;impossible block clearing failures&quot; shouldn't occur any more.
 
-# Revision 771
+### Revision 771
 
 > Adjusted the backwards timing on GIF for intermediate transfers, this resolves
 > issue101
@@ -6425,13 +6425,13 @@
 > 
 > i think there was a modification made to savestates in a plugin, which caused it not to work for me (as i had older plugins) but i got it sorted
 
-# Revision 772
+### Revision 772
 
 > Fixed a slight error in my last commit, fixed a bug from another previous commit
 > and put in rama's hack for FFX which was bugged from r604, i know why its
 > happening, but how to solve it properly is the issue.
 
-# Revision 773
+### Revision 773
 
 > Disabled whole program optimization for dev builds, it really isn't needed for
 > development builds, all it does is slows us down :P
@@ -6441,7 +6441,7 @@
 > 
 > Yeh, good thing :)
 
-# Revision 774
+### Revision 774
 
 > Grandia 2 is playable again.  The old block manager was incorrectly clearing a
 > block which didn't need clearing and thus masking this constprop bug.
@@ -6466,15 +6466,15 @@
 > 
 > Thanks! hope that works.
 
-# Revision 775
+### Revision 775
 
 > wx: Add a logging dialog box, and a debug menu.
 
-# Revision 776
+### Revision 776
 
 > Realised that I probably broke MOVZ/N with my last commit and tried again.
 
-# Revision 777
+### Revision 777
 
 > Made a rough start to what will hopefully be helpful in the future with dma
 > timing and control. So VIF1 (and MFIFO) now have a restructured layout, i have
@@ -6508,12 +6508,12 @@
 > 
 > yeh old savestates will no longer work :P
 
-# Revision 778
+### Revision 778
 
 > Made constant register saving more simple and certain.  Grandia 2 is probably
 > the only game that this would've fixed, but maybe there are others.
 
-# Revision 779
+### Revision 779
 
 > Plugin APIs:  Restored pDsp, renamed to pDisplay for clarity (Though arcum42's
 > right and about needing documentation).  Renamed PADinit for psx emulator
@@ -6534,7 +6534,7 @@
 > 
 > btw: I suggest to pass &quot;char *configPath&quot; as constant, plugins should never change the working/config path, that will lead to problems if it happened to other plugins and the emu.
 
-# Revision 780
+### Revision 780
 
 > Plugin APIs: Corrected a few things that got missed when I committed initially.
 > Moved the ini path passing to a separate function. Restored a few functions I'd
@@ -6555,18 +6555,18 @@
 > 
 > I think there is a typo in GSApi.h, SGSconfigpath instead of GSconfigpath :p
 
-# Revision 781
+### Revision 781
 
 > The joys of unrestrained find/replace. :(
 
-# Revision 782
+### Revision 782
 
 > Rewrite immediate jumps from the block manager instead of having dispatchers to
 > do this at execution time.
 > 
 > Should be a tad faster.
 
-# Revision 783
+### Revision 783
 
 > Fixed a problem around the VU clip code, introduced in r659. GoW and Persona
 > (and more) now work without a gamefix.
@@ -6583,15 +6583,15 @@
 > 
 > well done :)
 
-# Revision 784
+### Revision 784
 
 > Removed a VU Clip gamefix.
 
-# Revision 785
+### Revision 785
 
 > Forgot this.
 
-# Revision 786
+### Revision 786
 
 > LilyPad:  Removed &quot;Axis&quot; binding buttons.  Try to autodetect full axis bindings
 > instead, also a dropdown in case that fails.  Experimental, untested PADFreeze()
@@ -6602,11 +6602,11 @@
 > 
 > Fixed a bug with full axis binding, too...  Since no one has mentioned it, and it's been around since 0.9.5, guess not a whole lot of people need/care about it, anyways.
 
-# Revision 787
+### Revision 787
 
 > Linux: Bring the gamefixes dialog up to date.
 
-# Revision 788
+### Revision 788
 
 > Plugin APIs:  Now that I've figured out how multitaps work, fixed SIO API so it
 > can theoretically actually work.
@@ -6644,7 +6644,7 @@
 > Vsync works here, but it instantly halves fps on any short stutter.
 > So except your game usually runs 80fps minimum, it will be annoying :p
 
-# Revision 789
+### Revision 789
 
 > Plugin APIs: Added the changes in r788 to PluginCallbacks.h. Changed the config
 > path function to be one of the general functions, not plugin specific, and it
@@ -6669,7 +6669,7 @@
 > 
 > OTOH, I'm perfectly willing to take that SIO wrapper, and apply it to ZeroPad, and if gabest applies it to his pad plugin, we have most of the bases covered. (Except for SSSPSXPad, anyways...)
 
-# Revision 790
+### Revision 790
 
 > LilyPad:  Fixed some binding stuff that some incompetant person broke in his
 > last release.  PADfreeze fixed so should work when called twice (Once for pad 1,
@@ -6680,7 +6680,7 @@
 > 
 > Just to be clear...  The aforementioned person is myself.
 
-# Revision 791
+### Revision 791
 
 > Save States:  Added PADfreeze calls to PCSX2, though they're currently only
 > implemented by LilyPad.  Also fixed a bug where a save state would failed to
@@ -6731,7 +6731,7 @@
 > 
 > Found it :P
 
-# Revision 792
+### Revision 792
 
 > implemented all vu lower instructions (second pass).
 > 
@@ -6824,7 +6824,7 @@
 > hmm yeah that works :D
 > i had thought about that trick before, but initially i thought it wouldn't work for all possible values, but after reviewing it again, it does seem to work :P
 
-# Revision 793
+### Revision 793
 
 > Looks like the new PCR/TIMR code wasn't called correctly in recMFC0.
 > This broke Fatal Frame (yes, again..).
@@ -6851,28 +6851,28 @@
 > 
 > Yeah, looks like an oops.  I deleted some code by accident.
 
-# Revision 794
+### Revision 794
 
 > LilyPad:  Lots of new code that (ideally) makes absolutely no difference.  And a
 > fix for saving rumble settings in PADfreeze.
 
-# Revision 795
+### Revision 795
 
 > seems i had misunderstood ACC's pipeline rules.
 > turns out there only needs to be 1 instance of it, so i had to fix all opcodes
 > that use ACC.
 
-# Revision 796
+### Revision 796
 
 > LilyPad: Couple GUI fixes and cleanups, with intention of releasing soon.  Added
 > mysteriously missing check for binding same control on different pads, fixed
 > rearranged pad type stuff.
 
-# Revision 797
+### Revision 797
 
 > work in progress stuff...
 
-# Revision 798
+### Revision 798
 
 > Disabled global optimization properly, and enabled Incremental Link, on devel
 > builds.  Minor code changes compile fairly instantly now. ;)  I'll make some
@@ -6884,7 +6884,7 @@
 > 
 > Optimized the AtomicExchange implementations for MSVC.
 
-# Revision 799
+### Revision 799
 
 > LilyPad: fix0red the save state reload crash (memset overflow randomly null'ed
 > the global dm variable and other things).
@@ -6909,12 +6909,12 @@
 > 
 > Indeed, but you guys keep a clean issues list, unlike Dolphin project, and i wouldn't like to see it cluttered with stuff that is likely to be fixed due to the obviousness of the issue. Will report more often from now on though!
 
-# Revision 800
+### Revision 800
 
 > Emitter: encode negative 8 bit immediates for some instructions and EAX forms
 > for MOV
 
-# Revision 801
+### Revision 801
 
 > more W.I.P. stuff..
 > 
@@ -6944,16 +6944,16 @@
 > 
 > eh, i meant 'efficiency' :p
 
-# Revision 802
+### Revision 802
 
 > LilyPad:  Minor GUI rearrangements and attempts to beautify.  Relabeled &quot;Hacks&quot;
 > that aren't really all that hackish.  To be released as 0.9.11.
 
-# Revision 803
+### Revision 803
 
 > xpad: repaired broken keyboard event forwarding to pcsx2
 
-# Revision 804
+### Revision 804
 
 > Improved CDVD seek timing; should speed up some games that had abnorally long
 > load times -- hopefully without breaking other games. (testing needed)
@@ -6984,7 +6984,7 @@
 > or
 > static const uint Cdvd_FastSeek_Cycles = (PSXCLK*30) / 1000;		// average number of cycles per fastseek (30ms)
 
-# Revision 805
+### Revision 805
 
 > Fixed a bug in the vtlb constprop support (stores weren't using the right
 > macro).
@@ -6997,7 +6997,7 @@
 > 
 > Gah I keep saying stores, but it was actually Loads. &gt;_&lt;
 
-# Revision 806
+### Revision 806
 
 > R3000air: Revamped the interpreter's setup to use some nifty virtualized
 > functions for super-compact and clean interpretation + constprop + optimization
@@ -7006,20 +7006,20 @@
 > 
 > (merged trunk revisions to current)
 
-# Revision 807
+### Revision 807
 
 > Removed unnecessary rs flushes for loads and stores
 
-# Revision 808
+### Revision 808
 
 > Save a few bytes on const flushing using 5 byte eax movs for 0 and -1 instead of
 > 10 byte immediate movs.
 
-# Revision 809
+### Revision 809
 
 > Minor optimizations to vssprintf.
 
-# Revision 810
+### Revision 810
 
 > R3000air:
 > * Added support for the R3000A's DIV unit (runs mult/div instructions parallel
@@ -7070,22 +7070,22 @@
 > 
 > Kenz: You must manually do Svn update your /Common and /3rdparty folders, if using the r3000air branch.  That will fix your errors.
 
-# Revision 811
+### Revision 811
 
 > pcsx2: got rid of the compile warning.
 > microVU: minor changes/cleanup.
 
-# Revision 812
+### Revision 812
 
 > Added a BastTaskThread class to the threading tools.
 
-# Revision 813
+### Revision 813
 
 > Implemented more correct support for the IOP's &quot;isc bit&quot; (bit 16 on the COP0
 > status register), which in turn allowed me to simpify some of the IOP's memory
 > access and paging logic.
 
-# Revision 814
+### Revision 814
 
 > More changes to the IOP's memory model.  Some of these are experimental and
 > might cause problems (needs testing).  Quick rundown:
@@ -7102,7 +7102,7 @@
 > * The IOP's SIF register space is only 256 bytes, and then mirrored repeatedly
 > through it's 64k page at 0x1d00.
 
-# Revision 815
+### Revision 815
 
 > Major overhaul of the savestate system!
 > 
@@ -7130,23 +7130,23 @@
 > 
 > does(/should) this solve the IPU issues with savestates?
 
-# Revision 816
+### Revision 816
 
 > LilyPad:  Svn release builds now have svn numbers, some configuration
 > load/save/populate code cleanup.  Two additional checkboxes that at the moment
 > do absolutely nothing useful, so don't get too excited, probably be quite a
 > while before I get around to hooking everything up...
 
-# Revision 817
+### Revision 817
 
 > A few very minor comment cleanups; getting all my code branches in sync for when
 > I hit the road today.
 
-# Revision 818
+### Revision 818
 
 > Linux: Fix a minor breakage in the gui code I just noticed...
 
-# Revision 819
+### Revision 819
 
 > Fix for some random slowdown introduced in 815 (bad cacheline coloring caused a
 > random 30% speed drop when not using speedhacks) &gt;_&lt;
@@ -7165,28 +7165,28 @@
 > 
 > Sorry,ignore my post...after I reinstall my windows I forget to add the common folder back to my update program(the common folder was rev 798)
 
-# Revision 820
+### Revision 820
 
 > Linux: Make some of the assembly look a bit better. Change the
 > PCSX2_ALIGNED_EXTERN defs a bit.
 
-# Revision 821
+### Revision 821
 
 > wxgui branch: Full merge of trunk into the new wxgui, including a revision from
 > way long ago that somehow got missed (when I renamed Windows folders in some
 > plugin dirs)
 
-# Revision 822
+### Revision 822
 
 > Nneeve worked a bit on our lovely floating point cpu's (mis)ability to do rsqrt
 > the way the ps2 does.
 > Should be better now ;)
 
-# Revision 823
+### Revision 823
 
 > Get rid of some duplicated code in cpuException...
 
-# Revision 824
+### Revision 824
 
 > LilyPad:  Fixed PADfreeze bug.  Also some stuff that shouldn't do much yet.
 > 
@@ -7210,11 +7210,11 @@
 > 
 > Thanx alot, didn't notice since I debug with earlier revision builds..
 
-# Revision 825
+### Revision 825
 
 > microVU: implemented first pass for upper instructions.
 
-# Revision 826
+### Revision 826
 
 > GSdx: a few games should be sharper (example: persona 4, guitar hero), blurring
 > effect done inside the output merger is overridden when detectable, hope nothing
@@ -7288,17 +7288,17 @@
 > - dq5 also used the output merger for blurring, just a bit different
 > - gt4 does not seem to do anything suspicious there
 
-# Revision 827
+### Revision 827
 
 > Linux/SPU2-X: A bit more work on the Linux port of SPU2-X.
 
-# Revision 828
+### Revision 828
 
 > 2 more things by Nneeve. Let's see:
 > A few changes to the full fpu mode, so it behaves as erratical as the ps2 fpu.
 > And a fix for a MMI opdcode.
 
-# Revision 829
+### Revision 829
 
 > Buildsystem improvements - Added two new property sheets for Incremental Linking
 > and Global Linking.  Incremental Linking is fast and allows for Edit and
@@ -7325,22 +7325,22 @@
 > 
 > Ok, I'll set it up so that Edit and Continue is disabled by default.  I don't think it's a very useful feature anyway.
 
-# Revision 830
+### Revision 830
 
 > microVU: implemented CLIP instruction + minor changes...
 
-# Revision 831
+### Revision 831
 
 > microVU: moved stuff around, and implemented some other stuff... also added the
 > file microVU_Analyze.inl to project.
 
-# Revision 832
+### Revision 832
 
 > Linux: Fix up console logging so it both doesn't insert newlines every time the
 > color is changed, and doesn't log the color change codes in logs, as unless you
 > are using a console based text editor, it's harder to read.
 
-# Revision 833
+### Revision 833
 
 > Linux: All right, this will have to be fixed properly at some point, but hack in
 > a printf so that Linux users can at least see the exact exception games crash on
@@ -7375,7 +7375,7 @@
 > 
 > Which it should have been. Of course, one could argue that it shouldn't be displaying that either, but at least it's more informative... :)
 
-# Revision 834
+### Revision 834
 
 > GSdx:
 > - more thorough blur detection
@@ -7445,14 +7445,14 @@
 > 
 > Will try with Gran Turismo 4, for some reason in previous revs the higher the internal res, the blurrier the game became, i'll try this rev tonite.
 
-# Revision 835
+### Revision 835
 
 > - Various fixes to MMI and more changes to opcodes to mimic ps2 behavior, thanks
 > to Nneeve.
 > - Brought back a gamefix for Persona games. They still have missing geometry
 > without it (VU clip flag problem)
 
-# Revision 836
+### Revision 836
 
 > microVU: backing up current code, going to have to rethink some things :/
 > 
@@ -7471,13 +7471,13 @@
 > 
 > lol
 
-# Revision 837
+### Revision 837
 
 > wxNewGui: Cleanups of the Logging dialog layout (yet unfinished).. added some
 > helper functions for common dialog layout stuff.  Still learning my way around
 > wx. :/
 
-# Revision 838
+### Revision 838
 
 > LilyPad:  Loading savestates made with other pad plugins should work a bit
 > better.
@@ -7501,11 +7501,11 @@
 > unfocused/refocused.&quot;
 > Oh, at last :P
 
-# Revision 839
+### Revision 839
 
 > LilyPad:  Fixed logging bug, log slightly more data.
 
-# Revision 840
+### Revision 840
 
 > GSdx: disabled blurring can be re-enabled in the settings or with the END key,
 > the image shifting is corrected back to 1 pixel even if the internal rendering
@@ -7571,7 +7571,7 @@
 > 
 > Looks awesome in 4096x4096 tho :P.
 
-# Revision 841
+### Revision 841
 
 > GSdx: persona 4 character shadow error fixed, might break other things (hope it
 > doesn't :P)
@@ -7645,17 +7645,17 @@
 > 
 > Dunno if its this revision, but the annoying ghosting in digital devil saga is fixed :)
 
-# Revision 842
+### Revision 842
 
 > Linux: A little bit of catchup with Windows; Add the VU Clip hack back in for
 > Persona.
 
-# Revision 843
+### Revision 843
 
 > Replaced more SysPrintf's with Console:: functions then I want to think about. A
 > few minor changes in passing, mainly format-related.
 
-# Revision 844
+### Revision 844
 
 > Since WriteLn is used for logging, and it automatically appends newlines, remove
 > a bunch of legacy newlines from various logging functions.
@@ -7680,7 +7680,7 @@
 > 
 > I hate Windows/Linux differences. :(
 
-# Revision 845
+### Revision 845
 
 > LilyPad:  PADfreeze() now saves state of current poll, just in case it hasn't
 > been completed.  In practice, state never seems to be saved in the middle of a
@@ -7690,12 +7690,12 @@
 > to wait for your pad to be initialized before loading older states for picky
 > games, like you do when using states saved with other pad plugins.
 
-# Revision 846
+### Revision 846
 
 > Added a new CheckedStaticBox panel, which is something I like to use a lot
 > (semi-working test use in frmLogging).
 
-# Revision 847
+### Revision 847
 
 > Included Nneeve's recent fixes to DIV / DIVU instructions, regarding MIPS
 > specific behavior in div by 0and div by -1 scenarios.
@@ -7714,7 +7714,7 @@
 > 
 > hm the Harddrive is dying? this is indeed bad.
 
-# Revision 848
+### Revision 848
 
 > - Nneeve fixed the Tri-Ace gamefix so Gradius5 doesn't crash with it enabled
 > anymore.
@@ -7777,12 +7777,12 @@
 > 
 > Then it'll just be up to Gabest to remove it from GSDX, and Zeydlitz to remove it from ZZogl...
 
-# Revision 849
+### Revision 849
 
 > Fix the vu interpreter thing again. This should be right now (according to
 > cotton, blame him if its not!) :p
 
-# Revision 850
+### Revision 850
 
 > General cleanup in Gif.cpp &amp;&amp; IPU.cpp. Did a bit of refactoring in Gif.cpp.
 > Moved the path3hack to patches.
@@ -7828,7 +7828,7 @@
 > 
 > Freaks. :D
 
-# Revision 851
+### Revision 851
 
 > LilyPad:  Fixed bug detecting enabled multitap pads.  Multitap support now seems
 > to be working on the LilyPad side of things now.  At least it seems to work with
@@ -7838,7 +7838,7 @@
 > Still need to hook it up to the PCSX2 GUI and figure out how to say the extra
 > memcard slots are all empty.
 
-# Revision 852
+### Revision 852
 
 > ZeroGS OpenGL/Linux: Took out the FFX hack, and turned it on by default. Removed
 > a few options that weren't doing anything, and added a few into the Linux list
@@ -7858,7 +7858,7 @@
 > 
 > aren't there some games wich tend to crash when the FFX Hack is forced on?
 
-# Revision 853
+### Revision 853
 
 > LilyPad, Plugin APIs:  Slightly changed how multitap API additions work.  Now
 > enabling is handled completely by the pad plugin.  If anyone ever really feels
@@ -7866,7 +7866,7 @@
 > 
 > Also add some documentation to PadApi.h.
 
-# Revision 854
+### Revision 854
 
 > Pcsx2:  Added experimental mtap support, must be enabled through pad plugin.
 > Fixed bug in default PADfreeze function that would fail to load states created
@@ -7881,15 +7881,15 @@
 > 
 > Also, I updated the SaveState format, but save states should be backwards compatible.
 
-# Revision 855
+### Revision 855
 
 > LilyPad:  One more quick bug fix in mtap stuff.
 
-# Revision 856
+### Revision 856
 
 > Forgot to remove a couple debug lines.
 
-# Revision 857
+### Revision 857
 
 > More work on Gif.cpp &amp; IPU.cpp. Got fed up with straightening IPU.cpp up by
 > hand, so I ran Artistic Style on it, and then strightened the results out.
@@ -7972,11 +7972,11 @@
 > 
 > No, shouldn't be. Except it looks better now ;)
 
-# Revision 858
+### Revision 858
 
 > Add dmaIPU0 &amp; dmaIPU1 externs. :(
 
-# Revision 859
+### Revision 859
 
 > LilyPad:  Fixed a binding bug due to old debug code still hanging around, added
 > ability to swap pad bindings (Right-click context menu).
@@ -8060,32 +8060,32 @@
 > 
 > I vibrate until I receive a signal not to, while SSSPSX vibrates for 10 milliseconds and then stops.  If GOW doesn't tell me to stop vibrating, I don't.
 
-# Revision 860
+### Revision 860
 
 > miscellaneous microVU changes...
 
-# Revision 861
+### Revision 861
 
 > microVU: some lower opcode changes...
 
-# Revision 862
+### Revision 862
 
 > More cleanup. Ran Artistic Vision on a few of the files rama had suggested, and
 > did a few changes that make things easier to read. Still more work to be done
 > here...
 
-# Revision 863
+### Revision 863
 
 > removed an incompatible option from devel builds (it refuses to build),
 > presumably whoever changed it wanted the debug option on, so ive removed the
 > optimization.
 
-# Revision 864
+### Revision 864
 
 > Fixed issue with DBZ Tenchaichi 2 not booting, also fixed line endings for the
 > logging to file, man that was hard to read!
 
-# Revision 865
+### Revision 865
 
 > Set zlib to use fast compression for savestate (big speedup for when making
 > savestates).
@@ -8099,7 +8099,7 @@
 > 
 > Save states are much faster now. Thanks a lot.
 
-# Revision 866
+### Revision 866
 
 > Fix for crash of the titans, unbroke FF12 in my last commit, fixed a couple of
 > other things. Now handles DMAs which are enabled while the DMAC is stopped, so
@@ -8121,7 +8121,7 @@
 > 
 > probably :p
 
-# Revision 867
+### Revision 867
 
 > Fix for Crash N Burn
 > 
@@ -8168,7 +8168,7 @@
 > 
 > you can get it from the official forums
 
-# Revision 868
+### Revision 868
 
 > GSdx: just increasing the revision number of gsdx to test something...
 > 
@@ -8192,7 +8192,7 @@
 > 
 > Replaced individual pointers to the privileged registers with a large struct, so the compiler only has to care about one pointer now, but I did not notice any problem with it.
 
-# Revision 869
+### Revision 869
 
 > wxGui branch: More improvements to CheckedStaticBox.  It's mostly complete now,
 > and I'll likely move on to implementing some new dialog boxes now.
@@ -8209,7 +8209,7 @@
 > 
 > Someone correct me if I'm wrong.
 
-# Revision 870
+### Revision 870
 
 > LilyPad:  Fixed a bug in list of bindings when go to config screen after running
 > Pcsx2 for a bit, and some devices enabled on the config screen were not enabled
@@ -8218,7 +8218,7 @@
 > 
 > Also bug fix for cursor clipping rectangle not being reset after window resize.
 
-# Revision 871
+### Revision 871
 
 > I don't think we really need someone's random Thumbs.db file on the SVN.
 > 
@@ -8227,7 +8227,7 @@
 > 
 > Not really worth its own commit, but Thumbs.db files spewed everywhere just annoys me.
 
-# Revision 872
+### Revision 872
 
 > Increased the MTGS ringbuffer from 2 to 8mb. Fixes slowness in games with lots
 > of data moving.
@@ -8306,7 +8306,7 @@
 > 
 > Sorry, I said Jake :P I meant ramapcsx2. I was reading the changelogs and got confused when writing this. Anyway, sorry rama for the mistake. And Thanks very much again and again =)
 
-# Revision 873
+### Revision 873
 
 > GSdx: updated the delay loaded directx dlls to match the latest sdk
 > 
@@ -8325,7 +8325,7 @@
 > 
 > There are modded 'hacks' of DX10 available that do work on XP, so long as you have a DX10 compliant video card.  They get updated later tho, since obviously they're not a microsoft thing.
 
-# Revision 874
+### Revision 874
 
 > A few tweaks to more often called functions = general speedup :)
 > 
@@ -8362,16 +8362,16 @@
 > 
 > Nope the speedup really is here, i get about 5-12 fps+ in MGS3 and about 3-6+ in God of War, didn't tested my other games yet, anyway thanks Rama
 
-# Revision 875
+### Revision 875
 
 > wxGui Branch: Added some console logging code (not yet finished).  Can't really
 > use wxWidgets built in version because it's not extensible (grr).
 
-# Revision 876
+### Revision 876
 
 > wxGui branch: Merged with trunk (2 weeks of changes!)
 
-# Revision 877
+### Revision 877
 
 > Shortcut for intc_stat reads. Speeds up games that use it a lot.
 > 
@@ -8385,7 +8385,7 @@
 > 
 > Thanks for all those tweaks Rama. I come along observing Pcsx2 for a long time, I know that those little improvements makes a great difference in the end. An 1 Fps gain tweak is worth gold xD
 
-# Revision 878
+### Revision 878
 
 > &lt;cotton&gt;for april fools i can put on my next commit that microVU is finished and
 > doubles fps
@@ -8418,7 +8418,7 @@
 > junrgao:
 > is the green screen problem is solved, but GoW2 PAL version at the end of the mission (the cavern hand) the game freezes on the movies and does not go ahead .... sorry my English
 
-# Revision 879
+### Revision 879
 
 > Still messing with Sif, Vif, and SPR.
 > 
@@ -8450,7 +8450,7 @@
 > 
 > It'll be fixed in a moment.
 
-# Revision 880
+### Revision 880
 
 > How that compiled with a space missing, I may never know...
 > 
@@ -8472,7 +8472,7 @@
 > 
 > Right, but anything trying to access &quot;value&quot; should have errored out. Unless it's unused, anyways...
 
-# Revision 881
+### Revision 881
 
 > wxGui branch: major progress on many fronts!
 > 
@@ -8490,7 +8490,7 @@
 > * Main window and console log window record and restore window positions
 > between runs (only partially implemented yet)
 
-# Revision 882
+### Revision 882
 
 > wxGui branch: Moved and renamed some files and classes.  I'm quite a bit more
 > fond of the C# / Java naming schemes for forms and dialogs over the wxGlade
@@ -8536,7 +8536,7 @@
 > 
 > Yeah I hadn't even bothered to test compilation of release builds on that branch yet.  Noit much point after all -- it doesn't actually run anything yet. :)
 
-# Revision 883
+### Revision 883
 
 > Implemented some more vtlb optimizations: Regalloc should be working a bit
 > better now, and removed some unneeded code on the LWL/SDL/etc interpreter
@@ -8545,13 +8545,13 @@
 > Emitter: Added Rm/RmOffset forms for AND32 - Untested.  I'm pretty sure they're
 > valid instructions but I could be wrong.
 
-# Revision 884
+### Revision 884
 
 > More vtlb optimizations: Switched over to full const resolution of the TLB, and
 > added a shortcut for the INTC_STAT register (replacing the one rama added to
 > HwRead.cpp a couple days ago).
 
-# Revision 885
+### Revision 885
 
 > Final pass of today's vtlb optimizations: Improved the codegen for const-
 > propagated direct reads and writes (very minor optimization).
@@ -8618,12 +8618,12 @@
 > Read here for a more detailed explanation
 > http://forums.pcsx2.net/thread-5503-post-36430.html#pid36430
 
-# Revision 886
+### Revision 886
 
 > T/D flag interrupting was missing on the VUs.
 > Nneeve implemented it :)
 
-# Revision 887
+### Revision 887
 
 > GSdx: the BoF5 speed fix
 > 
@@ -8684,12 +8684,12 @@
 > 
 > SO, long story short; you need to install the latest windows platform SDK. Here it is, in .exe or web install form: http://www.microsoft.com/downloads/details.aspx?displaylang=en&amp;FamilyID=e6e1c3df-a74f-4207-8586-711ebe331cdc
 
-# Revision 888
+### Revision 888
 
 > Oh well, a problem with the T/D flag code made the bios screw up.
 > Since it can't be fixed without further code in superVU, full revert for now :/
 
-# Revision 889
+### Revision 889
 
 > Fixed a bug from an earlier vtlb commit that caused some slowdown when INTC_HACK
 > was disabled.  Turns out games spinning on INTC_STAT don't do it in a way that
@@ -8705,14 +8705,14 @@
 > 
 > Oops. Sorry, miss a revision to comment :-(.
 
-# Revision 890
+### Revision 890
 
 > wxGui branch: Fixed Release build errors, removed WinMain.cpp and Remote
 > Debugger stuff from the build project (slowly but surely eliminating
 > dependencies on old code!!), and added AboutBoxDialog files, which I plan to
 > work on next.  (gotta have an about box!)
 
-# Revision 891
+### Revision 891
 
 > Fiddle with ProcessFKeys a bit, and hack in a key to turn logging on and
 > off(F10).
@@ -8735,15 +8735,15 @@
 > 
 > Yeah, only checked the dev build, mainly because I was testing both Windows and Linux, and it slipped through the cracks. Easily fixed.
 
-# Revision 892
+### Revision 892
 
 > Patch r891 so the release build builds.
 
-# Revision 893
+### Revision 893
 
 > Multitap should now work in BIOS (Oops).
 
-# Revision 894
+### Revision 894
 
 > wxGui branch: Finished the About Box!
 > 
@@ -8753,7 +8753,7 @@
 > oops, this is a partial commit which does NOT compile.
 > I'll have a compiling commit soon.
 
-# Revision 895
+### Revision 895
 
 > VU:
 > fixed 1-cycle branch delays
@@ -8797,7 +8797,7 @@
 > 
 > Finally, you are here!
 
-# Revision 896
+### Revision 896
 
 > Fixed devel building again, assumably as jake turned the optimizations back on
 > that he didnt want them off.
@@ -8812,7 +8812,7 @@
 > 
 > it was saying /Ox and /ZI are incompatible and refused to build with them on, so i turned /ZI off completely, then moaned it needed /Zi or /ZI for minimal rebuild, but the updated one puts /Zi on, its happy with that :p
 
-# Revision 897
+### Revision 897
 
 > went a bit mental lol :P
 > 
@@ -8828,18 +8828,18 @@
 > 
 > well VC was whining about the options :P initially it wouldnt build, so i removed the option it was complaining about, but it wanted it for minimal rebuild, just at a lower setting lol
 
-# Revision 898
+### Revision 898
 
 > Further fix for crash n burn (videos were invisible) hopefully fixes ATV too,
 > but i dont have it to test.
 
-# Revision 899
+### Revision 899
 
 > wxGui branch: Added the About box, and embedded images/icons into the exe.
 > Since images are embedded now, I moved them from the /bin folder to the
 > /pcsx2/resources folder.
 
-# Revision 900
+### Revision 900
 
 > Reworked the unpacking code in Vif.cpp.
 > 
@@ -8920,7 +8920,7 @@
 > 
 > Interesting: r900 to r911 (inclusive) had the loading screen of outlaw tennis fixed, before r900 and in r912 and up - the screen has one of the loading box's corners in a different place.
 
-# Revision 901
+### Revision 901
 
 > wxGui branch: Removed some win32 platform-specific code in main.cpp.
 > 
@@ -9003,11 +9003,11 @@
 > 
 > Timestamps is a good idea. And if we were feeling really ambitious, send a snapshot message to the GS plugin if saved from the keyboard, and give thumbnail images of the screen.
 
-# Revision 902
+### Revision 902
 
 > Fix typo in r900.
 
-# Revision 903
+### Revision 903
 
 > pcsx2:
 > - removed some obsolete 'iCWstate' code.
@@ -9030,7 +9030,7 @@
 > 
 > If you ask me, the last two comments were way too simple.  If you're going to make completely pointless comments, at least use complex sentences!
 
-# Revision 904
+### Revision 904
 
 > Assorted cleanup. A few compilation errors went away, a few useless variables
 > are gone, a few if statements are now case statements. Added comments on a few
@@ -9073,7 +9073,7 @@
 > 
 > With Misc.cpp, the problem is probably that I copied it straight from browsing r891 on the google code website.
 
-# Revision 905
+### Revision 905
 
 > wxGui branch: Did some heavy work on the configuration/ini stuff.
 > 
@@ -9115,7 +9115,7 @@
 > 
 > You know, it occurs to me; I'm using the unicode version. I bet that that's why it's still compiling properly on your side...
 
-# Revision 906
+### Revision 906
 
 > Fixed a simple bug from one of arcum42's cleanups.
 > 
@@ -9144,18 +9144,18 @@
 > 
 > And, yeah, cleaning up the code's been an ongoing mission for quite some time of mine, though the Linux port takes priority. I remember doing several cleaning passes back in playground, too, mainly based on compiler warnings...
 
-# Revision 907
+### Revision 907
 
 > wxGui branch: Removed several unneeded files from the Win32 builds (removing
 > them since I can reference them from trunk, and if they're deleted I won't have
 > to spend time merging possible changes and stuff later).
 
-# Revision 908
+### Revision 908
 
 > wxGui branch: Merged with trunk up to r903, and resolved some Win32
 > compilation/link errors.
 
-# Revision 909
+### Revision 909
 
 > wxGui branch: Finished merge, and added a new wxConfig28 project file that
 > allows the wxCore and wxBase libraries to compile in parallel on multi-core
@@ -9166,7 +9166,7 @@
 > 
 > There always been some annoying glitch on the main window... Some kind of border around logo (image) containing last state of the screen... It doesn't refresh correctly... I didn't tried it on Vista, but on XP it was always there...
 
-# Revision 910
+### Revision 910
 
 > Found a small typo in IPU, don't know what videos it will effect, but it could
 > have potentially stopped them working :P
@@ -9191,7 +9191,7 @@
 > 
 > probably the case, but id rather not have the bug there just in case xD
 
-# Revision 911
+### Revision 911
 
 > Revered Misc.cpp and vssprintf.cpp from r904.  See r904 comments for details.
 > 
@@ -9200,7 +9200,7 @@
 > 
 > Also, I removed some options from the .vcproj, but these should have *no effect* -- they were just duplicating defaults assigned by the IncrementalLinking property sheet.  I'm trying to keep the projects as dependent on property sheets as possible, since it ensures pcsx2 and most plugins have consistent settings across build targets.
 
-# Revision 912
+### Revision 912
 
 > Fix the breakage on Ape Escape 3 from r900. Clean up the unpacking code some
 > more while I'm at it.
@@ -9231,7 +9231,7 @@
 > 
 > For the record, neither not writing a 0(the code in this revision) nor writing a 0 in that function(the code before I reworked it) were correct. It only writes a 0 there at certain times (at the end of a 64 bit block). That's what r916 was about...
 
-# Revision 913
+### Revision 913
 
 > Implemented another block lookup method.
 > Fixed an unused instruction in the emitter.
@@ -9241,7 +9241,7 @@
 > 
 > Yay my awesome emitter contribution!  Woe is my copy/paste jobbing!
 
-# Revision 914
+### Revision 914
 
 > LilyPad:  Fixed &quot;Swap with Pad 1&quot;
 > 
@@ -9260,7 +9260,7 @@
 > 
 > Vibration bindings, that is.
 
-# Revision 915
+### Revision 915
 
 > microVU: more recompiler first-pass implementation stuff...
 > 
@@ -9318,7 +9318,7 @@
 > 
 > nice reading, at least now i understand more of the crazy talk in the changelogs
 
-# Revision 916
+### Revision 916
 
 > Did some testing on the V3_# unpacks, they do some strange stuff for what goes
 > in the W vector every 6qw of original data.  Also fixed the use of the size
@@ -9368,7 +9368,7 @@
 > 
 > Thx refraction;)
 
-# Revision 917
+### Revision 917
 
 > Emitter renovations of a large scale sort (only up to phase 1).  Intel's 'group
 > 1' instructions now use a completely new ModRM/SIB encoder, along with a nicely
@@ -9402,7 +9402,7 @@
 > 
 > hm, but why not just use xbyak? :P
 
-# Revision 918
+### Revision 918
 
 > Linux compiles again. Added back in potentially obsolete code, since it's still
 > called.
@@ -9440,7 +9440,7 @@
 > 
 > I've uploaded a patch into  Issue 139  for trial.  Check the description for details.
 
-# Revision 919
+### Revision 919
 
 > Switched the emitter over to using Thread-Local storage (TLS), which removes all
 > the templates and brings us back to a more traditional-looking, macro-free, and
@@ -9448,11 +9448,11 @@
 > will make debugging easier down the road.  (next commit will rename the files
 > back to .cpp and get them out of the header includes)
 
-# Revision 920
+### Revision 920
 
 > couple of changes, very minor speedup
 
-# Revision 921
+### Revision 921
 
 > Reverted the emitter back to a c/cpp form from inl files (probably wasn't
 > necessary, but I don't like having code in header/inl files when I can help it).
@@ -9463,17 +9463,17 @@
 > it (it uses STL junks).
 > * Removed some dead code form emitters and BaseBlockEx.
 
-# Revision 922
+### Revision 922
 
 > Implemented the 16 bit forms of Group 1 instructions into the new emitter.
 
-# Revision 923
+### Revision 923
 
 > More updates to the new emitter: switched over some Push/Pop instructions, did a
 > fully compliant implementation of LEa (both 16 and 32!), and fixed a couple
 > small bugs in the ModRM/Sib encoder regarding EBP as an [index*scale] formation.
 
-# Revision 924
+### Revision 924
 
 > microVU:
 > -fixed rm instructions to work with Jake's emitter changes
@@ -9512,15 +9512,15 @@
 > 
 > Good luck and a lot of patience to you in your challenge...
 
-# Revision 925
+### Revision 925
 
 > Fix Linux again (and again and again and again...)
 
-# Revision 926
+### Revision 926
 
 > backing up some changes
 
-# Revision 927
+### Revision 927
 
 > Disabled a VU recompiler option that caused some SPS in Ratchet and Clank and
 > didn't actually affect speed.
@@ -9537,7 +9537,7 @@
 > 
 > Sorry it was my fault
 
-# Revision 928
+### Revision 928
 
 > Fixed Gradius V, had to destroy the templates arcum did a bit to get it to work
 > without ape escape crashing (sorry mate lol.  Took out my V3_# discovery, ape
@@ -9578,7 +9578,7 @@
 > 
 > anyhow ill update in a bit
 
-# Revision 929
+### Revision 929
 
 > LilyPad:  Small/large motor defaults should work for most devices, when creating
 > new effect bindings.
@@ -9590,7 +9590,7 @@
 > Updated version number, thinking of releasing soon.  No known bugs, not that
 > much more to do.
 
-# Revision 930
+### Revision 930
 
 > LilyPad:  Debug line removed.
 > 
@@ -9604,11 +9604,11 @@
 > 
 > xD
 
-# Revision 931
+### Revision 931
 
 > More Vif Unpacking cleanup. (And probably not the last of it.)
 
-# Revision 932
+### Revision 932
 
 > [No log message]
 > 
@@ -9629,7 +9629,7 @@
 > 
 > This will be only for windows ...
 
-# Revision 933
+### Revision 933
 
 > Fixed Outlaw Tennis error on the loading bar, as a strange side effect, this
 > fixes the missing textures in Crash N Burn too.  What is more annoying is this
@@ -9641,7 +9641,7 @@
 > 
 > I hoped this commit fixed missing textures in &quot;Crash: Mind Over Mutant&quot; too... Seems that it's not... (r942)
 
-# Revision 934
+### Revision 934
 
 > --This breaks linux.
 > --Basic vtlb code rewrite for full mapping using exceptions
@@ -9664,7 +9664,7 @@
 > It seems like EVERY more or less important part of a code will be rewritten from scratch. wxgui, VU, the interpreter, vtlb, EERec...
 > Playground merging was best event in project history!
 
-# Revision 935
+### Revision 935
 
 > The last changes to clean up Vif wouldn't have worked in some situations, tried
 > to rearrange it and space things out and skipping unnecessary checks
@@ -9684,7 +9684,7 @@
 > 
 > make sure you get r937, i missed some rather important code.. lol
 
-# Revision 936
+### Revision 936
 
 > --No longer uses 2 hacks/buffers, it just stores the info needed to generate the
 > memops directly on the code
@@ -9694,7 +9694,7 @@
 > 
 > Good work!
 
-# Revision 937
+### Revision 937
 
 > Slap my wrists for the silliest error ever :p only thing that gave it away was
 > the sirens on top of the heads in Ape Escape 3 had no light lol
@@ -9709,7 +9709,7 @@
 > 
 > so will the next commit lol
 
-# Revision 938
+### Revision 938
 
 > last silly mistake, promise :P
 > 
@@ -9723,7 +9723,7 @@
 > 
 > of course :p
 
-# Revision 939
+### Revision 939
 
 > Yes, more Vif work. writeX, writeY, writeZ, and writeW are all merged into one
 > function.
@@ -9738,7 +9738,7 @@
 > 
 > Good point. My original design for the function turned r0-r3 &amp; c0-c3 into arrays, and after deciding that wasn't going to work, I had to improvise a bit...
 
-# Revision 940
+### Revision 940
 
 > More unpack changes, tried to simplify a few sums a bit when processing skipping
 > and a few other misc bits
@@ -9761,7 +9761,7 @@
 > 
 > Understandable...
 
-# Revision 941
+### Revision 941
 
 > A few tweaks to the unpacking code. _UNPACKPart isn't really neccessary anymore,
 > and optimised writeXYZW a little.
@@ -9847,11 +9847,11 @@
 > 
 > Read the conversation right above your comment.
 
-# Revision 942
+### Revision 942
 
 > Take care of  Issue 139 .
 
-# Revision 943
+### Revision 943
 
 > GSdx: this should probably fix taking snapshots with dx9, also upped the version
 > to .15, since the revision number has passed what the last release still had
@@ -9946,7 +9946,7 @@
 > background textures this srange wall sometimes will go out it makes other bugs but it much more chances to complete game in HW now *i almost complete game with this code*
 > smth = just don't remember what was writeh there
 
-# Revision 944
+### Revision 944
 
 > Fix for one small bug, doesnt fix tekken 5 tho :(
 > 
@@ -9962,7 +9962,7 @@
 > 
 > yeh, i fixed it, then you missed it again when you did your changes, so i put it in again :P
 
-# Revision 945
+### Revision 945
 
 > Why this broke Tekken 5 i don't know! (answers on a postcard) anyhow, fixed :)
 > 
@@ -10000,7 +10000,7 @@
 > 
 > You're probably right. If it was an issue with n, it should have asserted, not just looked bad...
 
-# Revision 946
+### Revision 946
 
 > Fixed recently discovered bug from VIF which could have potentially happened
 > anywhere jNODEFAULT is used (nobody noticed lol)
@@ -10015,7 +10015,7 @@
 > 
 > Tekken 5 back to normal, thanx :)
 
-# Revision 947
+### Revision 947
 
 > Fixed alignment problems noticed in Digital Devil Saga
 > 
@@ -10024,7 +10024,7 @@
 > 
 > OMG, no more ghosting! Thanks a lot Ref. ;)
 
-# Revision 948
+### Revision 948
 
 > microVU:
 > - added microVU_Execution.inl
@@ -10037,7 +10037,7 @@
 > but i won't implement those for now since 99% of games shouldn't need it, and
 > according to the tests, the behavior seems kind-of random/erratic.
 
-# Revision 949
+### Revision 949
 
 > forgot to add microVU_Execution.inl in the last commit xD
 > 
@@ -10051,7 +10051,7 @@
 > 
 > This was a microVU commit: no active code currently. Last commit that could have affected things would have been 947...
 
-# Revision 950
+### Revision 950
 
 > GSdx: GoW2 fix, 16 bit drawing that caused the green overlay is skipped
 > (character shadow)
@@ -10087,7 +10087,7 @@
 > 
 > SCES_54206 CRC=44A8A22A include, but not working.
 
-# Revision 951
+### Revision 951
 
 > --BTS r/m+r added for emitter
 > --Uses BTS + bit arrays for manual block tracking, instead of full
@@ -10162,7 +10162,7 @@
 > 
 > scratch that comment. it's fast in its reg to reg form, on Core2 at least.
 
-# Revision 952
+### Revision 952
 
 > GSdx: GoW2 fix #2, pal version this time
 > 
@@ -10188,11 +10188,11 @@
 > 
 > It happens immediately prior to the final battle with Aries and makes completing it impossible.  Shame too, since everything right up to that point works just fine.
 
-# Revision 953
+### Revision 953
 
 > more microVU stuff...
 
-# Revision 954
+### Revision 954
 
 > Fixed bug from  Issue 144 .
 > 
@@ -10211,7 +10211,7 @@
 > 
 > Good job, as usual :) Thumbs up! I hope that VP2 will be playable soon :P
 
-# Revision 955
+### Revision 955
 
 > Optimized and split up the unpack call a bit so less checks are being run,
 > should bring an overall speed increase.  Also got rid of some duplicate pointer
@@ -10246,7 +10246,7 @@
 > 
 > possibly none then :P
 
-# Revision 956
+### Revision 956
 
 > Look over there! A THREE HEADED MONKEY!
 > 
@@ -10343,13 +10343,13 @@
 > 
 > oh bum :(
 
-# Revision 957
+### Revision 957
 
 > --updated to r956
 > --uses test8 instead of test32 when possible
 > --exception handling checks are a bit more strict
 
-# Revision 958
+### Revision 958
 
 > resolves  Issue 143  Altered Beast
 > 
@@ -10378,7 +10378,7 @@
 > 
 > dhalaila: Not with that amount of information no :P when did it break, did it ever work, what revision did it break on (if known) and a blockdump, all this info would be useful
 
-# Revision 959
+### Revision 959
 
 > microVU: fried my brain with some very-complex VU flag-handling logic/algorithms
 > (hopefully they work as expected)
@@ -10388,7 +10388,7 @@
 > 
 > hmm, seems they still need some work...
 
-# Revision 960
+### Revision 960
 
 > microVU: more flag stuff (div/sqrt/rsqrt flags set at proper time)
 > 
@@ -10409,7 +10409,7 @@
 > He is HE :)
 > http://www.blogger.com/profile/15542648017139504620
 
-# Revision 961
+### Revision 961
 
 > Fix for MGS3 corruption from r955, i don't know why but where vifRegs was set
 > previously, it was completely ignored, regardless of the fact the code has run
@@ -10435,7 +10435,7 @@
 > 
 > amazing work !
 
-# Revision 962
+### Revision 962
 
 > GSdx: GoW2, try #3
 > 
@@ -10469,7 +10469,7 @@
 > 
 > Pal's fine now
 
-# Revision 963
+### Revision 963
 
 > SPU2-X:
 > Worked on savestate support a bit. It now remembers an update timing variable
@@ -10489,7 +10489,7 @@
 > 
 > It will most likely work still :p
 
-# Revision 964
+### Revision 964
 
 > Added a check to to clear QWC register if the upper 16bits are set. This fixes
 > most of the broken backgrounds in movies.
@@ -10499,7 +10499,7 @@
 > 
 > Grande pibe!!! Igual el commit groso es el otro :P
 
-# Revision 965
+### Revision 965
 
 > Added a check to to clear QWC register if the upper 16bits are set. This fixes
 > most of the broken backgrounds in movies.
@@ -10553,11 +10553,11 @@
 > I've had them working to some extend with a hack, but that one would freeze somewhere around half of the intro fmv.
 > At this spot this version here continues, but it has a fraction of garbage.
 
-# Revision 966
+### Revision 966
 
 > microVU: changed flag handling algorithms some more...
 
-# Revision 967
+### Revision 967
 
 > microVU: minor changes...
 > 
@@ -10576,20 +10576,20 @@
 > 
 > Exactly. ^
 
-# Revision 968
+### Revision 968
 
 > SPU2-X:
 > Small cleanup and made it a bit faster.
 
-# Revision 969
+### Revision 969
 
 > fixed a minor bug from saqib's earlier commit
 
-# Revision 970
+### Revision 970
 
 > microVU: bug fixes on some flag handling stuff.
 
-# Revision 971
+### Revision 971
 
 > Many Emitter updates:
 > * added implementations for MOV and Shift instructions (SHL, SHR, ROL, ROR,
@@ -10659,7 +10659,7 @@
 > 
 > Got X Windows working. Since I updated the nvidia drivers doing that, I'm getting my 32 bit chroot in sync before looking at compilating issues, though.
 
-# Revision 972
+### Revision 972
 
 > microVU: more flag &quot;stuff&quot; xD
 > 
@@ -10715,12 +10715,12 @@
 > 
 > i see, i hadn't heard that saying before ;p
 
-# Revision 973
+### Revision 973
 
 > got the okay from Saqib to delete the obsolete pcsx2v2 branch (old attempt to
 > convert pcsx2 to c++)
 
-# Revision 974
+### Revision 974
 
 > Fixed a bug in the Emitter the caused the VU1 to screw up a bit (bad gfx and
 > freezeups and stuff).  Also: Resolved some GCC/C++ troubles.
@@ -10730,7 +10730,7 @@
 > 
 > I'm wondering, all these emitter updates as of late, are they for improving the quality of the emitter's code, improving the quality of the code it generates, or both?
 
-# Revision 975
+### Revision 975
 
 > LilyPad:  Changed how device updates are handled to be more multithreaded
 > friendly.  Mutexes when &quot;read input in GS thread&quot; is disabled removed, as they
@@ -10738,7 +10738,7 @@
 > the future, since enabling it doesn't seem to make much difference, and slows
 > things down for some people.
 
-# Revision 976
+### Revision 976
 
 > Linux: Fix the Makefile.
 > 
@@ -10752,11 +10752,11 @@
 > 
 > It does for me...
 
-# Revision 977
+### Revision 977
 
 > Port 2 Multitap should be fixed (PCSX2 bug).
 
-# Revision 978
+### Revision 978
 
 > Cleaned a few things up, and moved a few things around.
 > 
@@ -10765,7 +10765,7 @@
 > 
 > As a dev note, most of the spr0-&gt;qwc = 0; and spr1-&gt;qwc = 0; lines that were removed were removed because the variable in question would already be 0 at that point...
 
-# Revision 979
+### Revision 979
 
 > Some work on Vif &amp; Hw.
 > 
@@ -10785,7 +10785,7 @@
 > 
 > You know, the one problem with having that much reference code in LoadStore, is there's more reference material then code there. It might be easier to work with if it was pulled out of LoadShare into a separate file, so you could see them side by side...
 
-# Revision 980
+### Revision 980
 
 > Fix compiler warning.
 > 
@@ -10799,7 +10799,7 @@
 > 
 > I like this crazy commits, where is the iron man Jake and refraction? :P
 
-# Revision 981
+### Revision 981
 
 > zeroRecs:
 > -minor change
@@ -10821,7 +10821,7 @@
 > &gt; -minor change
 > You better spend this time to microVU! ;)
 
-# Revision 982
+### Revision 982
 
 > Implemented Jmp/Jcc and MOVSX/ZX instructions, and added 'i' prefix to most
 > things (will add 'i' to a few more soon -- I think iRegister will be nicer than
@@ -10845,7 +10845,7 @@
 > 
 > Dropping a negative on this commit as a marker that it's causing a regression in Dragon Quest 8 (missing geometry).  I'm pretty sure it has something to do with the LEA instruction optimizations.  I must have goofed the logic up somehow.
 
-# Revision 983
+### Revision 983
 
 > Add an include so things compile.
 > 
@@ -10871,7 +10871,7 @@
 > 
 > Yes, it's template style programming.  It's by nature evil hackery, and little more than a slightly more type-safe and backslash free method of using #defines.  That's what templates are, and like #defines, they shouldn't generate syntax errors or external reference errors until you actually try to *use* them.
 
-# Revision 984
+### Revision 984
 
 > New speed hack mainly targeting 3D geometry.
 > 
@@ -11123,7 +11123,7 @@
 > 
 > thanks eliotfur!!
 
-# Revision 985
+### Revision 985
 
 > Added CMOV to the emitter, renamed x86Struct stuff to iStruct, renamed XMMREGS /
 > X86REGS / MMXREGS defines to iRegCnt_XMM / iRegCnt_GPR / iRegCnt_MMX, and undid
@@ -11161,7 +11161,7 @@
 > 
 > For example, I thought I'd be a good idea to install Wubi on my Windows 7 partition, and see what's necessary to get pcsx2 running on it. I like installing oses in virtualbox and vmware as a bit of a hobby, anyways,so this is just a bit of an extension of that...
 
-# Revision 986
+### Revision 986
 
 > Emitter:
 > * Added MUL/DIV/IMUL/IDIV to the emitter, renamed as UMUL/SMUL respectively (to
@@ -11188,7 +11188,7 @@
 > 
 > DQ8 still broken by r987ă€‚
 
-# Revision 987
+### Revision 987
 
 > Forgot to add a new file from the last commit... &gt;_&lt;  [ix86_impl_dwshift.h]
 > 
@@ -11197,7 +11197,7 @@
 > 
 > Just because it can be rare occassionally, just thought I'd let you know; Linux currently compiles ...
 
-# Revision 988
+### Revision 988
 
 > Emitter: fixed a bug in MOVSX/ZX's reg-&gt;reg form [resolves  Issue 159  - missing
 > geometry in DQ8], and moved some files around.
@@ -11207,7 +11207,7 @@
 > 
 > Thanks for the fast fix.
 
-# Revision 989
+### Revision 989
 
 > Minor bugfix for unpack mode 2
 > Fixed split videos in Gradius V
@@ -11268,7 +11268,7 @@
 > 
 > Issue with DQ8 only effects GSDX, looks fine in ZeroGS
 
-# Revision 990
+### Revision 990
 
 > Emitter: Implemented INC/DEC/NEG/NOT instructions.  Plus: many code cleanups
 > using a better form of template parameter inference.
@@ -11326,12 +11326,12 @@
 > 
 > Is it your ClassDiagram1.cd link in the project file, Jake?.. :-)
 
-# Revision 991
+### Revision 991
 
 > Fixed  Issue 157
 > removed redundant code arcum pointed out I'd committed
 
-# Revision 992
+### Revision 992
 
 > Look out, the monkey is back
 > 
@@ -11347,7 +11347,7 @@
 > 
 > Always love it when we know whats going on
 
-# Revision 993
+### Revision 993
 
 > Here we go again.
 > 
@@ -11361,7 +11361,7 @@
 > 
 > Yeah, I like to fix those if I notice them. Unless they are sufficiantly entertaining, anyways... :)
 
-# Revision 994
+### Revision 994
 
 > Reduce compiler warnings to a more reasonable level in Linux.
 > 
@@ -11389,17 +11389,17 @@
 > 
 > The problem is that the C++ standard is developed by monkeys with no real-world experience in programming.  They've proven time and time again that they really have no idea what a programming language should be like.  And so even when they do finally come up with a good idea, they mess it all up by imposing idiotic standards that both complicate the compiler's job and the programmer's job, for no benefit.
 
-# Revision 995
+### Revision 995
 
 > Added a check to make sure the unpack REALLY overflows, sometimes it can be dead
 > on the limit or count the skip, so it doesn't need to break to slower code.
 
-# Revision 996
+### Revision 996
 
 > Bring the new speed hack to Linux. (I just quickly hacked it in, so I may make
 > it look nicer later.)
 
-# Revision 997
+### Revision 997
 
 > GSdx: reworked the gs transfer function a bit, and removed the nloop hack, which
 > does not seem to be necessary anymore.
@@ -11524,7 +11524,7 @@
 > 
 > I restarted my PC and the problem is here again :(
 
-# Revision 998
+### Revision 998
 
 > Extremely insignificant optimization applied to recADD/ADDI instructions (omg it
 > might save a cpu cycle per minutes or something!)
@@ -11575,7 +11575,7 @@
 > 
 > KINDLY. For now.
 
-# Revision 999
+### Revision 999
 
 > -Scaled back the EE load/store cycle count to the theoretical minimum of 1
 > cycle. (Fixes Digital Devil Saga PAL fmv)
@@ -11648,4 +11648,3 @@
 > &quot;Safety&quot; is lost as soon as you change any of these values.
 > Consider them all as possible speedhacks.
 > The EE sync hacks basically multiply these values.
-
