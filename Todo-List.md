@@ -57,3 +57,4 @@ GLSL4 improvement
 
 General architecture
 - [ ] GL3 / GL4 separation?
+- [ ] Global variable for s_n (greatly help debug)
