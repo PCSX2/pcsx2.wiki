@@ -51,6 +51,7 @@ Depth effect improvement:
 GLSL4 improvement
 - [ ] mix between integer => GL_EXT_shader_integer_mix
 - [ ] bit field operation (bfe/bfi) => GL_ARB_gpu_shader5
+- [ ] output both uv & st from the VS (to reduce shader permutation)
 
 ---
 
