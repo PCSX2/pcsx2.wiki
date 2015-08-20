@@ -1,0 +1,58 @@
+# A collection of idea to improve GSdx OGL
+
+The list is already too long!
+
+---
+
+Uniform improvement (AKA Constant Buffer)
+- [ ] Move TextureScale uniform from VS to FS CB
+- [ ] Replace vs_cb.Vertex_Scale_Offset by a glUniform call (I expect 4/5 fps improvements on ZoE2)
+- [ ] Investigate the packing of FS uniform. Cost extra multiplication on shader but can help to uses others API possibility (glUniform, pre compute WH). Low priority.
+* Fog Color
+* Aref
+* Fbmask ?
+* TA
+* Af ?
+
+---
+
+Texture upload improvement:
+- [ ] Create a dedicated path for palette (create/upload)
+* Allow to use 1D texture (save 2/8(LTF) move instructions in shader)
+* PBO is maybe not efficient for a small size
+- [ ] Create a pool of palette texture to avoid driver synchronization
+- [ ] Or uses a big texture buffer (in conjunction of TexBufferRange)
+
+---
+
+Texturing improvement:
+- [ ] Absolute coordinate
+* WMS/WMT >= 2 | all ?
+* TexelFetch vs Renormalization ?
+- [ ] clamp(x, 0, 1) is free on shader so we could use 2 textures sampler (linear/nearest)
+- [ ] Interpolation factor (upscaling context)
+
+---
+
+Texture Cache improvement:
+- [ ] Handling of AEM
+- [ ] Bypass texture lookup for Read-Write RT effect
+- [ ] Support mipmap
+- [ ] Support area notion instead to rely only on the start block address
+
+---
+
+Depth effect improvement:
+- [ ] Conversion of 16 bits depth into 16 bits color
+- [ ] Allow to read back depth from GPU to EE mem
+
+---
+
+GLSL4 improvement
+- [ ] mix between integer => GL_EXT_shader_integer_mix
+- [ ] bit field operation (bfe/bfi) => GL_ARB_gpu_shader5
+
+---
+
+General architecture
+- [ ] GL3 / GL4 separation?
