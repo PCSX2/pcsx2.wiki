@@ -48,6 +48,13 @@ Depth effect improvement:
 
 ---
 
+Anti Aliasing
+- [ ] Remove custom resolution
+- [ ] Rename upscaling as SSAA
+- [ ] MSAA vs adaptive MSAA/SSAA vs full SSAA (upscaling)
+
+---
+
 GLSL4 improvement
 - [ ] mix between integer => GL_EXT_shader_integer_mix
 - [ ] bit field operation (bfe/bfi) => GL_ARB_gpu_shader5
