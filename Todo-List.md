@@ -1,10 +1,11 @@
 # A collection of idea to improve GSdx OGL
 
-The list is already too long!
+The list is already too long! Various items require an investigation. Potentially there are severals bad ideas.
 
 ---
 
 Uniform improvement (AKA Constant Buffer)
+- [ ] Merge all VS/FS cb into a single buffer
 - [ ] Move TextureScale uniform from VS to FS CB
 - [ ] Replace vs_cb.Vertex_Scale_Offset by a glUniform call (I expect 4/5 fps improvements on ZoE2)
 - [ ] Investigate the packing of FS uniform. Cost extra multiplication on shader but can help to uses others API possibility (glUniform, pre compute WH). Low priority.
@@ -45,6 +46,7 @@ Texture Cache improvement:
 Depth effect improvement:
 - [ ] Conversion of 16 bits depth into 16 bits color
 - [ ] Allow to read back depth from GPU to EE mem
+- [ ] Allow to sample Depth from TFX shader rather than to do a preliminary conversion.
 
 ---
 
@@ -66,3 +68,4 @@ GLSL4 improvement
 General architecture
 - [ ] GL3 / GL4 separation?
 - [ ] Global variable for s_n (greatly help debug)
+- [ ] GLES3.2 investigation status?
