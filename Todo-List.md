@@ -69,3 +69,10 @@ General architecture
 - [ ] GL3 / GL4 separation?
 - [ ] Global variable for s_n (greatly help debug)
 - [ ] GLES3.2 investigation status?
+
+
+---
+
+Future
+- [ ] ARB_shader_stencil_export to support accurate DATE
+- [ ] ARB_fragment_shader_interlock to support accurate DATE/blending?
