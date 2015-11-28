@@ -7,7 +7,8 @@ The list is already too long! Various items require an investigation. Potentiall
 Uniform improvement (AKA Constant Buffer)
 - [ ] Merge all VS/FS cb into a single buffer
 - [ ] Move TextureScale uniform from VS to FS CB
-- [ ] Replace vs_cb.Vertex_Scale_Offset by a glUniform call (I expect 4/5 fps improvements on ZoE2)
+- [ ] Replace vs_cb.Vertex_Scale_Offset by a glUniform call
+- [ ] Or merge vs_cb into fs_cb (reduce bind but increase slightly the size of uniform buffer)
 - [ ] Investigate the packing of FS uniform. Cost extra multiplication on shader but can help to uses others API possibility (glUniform, pre compute WH). Low priority.
 * Fog Color
 * Aref
@@ -40,6 +41,7 @@ Texture Cache improvement:
 - [ ] Bypass texture lookup for Read-Write RT effect
 - [ ] Support mipmap
 - [ ] Support area notion instead to rely only on the start block address
+- [ ] Detect 8 bits shuffling (1 page and @RT == @TEX). Note it seems pages are consecutive, try to do it in one pass (save 100 draw call by effect).
 
 ---
 
@@ -68,7 +70,7 @@ GLSL4 improvement
 General architecture
 - [ ] GL3 / GL4 separation?
 - [ ] Global variable for s_n (greatly help debug)
-- [ ] GLES3.2 investigation status?
+- [ ] GLES3.2 investigation status (might worth to wait Mesa)?
 
 
 ---
