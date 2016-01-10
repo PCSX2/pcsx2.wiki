@@ -43,7 +43,7 @@ You're welcome to the [Linux contribution thread](http://forums.pcsx2.net/Thread
 * Implement DirectX features on OpenGL (video recording, etc.)
 * Finish shader subroutine usage (find a way to clean shaders and avoid duplication)
 * Finish buffer storage
-* OSD => started by archshift in a branch
+* OSD => started by Gregory in a [branch](https://github.com/PCSX2/pcsx2/tree/gsdx-ogl-osd) , Feel free to pick it up :) 
 * Gameplay recording
 
 ### CDVD
