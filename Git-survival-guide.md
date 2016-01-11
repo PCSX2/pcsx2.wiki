@@ -1,4 +1,4 @@
-There is a lots of guide/docs on internet but there are too big and confusing. You will find here a mini guide to use git with a minimal number of command and parameters. You won't find any details or explication of git internal mechanism here.
+There are lots of guides and documents on the internet, but there are too many and many are confusing. Here is a mini guide to use git with a minimal number of commands and parameters. You won't find any details or explanation of Git's internal mechanisms here.
 
 # Git guide
 
@@ -9,7 +9,7 @@ There is a lots of guide/docs on internet but there are too big and confusing. Y
 * Send your new commit to the remote: git push `<remote>` `<branch>`
 
 ### Commit or how to communicate with your local repository
-* staged your change with dynamic selection: git add/rm -p `<file>`
+* stage your change with dynamic selection: git add/rm -p `<file>`
 * commit your change: git commit
 * uncommit previous commit: git reset --soft HEAD~1
 * unstage your change: git reset HEAD --
@@ -39,7 +39,7 @@ Please note that master is actually the default branch
 # Git use case example
 
 ### Branch management
-Let's say you want to rebase your current branch topic-v1 to topic-v2 with new addition. Note topic-v1 could also be master too.
+Let's say you want to rebase your current branch topic-v1 to topic-v2 with new additions. Note: topic-v1 could also be master too.
 * Go to current branch: git checkout topic-v1
 * Create a new one: git branch topic-v2
 * Go into the new branch: git checkout topic-v2
@@ -48,18 +48,18 @@ Let's say you want to rebase your current branch topic-v1 to topic-v2 with new a
 * ...
 
 ### Split commit
-* copy your repository if you're not confident with this kind of operation: cp -a `<repository>` `<repository backup>`
-* do a rebase: git rebase -i
+* Copy your repository if you're not confident with this kind of operation: cp -a `<repository>` `<repository backup>`
+* Do a rebase: git rebase -i
 * Use edit on the commit that you want to split
 ... rebase on-going...
 * Uncommit: git reset --soft HEAD~1
 * Unstage: git reset HEAD --
 
-At this stage of operation, you get all your change in local file but nothings is ready to be commited. 
+At this stage of operation, you get all your changes in the local files, but nothing is ready to be committed.
 
-Repeate the 2 next commands for each new commits that you want to create
-* staged your change with dynamic selection: git add/rm -p `<file>`
-* commit your change: git commit
+Repeat the 2 next commands for each new commits that you want to create
+* Stage your change with dynamic selection: git add/rm -p `<file>`
+* Commit your change: git commit
 
 Once you have finished to split your commit:
-* finish the rebase: git rebase --continue
+* Finish the rebase: git rebase --continue
