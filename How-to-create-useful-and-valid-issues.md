@@ -1,8 +1,8 @@
-Since Github has a very nice issues feature with labeling and tracking, we really want to use it in our advantage to keep track of PCSX2 issues and as a nice knowledge base.
+Since GitHub has a very nice issue feature with labeling and tracking, we really want to use it in our advantage to keep track of PCSX2 issues and as a nice knowledge base.
 
 Unfortunately, most people just want their games fixed and simply post some image of the problem or some vague description, which are both completely useless to the developers.
 
-You must make sure that **all speed hacks are off** and always check that your testing system is stable (for example not overheating, no unstable overclock etc)
+You must make sure that **all speed hacks are off** and always check that your testing system is stable (for example not overheating, no unstable overclock, etc.)
 
 Here are some links so you can easily find older versions to test:
 * Current GIT builds: http://buildbot.orphis.net/pcsx2/index.php?m=fulllist
@@ -21,7 +21,7 @@ Issue title: Disc swapping issues (Dynasty Warriors XL-Samurai Warriors XL serie
 
 -PCSX2 options: Defaults, no settings modifications affect the issue
 
--Plugins used: GSdx, SPU2-X, Lilypad, Linuz ISO/Gigaherz CDVD,rest null plugins
+-Plugins used: GSdx, SPU2-X, LilyPad, Linuz ISO/Gigaherz CDVD, the rest are null plugins
 
 -Plugin settings: Defaults, no settings modifications affect the issue
 
@@ -33,26 +33,25 @@ Issue title: Disc swapping issues (Dynasty Warriors XL-Samurai Warriors XL serie
 
 -PC specifications:
 CPU: Intel Core i5 2500K @ 4.3Ghz
-GPU: Gigabyte Geforce GTX660 Windforce OC 2 GB
-OS: Windows 7 SP1
+GPU: Gigabyte Geforce GTX660 Windforce OC 2GB
+OS: Windows 7 SP1 (32-bit or 64-bit)
 
--Other comments: Some forum member discovered a way to import the data by merging the 2 discs in one ISO which partially works here:
+- Other comments: Some forum member discovered a way to import the data by merging the 2 discs in one ISO which partially works here:
 http://forums.pcsx2.net/Thread-Dynasty-Warriors-XL-problem-SOLVED
 In general it looks like the ELF of the switched disc isn't detected properly.
-
 
 ***
 
 Graphics issue:
 
 
-Issue title:  Rule of Rose NTSC - SLUS-21448 - Black videos in GSdx HW renderers
+Issue title:  Rule of Rose NTSC - SLUS-21448 - Black videos in GSdx hardware renderers
 
 -PCSX2 version: 1.3.0 GIT 25-6-2014
 
 -PCSX2 options: Defaults, no settings modifications affect the issue
 
--Plugins used: GSdx, SPU2-X, Lilypad, Linuz ISO/Gigaherz CDVD,rest null plugins
+-Plugins used: GSdx, SPU2-X, LilyPad, Linuz ISO/Gigaherz CDVD, the rest are null plugins
 
 -Plugin settings: Tested GSdx DX9/11 hardware and software renderers. The issue is fixed with a DX9/11 software renderer of GSdx
 
@@ -64,7 +63,7 @@ Issue title:  Rule of Rose NTSC - SLUS-21448 - Black videos in GSdx HW renderers
 
 -PC specifications:
 CPU: Intel Core i5 2500K @ 4.3Ghz
-GPU: Gigabyte Geforce GTX660 Windforce OC 2 GB
-OS: Windows 7 SP1
+GPU: Gigabyte Geforce GTX660 Windforce OC 2GB
+OS: Windows 7 SP1 (32-bit or64-bit)
 
 -Other comments: It's the usual GSdx hardware issue with videos, which occurs in lots of games.
