@@ -8,7 +8,7 @@ NOTE: Only 32-bit architectures are supported, or distributions that allow the i
 
 ## Introduction
 
-This is intended to give you an idea of how to compile PCSX2 from git in Linux. Some of the steps may be different on some versions of Linux, and this is not generally supported by the PCSX2 team. If you have issues following this guide, I'd recommend going through this thread for help: http://forums.pcsx2.net/Thread-Linux-Compile-Guide-and-Support
+This is intended to give you an idea of how to compile PCSX2 from Git in Linux. Some of the steps may be different on some versions of Linux, and this is not generally supported by the PCSX2 team. If you have issues following this guide, I'd recommend going through this thread for help: http://forums.pcsx2.net/Thread-Linux-Compile-Guide-and-Support
 
 ## CMake Build System
 
@@ -48,10 +48,10 @@ You can view the available options with `build.sh -help`
 
 #### Expert mode: CMake build parameters
 Basic parameters:
-- Use Release/Devel/Debug : `-DCMAKE_BUILD_TYPE=Release|Devel|Debug`
+- Use Release/Development/Debug : `-DCMAKE_BUILD_TYPE=Release|Devel|Debug`
   - `Release`: Best in speed, but provides little or no debug/crash info.
   - `Devel`: Adds detailed trace logging abilities, but still lacks debug/crash info.
-  - `Debug`: No compiler optimizations. Very good for debug/crash info but also very slooowww. 
+  - `Debug`: No compiler optimizations. Very good for debug/crash info but also very slow.
 - Follow XDG standard : `-DXDG_STD=TRUE`
 - Build all plugins: `-DEXTRA_PLUGINS=TRUE`
 
@@ -60,19 +60,19 @@ Expert parameters (not supported, the best is to use the default options):
 - Tune C++ flags : `-DUSER_CMAKE_CXX_FLAGS:STRING="cxxflags"`
 - Tune linker flags : `-DUSER_CMAKE_LD_FLAGS:STRING="ldflags"`
 
-Expert debugging parameters (typical developper only option):
+Expert debugging parameters (typical developer-only option):
 - Build GS replayer: `-DBUILD_REPLAY_LOADERS=TRUE`
 - Use Address Sanitizer: `-DUSE_ASAN=TRUE`
 - Force wxWidget 2.8 (to spot a regression) : `-DWX28_API=TRUE`
 
 Experimental parameters (not supported, the best is to use the default options):
-- zzogl: Use GLSL for shading instead of nvidia cg : `-DGLSL_API=TRUE`
+- zzogl: Use GLSL for shading instead of Nvidia CG : `-DGLSL_API=TRUE`
 - zzogl: Use EGL instead of GLX : `-DEGL_API=TRUE`
-- GSdx: Use openGL ES3.1 instead of pure openGL : `-DGLES_API=TRUE` 
-- Use SDL2 (wxWidget must be linked with SDL1) : `-DSL2_API=TRUE`
-- Use GTK3 (wxWidget must be built with GTK3 support) : `-DGTK3_API=TRUE`
-- Use clang (nothing work) : `-DUSE_CLANG=TRUE`
-- 64 bits support (nothing work): `-D64BIT_BUILD_DONT_WORK=TRUE`
+- GSdx: Use OpenGL ES3.1 instead of pure openGL : `-DGLES_API=TRUE` 
+- Use SDL2 (wxWidgets must be linked with SDL1) : `-DSL2_API=TRUE`
+- Use GTK3 (wxWidgets must be built with GTK3 support) : `-DGTK3_API=TRUE`
+- Use Clang (nothing work) : `-DUSE_CLANG=TRUE`
+- 64-bit support (nothing work): `-D64BIT_BUILD_DONT_WORK=TRUE`
 
 Expert options for package creation
 - Enable package mode : follow the FHS for distribution `-DPACKAGE_MODE=TRUE`
@@ -219,5 +219,3 @@ Open the folder that you just unpacked in a terminal, and type:
 makepkg -csi
 ```
 This will build the package, automatically installing all dependencies. It will then prompt for your password to install the package with pacman. 
-
-
