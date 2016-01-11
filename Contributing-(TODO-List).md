@@ -10,7 +10,7 @@
 * C11 aligned_alloc
 * C++11 alignof/alignas syntax
 * Replace volatile/lock-free queue with real C++ atomic
-* [C++11 auto port](http://clang.llvm.org/extra/clang-modernize.html). Initial requirement: drop XP and support clang/llvm
+* [C++11 auto port](http://clang.llvm.org/extra/clang-modernize.html). Initial requirement: drop XP and support Clang/LLVM
 * [Clean header include](https://code.google.com/p/include-what-you-use/). Investigate.
 * Address sanitizer (GCC or Clang) and other sanitizers.
 * Valgrind (not sure it can run PCSX2, maybe limit the scope to plugins)
@@ -40,14 +40,14 @@ You're welcome to the [Linux contribution thread](http://forums.pcsx2.net/Thread
 
 ### GSdx
 * Fix OpenGL. I would advice to compare DirectX trace vs OpenGL trace.
-* Implement DirectX features on OpenGL (video recording, etc.)
+* Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, etc.)
 * Finish shader subroutine usage (find a way to clean shaders and avoid duplication)
 * Finish buffer storage
 * OSD => started by Gregory in a [branch](https://github.com/PCSX2/pcsx2/tree/gsdx-ogl-osd) , Feel free to pick it up :) 
 * Gameplay recording
 
 ### CDVD
-* Port CDVDgiga to Linux ?
+* Port CDVDgiga to Linux?
 
 ### zzogl
 * Reduce OpenGL requirement to 3.3 with OpenGL 4 extension
