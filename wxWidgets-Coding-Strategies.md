@@ -6,7 +6,7 @@ This means that you should, whenever possible, use the following classes instead
   * `wxChar` instead of `TCHAR`
   * `wxString::Format` and `wxString::Printf` (available also via the shortcut `wxsFormat`) instead of `sprintf, snprintf`, or `ssprintf`.
   * `wxDateTime` instead of POSIX ctime or Windows date functions.
-  * `wxFile` instead of `FILE` or Windows `OpenFile` (yes `wxFile` supports files over 4gb).
+  * `wxFile` instead of `FILE` or Windows `OpenFile` (yes `wxFile` supports files over 4GB).
   * Use the `wx*` alternatives for any ANSI C library function, such as `wxGetCwd, wxStrlen`, etc. (as wx should provide platform independent versions of almost everything).
 
 ### There are some exceptions to this last rule:
