@@ -1,4 +1,4 @@
-The wx-based codebase for PCSX2 is designed to 'lean' heavily on wxWidgets, meaning that PCSX2 will whenever possible use wx-provided tools and classes instead of re-inventing our own. This decision was made as it allows us take full advantage of the cross-platform tools offered by wxWidgets, which ensures more correct behavior on Windows and Linux alike and, in turn makes life simpler for all PCSX2 developers.
+The wx-based codebase for PCSX2 is designed to 'lean' heavily on wxWidgets, meaning that PCSX2 will whenever possible use wx-provided tools and classes instead of re-inventing our own. This decision was made as it allows us take full advantage of the cross-platform tools offered by wxWidgets, which ensures more correct behavior on Windows and Linux alike and, in turn, makes life simpler for all PCSX2 developers.
 
 This means that you should, whenever possible, use the following classes instead of other common alternatives:
 
@@ -33,29 +33,29 @@ wxAppWithHelpers wxDialogWithHelpers wxPanelWithHelpers pxCheckBox pxRadioPanel 
 
 The primary purpose of wxPanelWithHelpers is to compensate for wxWidgets inability to resize panels and dialogs with static text word wrapping in mind. (****see below for details on why) So instead we specify the ideal or maximum width of the dialog to wxPanelWithHelpers, and then use our own `pxStaticText` widget to add wrappable text to the panel, which will be wrapped to fit to the ideal width of the panel. Child panels of the wxPanelWithHelpers automatically inherit the maximum width from that panel, and automatically guesstimate their own width based on typical borders offrames and static group boxes.
 
-This system is _not_ perfect, as there is quite a bit of rough guesstimation involved. But typically it is sufficient enough, and it also ensures that text will always be readable, even if the user's desktop has a non-standard DPI setting.
+This system is _not_ perfect, as there is quite a bit of rough guesstimating involved. But typically it is sufficient enough, and it also ensures that text will always be readable, even if the user's desktop has a non-standard DPI setting.
 
 **** The wxWidgets sizers system does not fully support the concept of controls having an arbitrary width with a fixed height. A wrappable textbox, which is usually configured to stretch to fit width, needs to be able to change its minimum height setting based upon the "final" width setting its given, and have the sizers recalculate the dialog layout based on that new height.
 
-TODO: In the future it might work best to have the ideal/maximum width be a function of the user's dialog font size, to allow for the dialog to expand to accomodte the real-estire of larger fonts.
+TODO: In the future it might work best to have the ideal/maximum width be a function of the user's dialog font size, to allow for the dialog to expand to accommodate the real-estire of larger fonts.
 
 ## Maintain 'Emulation Core' and 'User Interface' Separation
 
-As of the writing of this doc, this topic is still a work-in-progress on the wx branch, meaning that there are still a few spots in the Emulation Core code that make direct references to the gui. These spots willhopefully get resolved in the near future.
+As of the writing of this document, this topic is still a work-in-progress on the wx branch, meaning that there are still a few spots in the Emulation Core code that make direct references to the GUI. These spots will hopefully get resolved in the near future.
 
-The principle ideal here is to allow the PCSX2 core libraries (the virtual machine) to be used from 3rd party user interfaces. By that I _do not_ mean abstracting the entire core to use a plugin API. The abstraction is meant to be from the standpoint of static linking only, without any complicated DLL mnemonics. If a DLL interface is provided in the future, it will be done using a separate project that provides a DLL interface layer to the static PCSX2 core static library. That is, the goal here is not to complicate code, but rather to simplify it and reduce inter-dependent clutter that can wreak havoc on thread safety and also makes future improvements and upgrades more difficult.
+The principle ideal here is to allow the PCSX2 core libraries (the virtual machine) to be used from 3rd party user interfaces. By that, I _do not_ mean abstracting the entire core to use a plugin API. The abstraction is meant to be from the standpoint of static linking only, without any complicated DLL mnemonics. If a DLL interface is provided in the future, it will be done using a separate project that provides a DLL interface layer to the static PCSX2 core static library. That is, the goal here is not to complicate code, but rather to simplify it and reduce inter-dependent clutter that can wreak havoc on thread safety and also makes future improvements and upgrades more difficult.
 
-Currently however there is no distinct separation between the emulation core and the wx-based GUI, since there are still several intertwined dependencies that still need to be dealt with in a nice manner.
+Currently, however, there is no distinct separation between the emulation core and the wx-based GUI, since there are still several intertwined dependencies that still need to be dealt with in a nice manner.
 
 ## Core/VM and UI Threading
 
 The emulator core and UI are now running on independent threads, which means the UI cannot safely change the emulator's settings whenever it feels like it. This will result in nasty bugs caused by obscure threading race conditions. To solve this, most Core and UI settings have been separated into two structures, `Pcsx2Config` (for core emu options), and `AppConfig` (wx-UI options). `AppConfig` contains its own copy of `Pcsx2Config` since, as a UI, it needs to maintain both its own options and the options it uses to invoke emulation. The wxUI's instance of AppConfig is called `g_Conf`. The emu core uses its own local copy of settings, called `EmuConfig`, (defined as `extern const Pcsx2Config EmuConfig`).
 
-There are several other guidelines you need to be aware of before attempting to modify PCSX2 settings. Please read Settings between UI and Core Threads for more details on how to use the two-conf system.
+There are several other guidelines you need to be aware of before attempting to modify PCSX2 settings. Please read settings between UI and Core Threads for more details on how to use the two-conf system.
 
 ## Be Careful when Sending Events to Other Windows
 
-_TODO : obsolete. Replace with a link to documented use of th new pxEvent system._
+_TODO: Obsolete. Replace with a link to documented use of th new pxEvent system._
 
 There are several ways to send events between windows in wxWidgets, and only one of them is typically the _correct_ way:
 ```C++
