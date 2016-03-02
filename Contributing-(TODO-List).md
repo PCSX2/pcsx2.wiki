@@ -11,7 +11,7 @@
 * C++11 alignof/alignas syntax
 * Replace volatile/lock-free queue with real C++ atomic
 * [C++11 auto port](http://clang.llvm.org/extra/clang-modernize.html). Initial requirement: drop XP and support Clang/LLVM
-* [Clean header include](https://code.google.com/p/include-what-you-use/). Investigate.
+* [Clean header include](https://github.com/include-what-you-use/include-what-you-use). Investigate.
 * Address sanitizer (GCC or Clang) and other sanitizers.
 * Valgrind (not sure it can run PCSX2, maybe limit the scope to plugins)
 * Reformat the core/plugin to a constant style with tool like astyle
