@@ -7,10 +7,10 @@
 ## QA / Portability
 * Port GSThread to std::thread => started by krysto
 * Port core thread to std::thread
-* C11 aligned_alloc
+* C11 aligned_alloc (mostly done, but doesn't work with asan and GCC4.9)
 * C++11 alignof/alignas syntax
-* Replace volatile/lock-free queue with real C++ atomic
-* [C++11 auto port](http://clang.llvm.org/extra/clang-modernize.html). Initial requirement: drop XP and support Clang/LLVM
+* Replace volatile/lock-free queue with real C++ atomic (mostly done, remains a couple of volatile in core)
+* [C++11 auto port](http://clang.llvm.org/extra/clang-modernize.html).
 * [Clean header include](https://github.com/include-what-you-use/include-what-you-use). Investigate.
 * Address sanitizer (GCC or Clang) and other sanitizers.
 * Valgrind (not sure it can run PCSX2, maybe limit the scope to plugins)
@@ -28,11 +28,10 @@ You're welcome to the [Linux contribution thread](http://forums.pcsx2.net/Thread
 * Clean up warnings
   1. Same as GCC flags but without the need of complete test.
 * Clean up GCC flags
-  1. Put default global flags in cmake/BuildParameters.cmake\\
-  2. Try to use standard flags as much as possible (aka On). Extensive tests must be done to validate a flag update.
+  1. Put default global flags in cmake/BuildParameters.cmake
 * Speed comparison Clang/GCC
 * Add missing/update copyright headers
-* LTO support => started by prudho
+* LTO support
 * PGO support
 
 ### Core
@@ -41,15 +40,13 @@ You're welcome to the [Linux contribution thread](http://forums.pcsx2.net/Thread
 ### GSdx
 * Fix OpenGL. I would advice to compare DirectX trace vs OpenGL trace.
 * Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, etc.)
-* Finish shader subroutine usage (find a way to clean shaders and avoid duplication)
-* Finish buffer storage
-* OSD => started by Gregory in a [branch](https://github.com/PCSX2/pcsx2/tree/gsdx-ogl-osd) , Feel free to pick it up :) 
-* Gameplay recording
+* OSD => started by Gregory in a [branch](https://github.com/PCSX2/pcsx2/tree/gsdx-ogl-osd) , someone is working on it 
+* Gameplay recording (so far, framebuffer is dumped every frame)
 
 ### CDVD
 * Port CDVDgiga to Linux?
 
-### zzogl
+### zzogl (plugin is kinds of dropped)
 * Reduce OpenGL requirement to 3.3 with OpenGL 4 extension
 * Use multibind
 * Fix EGL
