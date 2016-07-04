@@ -22,10 +22,8 @@ This is intended to give you an idea of how to compile PCSX2 from Git in Linux. 
 
 ### Arch Linux build dependencies
 
-Some of the required packages to build PCSX2 are available only in the [AUR](https://aur.archlinux.org), so the use of an [AUR helper](https://wiki.archlinux.org/index.php/AUR_Helpers) (ex: yaourt) is highly advised!
-
 #### Build system
-`gcc`, `gcc-multilib`, `cmake` 
+`gcc-multilib`, `cmake` 
 
 #### 32-bit libraries
 Add or uncomment the following lines in `/etc/pacman.conf`:
@@ -38,7 +36,7 @@ Refresh package list:
 pacman -Sy
 ```
 
-`lib32-libaio`, `lib32-libcanberra`, `lib32-libjpeg-turbo`, `lib32-glew`, `lib32-nvidia-cg-toolkit`, `lib32-portaudio`, `lib32-soundtouch`, `lib32-wxgtk`
+`lib32-libaio` `lib32-libpng` `lib32-portaudio` `lib32-sdl2` `lib32-soundtouch` `lib32-wxgtk` `lib32-x11` `lib32-xz`
 
 ### Using CMake
 
@@ -70,7 +68,7 @@ Experimental parameters (not supported, the best is to use the default options):
 - GSdx: Use OpenGL ES3.1 instead of pure openGL : `-DGLES_API=TRUE` 
 - Use SDL1.2 (use if wxWidgets is linked against SDL1) : `-DSDL2_API=FALSE`
 - Use GTK3 (wxWidgets must be built with GTK3 support) : `-DGTK3_API=TRUE`
-- Use Clang (works) : `-DUSE_CLANG=TRUE`
+- Use Clang (works un p) : `-DUSE_CLANG=TRUE`
 - 64-bit support (nothing work): `-D64BIT_BUILD_DONT_WORK=TRUE`
 
 Expert options for package creation
