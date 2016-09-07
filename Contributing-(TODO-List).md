@@ -44,7 +44,7 @@ You're welcome to the [Linux contribution thread](http://forums.pcsx2.net/Thread
 * Gameplay recording (so far, framebuffer is dumped every frame)
 
 ### CDVD
-* Port CDVDgiga to Linux?
+* Port CDVDgiga to Linux? (turtleli is working on it)
 
 ### zzogl (plugin is kinds of dropped)
 * Reduce OpenGL requirement to 3.3 with OpenGL 4 extension
