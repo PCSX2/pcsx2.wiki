@@ -35,6 +35,7 @@ because the MDEC does DMA instantly, while this emulation drains the FIFO only w
 which depends on IOP-EE sync, among other things.
 The reason it works on real hardware, is that the MDEC DMA would run in the pauses of GPU DMA.
 Thus the GPU DMA would never get data, MDEC hasn't written to RAM yet (too early).
+
 \#define PGIF_DAT_RB_SZ 0x20000
 
 This huge buffer has the side effect of making PGIF slower. It causes the video output to run slower than the music, for example. It should be fixed before attempting to solve the other video timing problems.
