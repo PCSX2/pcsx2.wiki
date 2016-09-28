@@ -1,6 +1,6 @@
 This page documents the development of PSX backward compatibility in PCSX2.
 
-## How does the hardware do it (early consoles)
+## How the hardware does it (early consoles)
 - IOP reconfigures from being a sub processor to being the main CPU. Clock speed is reduced from 36.864Mhz to  	33.8688Mhz. Sound sample rate decreases from 48Khz to 41.1Khz.
 - EE (and GS) reconfigure to being a sub device to the new CPU, emulating the PSX GPU. IOP talks to this GPU via the PGIF device which is actual hardware on the EE.
 - IOP sends data to PGIF using DMA channel 2 and the EE+GS combo takes that data to draw graphics.
@@ -8,7 +8,7 @@ This page documents the development of PSX backward compatibility in PCSX2.
 - IOP's bus uses a different configuration, accessing controllers and Memory Cards via SIO0 instad of SIO2, for example.
 - SPU2 memory is (somehow? via SSBUSC?) limited to 512KB, down from 2MB. Several SPU2 registers are remapped (via SSBUSC?) because they didn't exist in the old SPU. An example is the register for the Reverb(Effect) End Address. It is configurable in SPU2 mode but fixed to 0x7FFFF in SPU mode. In SPU mode, the EEA register doesn't exist. 
 
-## How does the hardware do it (later 'slim' consoles)
+## How the hardware does it (later 'slim' consoles)
 - Beginning with consumer hardware (SCPH-7500x?), IOP exists on a different chip and its functions are partly emulated by an emulation layer called DECKARD.
 - The BIOS versions belonging to these consoles start at v2.20.
 - The PGIF implementation doesn't support this configuration yet. So BIOS versions < 2.20 must be used for now.
@@ -29,6 +29,15 @@ The SBUS is an extension to the IOP's System Bus (and that is what it stands for
 ## PCSX2 implementation ToDo's
 ### PGIF
 > It would be best if test code was run on a real PS2 in PS1 mode, so that the real way the PGIF operates can be known. It is important, because it could give information that could help fix all issues with the PGIF (because it isn't that complex anyway). Fixing PGIF issues from this point onward, solely based on tests in pcsx2 could be very time-consuming, so I think that the next point on the TODO list should be hardware tests on the PS2.
+
+> Using a small (the real) FIFO size of 0x20, disturbs MDEC video (and other stuff),
+because the MDEC does DMA instantly, while this emulation drains the FIFO only when the PS1DRV gets data from it, 
+which depends on IOP-EE sync, among other things.
+The reason it works on real hardware, is that the MDEC DMA would run in the pauses of GPU DMA.
+Thus the GPU DMA would never get data, MDEC hasn't written to RAM yet (too early).
+#define PGIF_DAT_RB_SZ 0x20000
+
+This huge buffer has the side effect of making PGIF slower. It causes the video output to run slower than the music, for example. It should be fixed before attempting to solve the other video timing problems.
 
 ### SIO
 > SIO0 changes for the initial psxmode patch might not affect PS2 titles but yet, SI02 seems far to connected to SIO0.
