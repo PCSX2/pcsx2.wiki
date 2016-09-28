@@ -30,6 +30,7 @@ The SBUS is an extension to the IOP's System Bus (and that is what it stands for
 ### PGIF
 > It would be best if test code was run on a real PS2 in PS1 mode, so that the real way the PGIF operates can be known. It is important, because it could give information that could help fix all issues with the PGIF (because it isn't that complex anyway). Fixing PGIF issues from this point onward, solely based on tests in pcsx2 could be very time-consuming, so I think that the next point on the TODO list should be hardware tests on the PS2.
 
+### PGIF ring buffer size hack
 > Using a small (the real) FIFO size of 0x20, disturbs MDEC video (and other stuff),
 because the MDEC does DMA instantly, while this emulation drains the FIFO only when the PS1DRV gets data from it, 
 which depends on IOP-EE sync, among other things.
