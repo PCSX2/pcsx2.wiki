@@ -9,7 +9,7 @@ This page documents the development of PSX backward compatibility in PCSX2.
 - SPU2 memory is (somehow? via SSBUSC?) limited to 512KB, down from 2MB. Several SPU2 registers are remapped (via SSBUSC?) because they didn't exist in the old SPU. An example is the register for the Reverb(Effect) End Address. It is configurable in SPU2 mode but fixed to 0x7FFFF in SPU mode. In SPU mode, the EEA register doesn't exist. 
 
 ## How the hardware does it (later 'slim' consoles)
-- Beginning with consumer hardware (SCPH-7500x?), IOP is emulated on a PPC processor (IBM PPC 405GP) with the DECKARD emulator.
+- Beginning with consumer hardware (SCPH-7500x), IOP is emulated on a PPC processor (IBM PPC 405GP) with the DECKARD emulator.
 - The BIOS versions belonging to these consoles start at v2.20.
 - The PGIF implementation doesn't support this configuration yet. So BIOS versions < 2.20 must be used for now.
 
