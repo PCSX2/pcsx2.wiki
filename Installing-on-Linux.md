@@ -68,7 +68,7 @@ Experimental parameters (not supported, the best is to use the default options):
 - GSdx: Use OpenGL ES3.1 instead of pure openGL : `-DGLES_API=TRUE` 
 - Use SDL1.2 (use if wxWidgets is linked against SDL1) : `-DSDL2_API=FALSE`
 - Use GTK3 (wxWidgets must be built with GTK3 support) : `-DGTK3_API=TRUE`
-- Use Clang (works up to and including 3.7) : `-DUSE_CLANG=TRUE`
+- Use Clang (works) : `-DUSE_CLANG=TRUE`
 - 64-bit support (nothing work): `-D64BIT_BUILD_DONT_WORK=TRUE`
 
 Expert options for package creation
