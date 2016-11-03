@@ -182,11 +182,22 @@ In a terminal, type:
 sudo add-apt-repository ppa:gregory-hainaut/pcsx2.official.ppa
 sudo apt-get update
 ```
+##### Daily Builds
 
+We also have a PPA with the daily builds of `pcsx2-unstable` if
+you prefer the bleeding edge.
+```
+sudo add-apt-repository ppa:pcsx2-team/pcsx2-daily
+sudo apt-get update     
+```
 #### Install the package on your system
- 
+To install the latest stable release:
 ```
 sudo apt-get install pcsx2
+```
+To install a newer, development version:
+```
+sudo apt-get install pcsx2-unstable
 ```
 
 ## Arch Linux
