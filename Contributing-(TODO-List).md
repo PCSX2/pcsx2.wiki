@@ -43,9 +43,6 @@ You're welcome to the [Linux contribution thread](http://forums.pcsx2.net/Thread
 * OSD => started by Gregory in a [branch](https://github.com/PCSX2/pcsx2/tree/gsdx-ogl-osd) , someone is working on it 
 * Gameplay recording (so far, framebuffer is dumped every frame)
 
-### CDVD
-* Port CDVDgiga to Linux? (turtleli is working on it)
-
 ### zzogl (plugin is kinds of dropped)
 * Reduce OpenGL requirement to 3.3 with OpenGL 4 extension
 * Use multibind
