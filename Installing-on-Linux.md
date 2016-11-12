@@ -36,7 +36,7 @@ Refresh package list:
 pacman -Sy
 ```
 
-`lib32-libaio` `lib32-libpng` `lib32-portaudio` `lib32-sdl2` `lib32-soundtouch` `lib32-wxgtk` `lib32-x11` `lib32-xz`
+`lib32-libaio` `lib32-libpng` `lib32-portaudio` `lib32-sdl2` `lib32-soundtouch` `lib32-wxgtk` `lib32-libx11` `lib32-xz`
 
 ### Using CMake
 
