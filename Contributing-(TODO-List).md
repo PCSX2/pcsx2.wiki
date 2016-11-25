@@ -5,8 +5,8 @@
   * Let's avoid duplicate work! Besides, the specification could be clarified this way.
 
 ## QA / Portability
-* Port GSThread to std::thread => started by krysto
-* Port core thread to std::thread
+* Port GSThread to std::thread => mostly done
+* Port core thread to std::thread (current code is based on pthread, so low priority) 
 * C11 aligned_alloc (mostly done, but doesn't work with asan and GCC4.9)
 * C++11 alignof/alignas syntax
 * Replace volatile/lock-free queue with real C++ atomic (mostly done, remains a couple of volatile in core)
@@ -14,8 +14,8 @@
 * [Clean header include](https://github.com/include-what-you-use/include-what-you-use). Investigate.
 * Address sanitizer (GCC or Clang) and other sanitizers.
 * Valgrind (not sure it can run PCSX2, maybe limit the scope to plugins)
-* Reformat the core/plugin to a constant style with tool like astyle
-* Support Windows/Mac OS X in CMake
+* Reformat the core/plugin to a constant style with clang-format (on-going by greg)
+
 
 ## GUI
 * Check Linux chapter. Various improvements are actually cross-platform! ;)
@@ -33,12 +33,12 @@ You're welcome to the [Linux contribution thread](http://forums.pcsx2.net/Thread
 * Add missing/update copyright headers
 * LTO support
 * PGO support
+* clang-tidy (./build.sh --clang-tidy)
 
 ### Core
 * Support XZ compressed ISOs
 
 ### GSdx
-* Fix OpenGL. I would advice to compare DirectX trace vs OpenGL trace.
 * Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, etc.)
 * OSD => started by Gregory in a [branch](https://github.com/PCSX2/pcsx2/tree/gsdx-ogl-osd) , someone is working on it 
 * Gameplay recording (so far, framebuffer is dumped every frame)
