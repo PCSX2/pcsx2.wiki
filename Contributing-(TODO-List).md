@@ -5,7 +5,6 @@
   * Let's avoid duplicate work! Besides, the specification could be clarified this way.
 
 ## QA / Portability
-* Port GSThread to std::thread => mostly done
 * Port core thread to std::thread (current code is based on pthread, so low priority) 
 * C11 aligned_alloc (mostly done, but doesn't work with asan and GCC4.9)
 * C++11 alignof/alignas syntax
