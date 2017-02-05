@@ -201,7 +201,7 @@ sudo apt-get install pcsx2-unstable
 ```
 
 ## Arch Linux
-NOTE: for 64-bit architectures, multilib must be enabled in order to install PCSX2. 
+NOTE: for 64-bit architectures, [multilib](https://wiki.archlinux.org/index.php/multilib) must be enabled in order to install PCSX2. 
 
 ### PCSX2 Stable
 
