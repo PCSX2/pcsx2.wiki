@@ -36,6 +36,10 @@ Please note that master is actually the default branch
 * Delete branches: git branch -d `<branch>`
 * Set the base reference of the branch (for rebase): git branch --set-upstream-to=`<remote>` `<branch_name>`
 
+### House keeping
+* Deletes all stale remote-tracking branches under `<remote>`: git remote prune `<remote>`
+* List merged branch (safe to delete): git branch --merged
+
 # Git use case example
 
 ### Branch management
