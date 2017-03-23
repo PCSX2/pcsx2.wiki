@@ -31,5 +31,5 @@ A: Yes, but expect slower performance caused by the sum of aforementioned bugs a
 **Q: My PC/display driver keeps crashing , what can I do ?**  
 A: Make sure to keep Blending Unit Accuracy set to at least the default "Basic" level.  
 
-**Q: The graphics look buggy / garbage display ?**
+**Q: The graphics look buggy / garbage display ?**  
 A: Make sure to keep Blending Unit Accuracy set to at least the default "Basic" level.
