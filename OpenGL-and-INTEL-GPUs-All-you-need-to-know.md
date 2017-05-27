@@ -7,7 +7,8 @@ Intel doesn't seem to care much about providing fully working drivers. Even Kaby
 There is a PCSX2 discussion thread regarding the mentioned issues [here](https://github.com/PCSX2/pcsx2/issues/1716).
 ***
 ### List of issues:
-* **OpenGL support. Currently the support on Windows is very lacking. As a result many OpenGL functions and Extensions will not work. [List of OpenGL version support on Intel GPU Generations](https://www.intel.com/content/www/us/en/support/graphics-drivers/000005524.html)  
+* **OpenGL support.**  
+Currently the support on Windows is very lacking. As a result many OpenGL functions and Extensions will not work. [List of OpenGL version support on Intel GPU Generations](https://www.intel.com/content/www/us/en/support/graphics-drivers/000005524.html)  
 
 * **OpenGL support on PCSX2**  
 Below Ivy Bridge - nothing  
