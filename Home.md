@@ -1,1 +1,1 @@
-PCSX2 documentation is on our main wiki, [located here](http://wiki.pcsx2.net/index.php/PCSX2_Documentation).
+PCSX2 documentation is on our main wiki; it is temporarily down but you still can see its [latest archived state](https://web.archive.org/web/20161107223141/http://wiki.pcsx2.net/index.php/PCSX2_Documentation).
