@@ -5,6 +5,9 @@ This page documents the development of PSX backward compatibility in PCSX2.
 - EE (and GS) reconfigure to being a sub device to the new CPU, emulating the PSX GPU. IOP talks to this GPU via the PGIF device which is actual hardware on the EE.
 - IOP sends data to PGIF using DMA channel 2 and the EE+GS combo takes that data to draw graphics.
 - To PSX software, it looks like it was talking to a regular PSX GPU while the EE+GS GPU emulation outputs visuals using PS2 hardware.
+- Important: Unlike real PSX consoles, the PS2 implementation does not properly switch video modes (PAL / NTSC). 
+All the settings that make up a valid PAL / NTSC mode are set only once, when ps1driver starts up, and they get set according to the console region (though this can be tricked on real hardware). 
+Once the console is in PSX mode, software can still cause a 'mode change', but this will not affect the real GS video timings. In effect, it only changes the image position offsets. (Modchips for real hardware offer settings like a 'Y-Fix' to shift the image up and down to counteract this behaviour, though they do nothing to fix choppy scrolling, etc.)
 - IOP's bus uses a different configuration, accessing controllers and Memory Cards via SIO0 instad of SIO2, for example.
 - SPU2 memory is (somehow? via SSBUSC?) limited to 512KB, down from 2MB. Several SPU2 registers are remapped (via SSBUSC?) because they didn't exist in the old SPU. An example is the register for the Reverb(Effect) End Address. It is configurable in SPU2 mode but fixed to 0x7FFFF in SPU mode. In SPU mode, the EEA register doesn't exist. 
 
