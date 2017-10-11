@@ -5,8 +5,4 @@ This guide is a WIP. It will eventually explain to users how to setup the PCSX2 
 
 (can someone add the required VS components to select when installing here? - ie: Win10 SDK, ATL headers, whatever, ect.)
 
-- GitHub extension for Visual Studio (You can download this from the Extensions and Updates tab inside VS.)
-
-- [GitHub Desktop](https://desktop.github.com/) (recommended)
-
 - [Git for Windows](https://git-scm.com/download/win)
