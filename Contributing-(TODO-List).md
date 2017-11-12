@@ -38,8 +38,7 @@ You're welcome to the [Linux contribution thread](http://forums.pcsx2.net/Thread
 * Support XZ compressed ISOs
 
 ### GSdx
-* Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, etc.)
-* OSD => started by Gregory in a [branch](https://github.com/PCSX2/pcsx2/tree/gsdx-ogl-osd) , someone is working on it 
+* Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, port OSD from OGL, etc.) 
 * Gameplay recording (so far, framebuffer is dumped every frame)
 
 ### zzogl (plugin is kinds of dropped)
