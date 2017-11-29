@@ -33,3 +33,6 @@ A: Make sure to keep Blending Unit Accuracy set to at least the default "Basic" 
 
 **Q: The graphics look buggy / garbage display ?**  
 A: Make sure to keep Blending Unit Accuracy set to at least the default "Basic" level.
+
+**Q: Fine, but all of the above is Windows only. What about Linux?**  
+A: The same roughly applies to closed drivers (both fglrx and AMDGPU-PRO). Open ones are instead the *best* current setup for an AMD card over OpenGL as of now. 
