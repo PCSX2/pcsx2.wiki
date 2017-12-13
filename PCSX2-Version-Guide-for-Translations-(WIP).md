@@ -2,21 +2,23 @@
 | ---------| ----------- | ----- | ----------- | --- | ------------ |
 | **English** | N/A | 0.9.8 | 1.2.1 | **1.5.0 dev** | N/A |
 | **Arabic** | None | 0.9.8 | No | 1.0.0 | Unknown |
-| **Bengali** | None | 0.9.8 | No | No | Unknown |
-| **Bulgarian** | None | 0.9.6 | No | No | Unknown |
+| **Assamese** | None | No | No | No | N/A |
+| **Bengali** | None | 0.9.8 | No | No | N/A |
+| **Bulgarian** | None | 0.9.6 | No | No | N/A |
 | **Catalan** | Dokman | No | No | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69) |
 | **Chinese (Simplified)** | None | 0.9.6 | No | 1.0.0 r5427 | Unknown |
 | **Chinese (Traditional)** | None | 1.0.0 | 1.0.0 | 1.0.0 r5198 | Unknown |
-| **Croatian** | None | 0.9.8 | No | No | Unknown |
+| **Croatian** | [Grimspiller]( | 0.9.8 | No | No | Unknown |
 | **Czech** | frantisekz | 1.0.0 | 1.0.0 | **1.5.0 dev** | [Jul 2nd, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
 | **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566) | No | No | **1.5.0 dev** | [Jun 9th, 2017](https://github.com/PCSX2/pcsx2/commit/8b245c12adb1c475e6457a1479044701228a5e3b) |
-| **Dutch** | None | 0.9.7 | No | No | Unknown |
+| **Dutch** | None | 0.9.7 | No | No | N/A |
 | **Estonian** | None | No | No | 1.0.0 r5198 | Unknown |
-| **Filipino** | None | 0.9.6 | No | No | Unknown |
+| **Filipino** | None | 0.9.6 | No | No | N/A |
 | **Finnish** | None | No | No | 1.0.0 r5198 | Unknown |
 | **French** | gregory38, atomic83github | 1.0.0 | 0.9.8 | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/49cea778a03ed71d81f95de664f3ffe7f32ca9a8) |
 | **German** | FiLeonard | 0.9.7 | No | **1.5.0 dev** | [Aug 14th, 2017](https://github.com/PCSX2/pcsx2/commit/9c8a48f38c46059263607b81217ca87ebc787b70)|
-| **Greek** | None | 0.9.7 | No | No | Unknown | 
+| **Greek** | None | 0.9.7 | No | No | N/A | 
+| **Hindi** | Brock Lessner | No | No | No | N/A |
 | **Hungarian** | bmate | 0.9.8 | 0.9.8 | 0.9.8 r4560 | Unknown |
 | **Indonesian** | None | 0.9.7 | No | 0.9.9 r5197 | Unknown |
 | **Italian** | Leucos8 | 0.9.7 | No | 0.9.9 r5234 | Unknown |
@@ -27,13 +29,14 @@
 | **Persian** | None | 1.0.0 | No | 0.9.9 | Unknown |
 | **Polish** | None | 0.9.8 | 0.9.8 | 1.1.0 r5367 | Unknown |
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) | 0.9.8 | 0.9.8 | **1.5.0 dev** | Unknown |
-| **Portuguese** | None | 0.9.7 | No | No | Unknown |
+| **Portuguese** | None | 0.9.7 | No | No | N/A |
 | **Romanian** | None | No | No | 1.0.0 | Unknown |
 | **Russian** | TotalCaesar659 | 0.9.7 | No | **1.5.0 dev** | [Nov 1st, 2016](https://github.com/PCSX2/pcsx2/commit/5d1b160fe9e8f89fe5978677e6979ce656ef0527) |
-| **Slovakian** | None | 0.9.7 | No | No | Unknown |
+| **Slovakian** | None | 0.9.7 | No | No | N/A |
 | **Spanish** | IllDucci | 0.9.8 | No | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/ff30e15a4c82179550b1e5599ede730a8cb712aa) |
 | **Swedish** | pgert | 0.9.7 | No | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/2aea8ee696dde904cb24d0e5de85364a49c7e34b) |
+| **Tamil** | ssakash | No | No | No | N/A | 
 | **Thai** | None | 0.9.8 | 0.9.8 | 1.0.0 r5198 | Unknown | 
 | **Turkish** | PyramidHead | 0.9.7 | No | **1.5.0 dev** | [Aug 6th, 2017](https://github.com/PCSX2/pcsx2/commit/20cc02c90d92bebe3bdfdedaf539b25450eaf1be) |
-| **Vietnamese** | None | 0.9.7 | No | No | Unknown |
+| **Vietnamese** | None | 0.9.7 | No | No | N/A |
 
