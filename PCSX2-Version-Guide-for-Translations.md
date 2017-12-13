@@ -1,5 +1,5 @@
 | Language | Translators | Guide | Quick-start | GUI | Last Updated |
-| ---------| ----------- | ----- | ----------- | --- | ------------ |
+| ---------| ----------- | ----- | ------------- | --- | ------------ |
 | **English** | N/A | 0.9.8 | 1.2.1 | **1.5.0 dev** | N/A |
 | **Arabic** | None | 0.9.8 WIP | No | 1.0.0 | Unknown |
 | **Assamese** | None | No | No | No | N/A |
