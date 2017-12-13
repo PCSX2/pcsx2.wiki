@@ -4,7 +4,7 @@
 | **Arabic** | None | 0.9.8 | No | 1.0.0 | Unknown |
 | **Bengali** | None | 0.9.8 | No | No | Unknown |
 | **Bulgarian** | None | 0.9.6 | No | No | Unknown |
-| **Catalan** | Dokman | No | No | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69)
+| **Catalan** | Dokman | No | No | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69) |
 | **Chinese (Simplified)** | None | 0.9.6 | No | 1.0.0 r5427 | Unknown |
 | **Chinese (Traditional)** | None | 1.0.0 | 1.0.0 | 1.0.0 r5198 | Unknown |
 | **Croatian** | None | 0.9.8 | No | No | Unknown |
