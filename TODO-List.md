@@ -39,7 +39,7 @@ Texturing improvement:
 Texture Cache improvement:
 - [x] Handling of AEM
 - [ ] Bypass texture lookup for Read-Write RT effect
-- [ ] Support mipmap
+- [ ] Improve mimpap support
 - [ ] Support area notion instead, to rely only on the start block address
 - [x] Detect 8 bits shuffling (1 page and @RT == @TEX). Note: It seems pages are consecutive, try to do it in one pass (save 100 draw call by effect).
 
