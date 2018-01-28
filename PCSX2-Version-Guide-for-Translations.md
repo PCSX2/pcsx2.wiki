@@ -6,7 +6,7 @@
 | **Bengali** | None | 0.9.8 WIP | No | No | N/A |
 | **Bulgarian** | None | 0.9.6 | No | No | N/A |
 | **Catalan** | Dokman | No | No | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69) |
-| **Chinese (Simplified)** | None | 0.9.6 | No | 1.0.0 r5427 | Unknown |
+| **Chinese (Simplified)** | 1.2.1 | 0.9.6 | No | 1.0.0 r5427 | Unknown |
 | **Chinese (Traditional)** | None | 1.0.0 | 1.0.0 | 1.0.0 r5198 | Unknown |
 | **Croatian** | [Grimspiller](https://forums.pcsx2.net/User-Grimspiller) | 0.9.8 WIP | No | No | N/A |
 | **Czech** | frantisekz | 1.0.0 | 1.0.0 | **1.5.0 dev** | [Jul 2nd, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
