@@ -36,7 +36,7 @@
 | **Spanish** | IllDucci | 0.9.8 | No | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/ff30e15a4c82179550b1e5599ede730a8cb712aa) |
 | **Swedish** | pgert | 0.9.7 | No | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/2aea8ee696dde904cb24d0e5de85364a49c7e34b) |
 | **Tamil** | ssakash | No | No | No | N/A | 
-| **Thai** | None | 0.9.8 | 0.9.8 | 1.0.0 r5198 | Unknown | 
+| **Thai** | None | 0.9.8 | 0.9.8 | 1.3.1 dev | [Sept 21st, 2013](https://github.com/PCSX2/pcsx2/commit/39491f789b9ce60bc47f8871a7e35886c3e4ff2a) | 
 | **Turkish** | PyramidHead | 0.9.7 | No | **1.5.0 dev** | [Aug 6th, 2017](https://github.com/PCSX2/pcsx2/commit/20cc02c90d92bebe3bdfdedaf539b25450eaf1be) |
 | **Vietnamese** | None | 0.9.7 | No | No | N/A |
 
