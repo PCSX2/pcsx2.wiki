@@ -21,7 +21,7 @@
 | **Hindi** | Brock Lessner | No | No | No | N/A |
 | **Hungarian** | [bmate](https://forums.pcsx2.net/User-bmate) | 0.9.8 | 0.9.8 | 0.9.8 r4560 | Unknown |
 | **Indonesian** | None | 0.9.7 | No | 0.9.9 r5197 | Unknown |
-| **Italian** | Leucos8 | 0.9.7 | No | **1.5.0 dev** | [Dec 20th, 2017](https://github.com/PCSX2/pcsx2/commit/13526fc679bdfd4760f8809deb5fd49d34547313) |
+| **Italian** | Leucos8 | 1.2.1 | No | **1.5.0 dev** | [Dec 20th, 2017](https://github.com/PCSX2/pcsx2/commit/13526fc679bdfd4760f8809deb5fd49d34547313) |
 | **Japanese** | None | 0.9.8 | 0.9.8 | 0.9.9 r??? | Unknown |
 | **Korean** | None | No | No | 1.0.0 r5366 | Unknown |
 | **Malaysian** | Ice Queen Zero | 0.9.8 | 0.9.8 | 1.0.0 r5198 | Unknown |
