@@ -28,7 +28,7 @@
 | **Norwegian** | None | 0.9.8 WIP | No | **1.5.0 dev** | [Mar 11th, 2017](https://github.com/PCSX2/pcsx2/commit/4889e9783f081d9e8eda2cc540e6c04fd81df901) |
 | **Persian** | None | 1.0.0 WIP | No | 0.9.9 | Unknown |
 | **Polish** | None | 0.9.8 | 0.9.8 | 1.1.0 r5367 | Unknown |
-| **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) | 0.9.8 | 0.9.8 | **1.5.0 dev** | [Feb 24, 2018](https://github.com/PCSX2/pcsx2/commit/de0f36fe78c472a77f47c2d9929b20e751a4885d)|
+| **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / [altiereslima](https://github.com/altiereslima) | 0.9.8 | 0.9.8 | **1.5.0 dev** | [Feb 24, 2018](https://github.com/PCSX2/pcsx2/commit/de0f36fe78c472a77f47c2d9929b20e751a4885d)|
 | **Portuguese** | None | 0.9.7 | No | No | N/A |
 | **Romanian** | None | No | No | 1.0.0 | Unknown |
 | **Russian** | TotalCaesar659 | 0.9.7 | No | **1.5.0 dev** | [Nov 1st, 2016](https://github.com/PCSX2/pcsx2/commit/5d1b160fe9e8f89fe5978677e6979ce656ef0527) |
