@@ -15,7 +15,7 @@
 | **Estonian** | None | No | No | 1.0.0 r5198 | Unknown |
 | **Filipino** | None | 0.9.6 | No | No | N/A |
 | **Finnish** | None | No | No | 1.0.0 r5198 | Unknown |
-| **French** | atomic83github | 1.0.0 | 0.9.8 | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/49cea778a03ed71d81f95de664f3ffe7f32ca9a8) |
+| **French** | atomic83github | 1.0.0 | 0.9.8 | **1.5.0 dev** | [Feb 27th, 2018](https://github.com/PCSX2/pcsx2/commit/0c20385ccfb013eee0b07f9e70462f5078973e20) |
 | **German** | FiLeonard | 0.9.7 | No | **1.5.0 dev** | [Aug 14th, 2017](https://github.com/PCSX2/pcsx2/commit/9c8a48f38c46059263607b81217ca87ebc787b70)|
 | **Greek** | None | 0.9.7 WIP | No | No | N/A | 
 | **Hindi** | Brock Lessner | No | No | No | N/A |
