@@ -32,7 +32,7 @@ A: Yes, but expect slower performance caused by the sum of aforementioned bugs a
 A: Make sure to keep Blending Unit Accuracy set to at least the default "Basic" level.  
 
 **Q: The graphics look buggy / garbage display ?**  
-A: Make sure to keep Blending Unit Accuracy set to at least the default "Basic" level.
+A: Make sure you are using the latest PCSX2 dev builds that have the garbage display workaround.
 
 **Q: Fine, but all of the above is Windows only. What about Linux?**  
 A: The same roughly applies to closed drivers (both fglrx and AMDGPU-PRO). Open ones are instead the *best* current setup for an AMD card over OpenGL as of now. 
