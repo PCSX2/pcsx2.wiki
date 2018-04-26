@@ -238,14 +238,15 @@ Add or uncomment the following lines in `/etc/pacman.conf`:
 [Multilib]
 Include = /etc/pacman.d/mirrorlist
 ```
-Refresh package list:
+Refresh the package list and update:
 ```
-pacman -Sy
+pacman -Syu
 ```
 
-Download the tarball from the [AUR package page](https://aur.archlinux.org/packages/pcsx2-git), and unpack it.
-Open the folder that you just unpacked in a terminal, and type: 
+Clone the AUR package, then cd to the correct folder, make and install the package:
 ```
+git clone https://aur.archlinux.org/pcsx2-git.git
+cd pcxs2-git
 makepkg -csi
 ```
 This will build the package, automatically installing all dependencies. It will then prompt for your password to install the package with pacman. 
