@@ -7,9 +7,7 @@ Otherwise download and unpack it somewhere apart, then run ScpDriver installer a
 
 ### Manual steps
 1. Browse to your ScpToolkit installation folder, then to the sub-folder `Win32`
-1. Copy `XInput1_3.dll` to the root of your PCSX2 installation folder (e.g. `C:\Program Files (x86)\PCSX2 1.2.1`)
-1. In the PCSX2 sub-folder `Plugins` delete the file `lilypad-rXXXX.dll` or rename **its extension to something else but `.dll`!**
-1. Copy `LilyPad-Scp-r5875.dll` again from the `Win32` sub-folder (ScpToolkit) to the `Plugins` directory of PCSX2
+1. Copy `XInput1_3.dll` to the root of your PCSX2 installation folder (e.g. `C:\Program Files (x86)\PCSX2 1.4.0`)
 
 ## Configuration
 Launch PCSX2. You should be greeted by the initial configuration wizard:
