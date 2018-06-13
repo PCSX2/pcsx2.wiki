@@ -10,7 +10,7 @@
 | **Chinese (Traditional)** | None | 1.2.1 | 1.0.0 | 1.0.0 r5198 | Unknown |
 | **Croatian** | [Grimspiller](https://forums.pcsx2.net/User-Grimspiller) | 0.9.8 WIP | No | No | N/A |
 | **Czech** | frantisekz | 1.0.0 | 1.0.0 | **1.5.0 dev** | [Jul 2nd, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
-| **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566) | No | No | **1.5.0 dev** | [Jun 9th, 2017](https://github.com/PCSX2/pcsx2/commit/8b245c12adb1c475e6457a1479044701228a5e3b) |
+| **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566) / pgert | No | No | **1.5.0 dev** | [Jun 13th, 2018](https://github.com/PCSX2/pcsx2/pull/2481/commits/7c73b23e1dc48c0fe0b93f6a26fa09e43fefbe35) |
 | **Dutch** | None | 0.9.7 WIP | No | No | N/A |
 | **Estonian** | None | No | No | 1.0.0 r5198 | Unknown |
 | **Filipino** | None | 0.9.6 | No | No | N/A |
@@ -25,7 +25,7 @@
 | **Japanese** | None | 0.9.8 | 0.9.8 | 0.9.9 r??? | Unknown |
 | **Korean** | None | No | No | 1.0.0 r5366 | Unknown |
 | **Malaysian** | Ice Queen Zero | 0.9.8 | 0.9.8 | 1.0.0 r5198 | Unknown |
-| **Norwegian** | None | 0.9.8 WIP | No | **1.5.0 dev** | [Mar 11th, 2017](https://github.com/PCSX2/pcsx2/commit/4889e9783f081d9e8eda2cc540e6c04fd81df901) |
+| **Norwegian** | pgert | 0.9.8 WIP | No | **1.5.0 dev** | [Jun 13th, 2018](https://github.com/PCSX2/pcsx2/pull/2481/commits/7c73b23e1dc48c0fe0b93f6a26fa09e43fefbe35) |
 | **Persian** | None | 1.0.0 WIP | No | 0.9.9 | Unknown |
 | **Polish** | None | 0.9.8 | 0.9.8 | 1.1.0 r5367 | Unknown |
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / [altiereslima](https://github.com/altiereslima) | 0.9.8 | 0.9.8 | **1.5.0 dev** | [Feb 24, 2018](https://github.com/PCSX2/pcsx2/commit/de0f36fe78c472a77f47c2d9929b20e751a4885d)|
