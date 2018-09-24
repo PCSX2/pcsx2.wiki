@@ -32,6 +32,7 @@
 | **Portuguese** | None | 0.9.7 | No | No | N/A |
 | **Romanian** | None | No | No | 1.0.0 | Unknown |
 | **Russian** | TotalCaesar659 | 0.9.7 | No | **1.5.0 dev** | [Apr 13th, 2018](https://github.com/PCSX2/pcsx2/commit/834cd08f8c716047b26c67133d6629cf02de038e) |
+| **Scandinavian** | pgert | No | No | **1.5.0 dev** | [Sept 23rd, 2018](https://github.com/PCSX2/pcsx2/pull/2603/commits/3d85b7870c86abb16cdb19f2f1dc1f54bc6b0044) |
 | **Slovakian** | None | 0.9.7 | No | No | N/A |
 | **Spanish** | IllDucci | 0.9.8 | No | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/ff30e15a4c82179550b1e5599ede730a8cb712aa) |
 | **Swedish** | pgert | 0.9.7 | No | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/2aea8ee696dde904cb24d0e5de85364a49c7e34b) |
