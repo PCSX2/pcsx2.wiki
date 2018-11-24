@@ -15,7 +15,8 @@ It causes garbled graphics every time the extension is enabled. It was momentari
 **Confirmed fixed as of driver release 18.11.1**    
 You can use 17.1.2 atioglxx.dll and `override_GL_ARB_separate_shader_objects=1` gsdx.ini option to restore old behaviour in newer PCSX2 build. But be wary this causes BSODs and crashes in the display driver on Windows when Blending Unit Accuracy is set to *None* (so keep it at least to the default "Basic" level). Link to issue on AMD support forum is [here](https://community.amd.com/thread/205702).
 
-* **OpenGL runs 10-70% slower compared to Direct3D.** This is an optimization issue on AMD's side. There is no workaround for this issue. People will need to wait for a proper working driver. Link to issue on AMD support forum is [here.](https://community.amd.com/thread/206176)
+* **OpenGL runs 10-70% slower compared to Direct3D.**   
+This is an optimization issue on AMD's side. There is no workaround for this issue. People will need to wait for a proper working driver. Link to issue on AMD support forum is [here.](https://community.amd.com/thread/206176)
 ***
 ### Help:
 
