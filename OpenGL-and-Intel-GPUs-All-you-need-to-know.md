@@ -23,7 +23,8 @@ Haswell and above OpenGL SW yes / Hw yes
 
 ### QA:
 **Q I'm not able to run OpenGL?**  
-A: Check your generation. Anything below Ivy Bridge won't run on Windows. Ivy Bridge only supports Software rendering on OpenGL.  
+A1: Check your generation. Anything below Ivy Bridge won't run on Windows. Ivy Bridge only supports Software rendering on OpenGL.  
+A2: Alternatively if you're stuck on an unsupported generation you can use Mesa3D for Windows. You can download the zip package from [here](https://fdossena.com/?p=mesa/index.frag) and place the opengl32.dll in your PCSX2 install directory.   
 
 **Q My graphics are corrupted ?**  
 A: Set Blending Unit Accuracy to "None". Intel GPUs don't support GL_ARB_texture_barrier hence you will no be able to use the feature.
