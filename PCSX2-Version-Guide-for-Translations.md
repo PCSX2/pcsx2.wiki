@@ -2,7 +2,6 @@
 | ---------| ----------- | ----- | ------------- | --- | ------------ |
 | **English** | N/A | 0.9.8 | 1.2.1 | **1.5.0 dev** | N/A |
 | **Arabic** | None | 0.9.8 WIP | No | 1.0.0 | Unknown |
-| **Assamese** | None | No | No | No | N/A |
 | **Bengali** | None | 0.9.8 WIP | No | No | N/A |
 | **Bulgarian** | None | 0.9.6 | No | No | N/A |
 | **Catalan** | Dokman | No | No | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69) |
@@ -11,7 +10,7 @@
 | **Croatian** | [Grimspiller](https://forums.pcsx2.net/User-Grimspiller) | 0.9.8 WIP | No | No | N/A |
 | **Czech** | frantisekz | 1.0.0 | 1.0.0 | **1.5.0 dev** | [Jul 2nd, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
 | **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566) / pgert | No | No | **1.5.0 dev** | [Sept 23rd, 2018](https://github.com/PCSX2/pcsx2/pull/2603/commits/3d85b7870c86abb16cdb19f2f1dc1f54bc6b0044) |
-| **Dutch** | None | 0.9.7 WIP | No | No | N/A |
+| **Dutch** | None | 0.9.7 WIP | No | **1.5.0 dev** | [Nov 9th, 2018](https://github.com/PCSX2/pcsx2/pull/2678) |
 | **Estonian** | None | No | No | 1.0.0 r5198 | Unknown |
 | **Filipino** | None | 0.9.6 | No | No | N/A |
 | **Finnish** | None | No | No | 1.0.0 r5198 | Unknown |
@@ -22,7 +21,7 @@
 | **Hungarian** | [bmate](https://forums.pcsx2.net/User-bmate) | 0.9.8 | 0.9.8 | 0.9.8 r4560 | Unknown |
 | **Indonesian** | None | 0.9.7 | No | 0.9.9 r5197 | Unknown |
 | **Italian** | Leucos8 | 1.2.1 | No | **1.5.0 dev** | [Dec 20th, 2017](https://github.com/PCSX2/pcsx2/commit/13526fc679bdfd4760f8809deb5fd49d34547313) |
-| **Japanese** | None | 0.9.8 | 0.9.8 | 0.9.9 r??? | Unknown |
+| **Japanese** | knight-ryu12 | 0.9.8 | 0.9.8 | **1.5.0 dev** | [Nov 28th, 2018](https://github.com/PCSX2/pcsx2/pull/2721) |
 | **Korean** | None | No | No | 1.0.0 r5366 | Unknown |
 | **Malaysian** | Ice Queen Zero | 0.9.8 | 0.9.8 | 1.0.0 r5198 | Unknown |
 | **Norwegian** | pgert | 0.9.8 WIP | No | **1.5.0 dev** | [Sept 23rd, 2018](https://github.com/PCSX2/pcsx2/pull/2603/commits/3d85b7870c86abb16cdb19f2f1dc1f54bc6b0044) |
