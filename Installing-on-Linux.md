@@ -16,7 +16,7 @@ This is intended to give you an idea of how to compile PCSX2 from Git in Linux. 
 
 ### Debian/Ubuntu build dependencies
 
-#### Enable 32bits libraries
+#### Enable 32-bit libraries
 `sudo dpkg --add-architecture i386`
 
 #### Build system
