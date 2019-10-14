@@ -9,7 +9,7 @@
 | **Chinese (Traditional)** | None | 1.2.1 | 1.0.0 | 1.0.0 r5198 | Unknown |
 | **Croatian** | [Grimspiller](https://forums.pcsx2.net/User-Grimspiller) | 0.9.8 WIP | No | No | N/A |
 | **Czech** | frantisekz | 1.0.0 | 1.0.0 | **1.5.0 dev** | [Jul 2nd, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
-| **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566) / pgert | No | No | **1.5.0 dev** | [Sept 23rd, 2018](https://github.com/PCSX2/pcsx2/pull/2603/commits/3d85b7870c86abb16cdb19f2f1dc1f54bc6b0044) |
+| **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566) / pgert | No | No | **1.5.0 dev** | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
 | **Dutch** | None | 0.9.7 WIP | No | **1.5.0 dev** | [Nov 9th, 2018](https://github.com/PCSX2/pcsx2/pull/2678) |
 | **Estonian** | None | No | No | 1.0.0 r5198 | Unknown |
 | **Filipino** | None | 0.9.6 | No | No | N/A |
@@ -24,7 +24,7 @@
 | **Japanese** | knight-ryu12 | 0.9.8 | 0.9.8 | **1.5.0 dev** | [Aug 30th, 2019](https://github.com/PCSX2/pcsx2/pull/3097/commits/8122b4b2ae6c117b7adbd2d8ee2f731bca54c724) |
 | **Korean** | None | No | No | 1.0.0 r5366 | Unknown |
 | **Malaysian** | Ice Queen Zero | 0.9.8 | 0.9.8 | 1.0.0 r5198 | Unknown |
-| **Norwegian** | pgert | 0.9.8 WIP | No | **1.5.0 dev** | [Sept 23rd, 2018](https://github.com/PCSX2/pcsx2/pull/2603/commits/3d85b7870c86abb16cdb19f2f1dc1f54bc6b0044) |
+| **Norwegian** | pgert | 0.9.8 WIP | No | **1.5.0 dev** | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
 | **Persian** | None | 1.0.0 WIP | No | 0.9.9 | Unknown |
 | **Polish** | None | 0.9.8 | 0.9.8 | 1.1.0 r5367 | Unknown |
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / [altiereslima](https://github.com/altiereslima) | 0.9.8 | 0.9.8 | **1.5.0 dev** | [Sept 4, 2019](https://github.com/PCSX2/pcsx2/commit/f2b402b0cb9236b902903c29a1924269b7f673b3)|
@@ -33,7 +33,7 @@
 | **Russian** | TotalCaesar659 | 0.9.7 | No | **1.5.0 dev** | [Apr 13th, 2018](https://github.com/PCSX2/pcsx2/commit/834cd08f8c716047b26c67133d6629cf02de038e) |
 | **Slovakian** | None | 0.9.7 | No | No | N/A |
 | **Spanish** | IllDucci | 0.9.8 | No | **1.5.0 dev** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/ff30e15a4c82179550b1e5599ede730a8cb712aa) |
-| **Swedish** | pgert | 0.9.7 | No | **1.5.0 dev** | [Sept 23rd, 2018](https://github.com/PCSX2/pcsx2/pull/2603/commits/3d85b7870c86abb16cdb19f2f1dc1f54bc6b0044) |
+| **Swedish** | pgert | 0.9.7 | No | **1.5.0 dev** | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
 | **Tamil** | ssakash | No | No | No | N/A | 
 | **Thai** | None | 0.9.8 | 0.9.8 | 1.3.1 dev | [Sept 21st, 2013](https://github.com/PCSX2/pcsx2/commit/39491f789b9ce60bc47f8871a7e35886c3e4ff2a) | 
 | **Turkish** | PyramidHead | 0.9.7 | No | **1.5.0 dev** | [Aug 6th, 2017](https://github.com/PCSX2/pcsx2/commit/20cc02c90d92bebe3bdfdedaf539b25450eaf1be) |
