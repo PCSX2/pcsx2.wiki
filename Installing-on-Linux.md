@@ -249,7 +249,7 @@ pacman -Syu
 Clone the AUR package, then cd to the correct folder, make and install the package:
 ```
 git clone https://aur.archlinux.org/pcsx2-git.git
-cd pcxs2-git
+cd pcsx2-git
 makepkg -csi
 ```
 This will build the package, automatically installing all dependencies. It will then prompt for your password to install the package with pacman. 
