@@ -12,12 +12,9 @@
 | **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566) / pgert | No | No | **1.5.0 dev** | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
 | **Dutch** | None | 0.9.7 WIP | No | **1.5.0 dev** | [Nov 9th, 2018](https://github.com/PCSX2/pcsx2/pull/2678) |
 | **Estonian** | None | No | No | 1.0.0 r5198 | Unknown |
-| **Filipino** | None | 0.9.6 | No | No | N/A |
 | **Finnish** | None | No | No | 1.0.0 r5198 | Unknown |
 | **French** | atomic83github | 1.0.0 | 0.9.8 | **1.5.0 dev** | [Feb 27th, 2018](https://github.com/PCSX2/pcsx2/commit/0c20385ccfb013eee0b07f9e70462f5078973e20) |
 | **German** | FiLeonard | 0.9.7 | No | **1.5.0 dev** | [Aug 14th, 2017](https://github.com/PCSX2/pcsx2/commit/9c8a48f38c46059263607b81217ca87ebc787b70)|
-| **Greek** | None | 0.9.7 WIP | No | No | N/A | 
-| **Hindi** | Brock Lessner | No | No | No | N/A |
 | **Hungarian** | [bmate](https://forums.pcsx2.net/User-bmate) | 0.9.8 | 0.9.8 | 0.9.8 r4560 | Unknown |
 | **Indonesian** | None | 0.9.7 | No | 0.9.9 r5197 | Unknown |
 | **Italian** | Leucos8 | 1.2.1 | No | **1.5.0 dev** | [Dec 20th, 2017](https://github.com/PCSX2/pcsx2/commit/13526fc679bdfd4760f8809deb5fd49d34547313) |
