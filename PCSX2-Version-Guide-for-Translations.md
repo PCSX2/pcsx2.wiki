@@ -1,5 +1,5 @@
 | Language | Translators | GUI version | Last Updated |
-| ---------| ----------- | ----- | ------------- | --- | ------------ |
+| ---------| ----------- | ----------- | -------------|
 | **English** | N/A | **1.5.0 dev** | N/A |
 | **Arabic** | None | 1.0.0 | Unknown |
 | **Bulgarian** | None | No | N/A |
