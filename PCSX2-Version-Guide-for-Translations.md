@@ -1,7 +1,7 @@
 | Language | Translators/Last Translator | GUI version | Last Updated |
 | ---------| ----------- | ----------- | -------------|
 | **Arabic** | None | 1.0.0 | Unknown |
-| **Bulgarian** | None | No | N/A |
+| **Bulgarian** | Zuchter (Discord) | **1.6.0** | N/A |
 | **Catalan** | Dokman | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69) |
 | **Chinese (Simplified)** | KazushiMe | 1.5.0 dev | [April 23rd, 2017](https://github.com/PCSX2/pcsx2/commit/201c9cd2a449128ee19d01983a0241fae849c03d) |
 | **Chinese (Traditional)** | None | 1.0.0 r5198 | Unknown |
