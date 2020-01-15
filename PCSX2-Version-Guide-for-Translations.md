@@ -24,7 +24,6 @@
 | **Persian** | None | 0.9.9 | Unknown |
 | **Polish** | mave (Discord) | **1.6.0** | Unknown |
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / Yahfz (Discord) | **1.6.0** | [Sept 4, 2019](https://github.com/PCSX2/pcsx2/commit/f2b402b0cb9236b902903c29a1924269b7f673b3)|
-| **Portuguese** | None | No | N/A |
 | **Romanian** | None | 1.0.0 | Unknown |
 | **Russian** | TotalCaesar659 | 1.5.0 dev | [Apr 13th, 2018](https://github.com/PCSX2/pcsx2/commit/834cd08f8c716047b26c67133d6629cf02de038e) |
 | **Slovakian** | None | No | N/A |
