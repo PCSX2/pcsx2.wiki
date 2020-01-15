@@ -16,7 +16,7 @@
 | **Hungarian** | dio (Discord) | **1.6.0** | Unknown |
 | **Indonesian** | None | 0.9.9 r5197 | Unknown |
 | **Italian** | Leucos8 | 1.5.0 dev | [Dec 20th, 2017](https://github.com/PCSX2/pcsx2/commit/13526fc679bdfd4760f8809deb5fd49d34547313) |
-| **Japanese** | knight-ryu12 | 1.5.0 dev | [Aug 30th, 2019](https://github.com/PCSX2/pcsx2/pull/3097/commits/8122b4b2ae6c117b7adbd2d8ee2f731bca54c724) |
+| **Japanese** | knight-ryu12 | **1.6.0** | [Aug 30th, 2019](https://github.com/PCSX2/pcsx2/pull/3097/commits/8122b4b2ae6c117b7adbd2d8ee2f731bca54c724) |
 | **Korean** | None | 1.0.0 r5366 | Unknown |
 | **Malaysian** | Ice Queen Zero | 1.0.0 r5198 | Unknown |
 | **Norwegian** | NekOz (Discord) | **1.6.0** | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
