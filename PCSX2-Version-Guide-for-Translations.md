@@ -27,7 +27,7 @@
 | **Romanian** | None | 1.0.0 | Unknown |
 | **Russian** | TotalCaesar659 | 1.5.0 dev | [Apr 13th, 2018](https://github.com/PCSX2/pcsx2/commit/834cd08f8c716047b26c67133d6629cf02de038e) |
 | **Slovakian** | None | No | N/A |
-| **Spanish** | IllDucci | 1.5.0 dev | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/ff30e15a4c82179550b1e5599ede730a8cb712aa) |
+| **Spanish** | EduaGdO (Discord) aka resadent (Git) | **1.6.0** | [Nov 22nd, 2017](https://github.com/PCSX2/pcsx2/commit/ff30e15a4c82179550b1e5599ede730a8cb712aa) |
 | **Swedish** | pgert | 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) | 
 | **Thai** | None | 1.3.1 dev | [Sept 21st, 2013](https://github.com/PCSX2/pcsx2/commit/39491f789b9ce60bc47f8871a7e35886c3e4ff2a) | 
 | **Turkish** | JudgeJE (Discord) | **1.6.0** | [Aug 6th, 2017](https://github.com/PCSX2/pcsx2/commit/20cc02c90d92bebe3bdfdedaf539b25450eaf1be) |
