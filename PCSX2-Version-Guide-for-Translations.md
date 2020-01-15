@@ -19,9 +19,9 @@
 | **Japanese** | knight-ryu12 | 1.5.0 dev | [Aug 30th, 2019](https://github.com/PCSX2/pcsx2/pull/3097/commits/8122b4b2ae6c117b7adbd2d8ee2f731bca54c724) |
 | **Korean** | None | 1.0.0 r5366 | Unknown |
 | **Malaysian** | Ice Queen Zero | 1.0.0 r5198 | Unknown |
-| **Norwegian** | pgert | 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
+| **Norwegian** | NekOz (Discord) | **1.6.0** | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
 | **Persian** | None | 0.9.9 | Unknown |
-| **Polish** | None | 1.1.0 r5367 | Unknown |
+| **Polish** | mave (Discord) | **1.6.0** | Unknown |
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / [altiereslima](https://github.com/altiereslima) | 1.5.0 dev | [Sept 4, 2019](https://github.com/PCSX2/pcsx2/commit/f2b402b0cb9236b902903c29a1924269b7f673b3)|
 | **Portuguese** | None | No | N/A |
 | **Romanian** | None | 1.0.0 | Unknown |
