@@ -13,6 +13,7 @@
 | **Finnish** | None | 1.0.0 r5198 | Unknown |
 | **French** | atomic83github | 1.5.0 dev | [Feb 27th, 2018](https://github.com/PCSX2/pcsx2/commit/0c20385ccfb013eee0b07f9e70462f5078973e20) |
 | **German** | FiLeonard | 1.5.0 dev | [Aug 14th, 2017](https://github.com/PCSX2/pcsx2/commit/9c8a48f38c46059263607b81217ca87ebc787b70)|
+| **Hebrew** | Sorer (Discord) | **1.6.0** | N/A |
 | **Hungarian** | dio (Discord) | **1.6.0** | Unknown |
 | **Indonesian** | None | 0.9.9 r5197 | Unknown |
 | **Italian** | Leucos8 | 1.5.0 dev | [Dec 20th, 2017](https://github.com/PCSX2/pcsx2/commit/13526fc679bdfd4760f8809deb5fd49d34547313) |
