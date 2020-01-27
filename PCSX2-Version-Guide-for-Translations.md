@@ -6,7 +6,7 @@
 | **Chinese (Simplified)** | KazushiMe | 1.5.0 dev | [April 23rd, 2017](https://github.com/PCSX2/pcsx2/commit/201c9cd2a449128ee19d01983a0241fae849c03d) |
 | **Chinese (Traditional)** | hhhhhojeihsu | **1.6.0** | [Jan 21th, 2020](https://github.com/PCSX2/pcsx2/commit/5aef5030d778ee2c91eea1ab57dda25da6469179) |
 | **Croatian** | [Grimspiller](https://forums.pcsx2.net/User-Grimspiller) | Yes| N/A |
-| **Czech** | frantisekz | 1.0.0 | 1.0.0 | 1.5.0 dev | [Jul 2nd, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
+| **Czech** | frantisekz | 1.5.0 dev | [Jun 30th, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
 | **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566)| 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
 | **Dutch** | RedDevilus (Discord) | **1.6.0**  | [Jan 27th, 2020](https://github.com/PCSX2/pcsx2/commit/46f1821046b306da482265923ccec238635ae97a) |
 | **Estonian** | None | 1.0.0 r5198 | Unknown |
