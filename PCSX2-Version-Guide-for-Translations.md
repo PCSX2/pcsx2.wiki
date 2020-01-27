@@ -8,7 +8,7 @@
 | **Croatian** | [Grimspiller](https://forums.pcsx2.net/User-Grimspiller) | Yes| N/A |
 | **Czech** | frantisekz | 1.0.0 | 1.0.0 | 1.5.0 dev | [Jul 2nd, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
 | **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566)| 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
-| **Dutch** | None | 1.5.0 dev | [Nov 9th, 2018](https://github.com/PCSX2/pcsx2/pull/2678) |
+| **Dutch** | RedDevilus (Discord) | **1.6.0**  | [Jan 27th, 2020](https://github.com/PCSX2/pcsx2/commit/46f1821046b306da482265923ccec238635ae97a) |
 | **Estonian** | None | 1.0.0 r5198 | Unknown |
 | **Finnish** | None | 1.0.0 r5198 | Unknown |
 | **French** | atomic83github | 1.5.0 dev | [Feb 27th, 2018](https://github.com/PCSX2/pcsx2/commit/0c20385ccfb013eee0b07f9e70462f5078973e20) |
@@ -22,7 +22,7 @@
 | **Malaysian** | Ice Queen Zero | 1.0.0 r5198 | Unknown |
 | **Norwegian** | NekOz (Discord) | **1.6.0** | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
 | **Persian** | None | 0.9.9 | Unknown |
-| **Polish** | mavethee (Discord) | **1.6.0** | Unknown |
+| **Polish** | mavethee/manz4rk (Discord) | **1.6.0** | [Jan 26th, 2020](https://github.com/PCSX2/pcsx2/pull/3223/commits/a4f9cd20498d1aca699faa6d470e87689e546d71)|
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / Yahfz (Discord) | **1.6.0** | [Sept 4, 2019](https://github.com/PCSX2/pcsx2/commit/f2b402b0cb9236b902903c29a1924269b7f673b3)|
 | **Romanian** | None | 1.0.0 | Unknown |
 | **Russian** | TotalCaesar659 | 1.5.0 dev | [Apr 13th, 2018](https://github.com/PCSX2/pcsx2/commit/834cd08f8c716047b26c67133d6629cf02de038e) |
