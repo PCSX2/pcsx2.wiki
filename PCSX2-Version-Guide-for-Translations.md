@@ -25,7 +25,7 @@
 | **Polish** | mavethee (Discord) / manz4rk (Discord) | **1.6.0** | [Jan 26th, 2020](https://github.com/PCSX2/pcsx2/pull/3223/commits/a4f9cd20498d1aca699faa6d470e87689e546d71)|
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / Yahfz (Discord) | **1.6.0** | [Sept 4, 2019](https://github.com/PCSX2/pcsx2/commit/f2b402b0cb9236b902903c29a1924269b7f673b3)|
 | **Romanian** | None | 1.0.0 | Unknown |
-| **Russian** | teorex3 | **1.6.0** | [Jan 17th, 2020](https://github.com/PCSX2/pcsx2/commit/654af774c88ae790949c89452e9462c8ae8b95d4) |
+| **Russian** | teorex3 | **1.6.0** | [Feb 4th, 2020](https://github.com/PCSX2/pcsx2/commit/654af774c88ae790949c89452e9462c8ae8b95d4) |
 | **Slovakian** | None | No | N/A |
 | **Spanish** | EduaGdO (Discord) aka resadent (Git) | **1.6.0** | [Jan 23th, 2020](https://github.com/PCSX2/pcsx2/commit/6ef0e9452046322cb01b68bf9f90e755a2ddd1d2) |
 | **Swedish** | pgert | 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) | 
