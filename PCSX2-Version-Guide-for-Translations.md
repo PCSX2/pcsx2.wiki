@@ -12,7 +12,7 @@
 | **Estonian** | None | 1.0.0 r5198 | Unknown |
 | **Finnish** | None | 1.0.0 r5198 | Unknown |
 | **French** | atomic83github | 1.5.0 dev | [Feb 27th, 2018](https://github.com/PCSX2/pcsx2/commit/0c20385ccfb013eee0b07f9e70462f5078973e20) |
-| **German** | FiLeonard | 1.5.0 dev | [Aug 14th, 2017](https://github.com/PCSX2/pcsx2/commit/9c8a48f38c46059263607b81217ca87ebc787b70)|
+| **German** | XXXBold | **1.6.0** | [Feb 4th, 2020](https://github.com/PCSX2/pcsx2/commit/4b72c32a09b58af9ca8e7838ad3bd3b84c806574)|
 | **Hebrew** | Sorer (Discord) | **1.6.0** | N/A |
 | **Hungarian** | dio (Discord) | **1.6.0** | Unknown |
 | **Indonesian** | None | 0.9.9 r5197 | Unknown |
@@ -25,7 +25,7 @@
 | **Polish** | mavethee (Discord) / manz4rk (Discord) | **1.6.0** | [Jan 26th, 2020](https://github.com/PCSX2/pcsx2/pull/3223/commits/a4f9cd20498d1aca699faa6d470e87689e546d71)|
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / Yahfz (Discord) | **1.6.0** | [Sept 4, 2019](https://github.com/PCSX2/pcsx2/commit/f2b402b0cb9236b902903c29a1924269b7f673b3)|
 | **Romanian** | None | 1.0.0 | Unknown |
-| **Russian** | TotalCaesar659 | 1.5.0 dev | [Apr 13th, 2018](https://github.com/PCSX2/pcsx2/commit/834cd08f8c716047b26c67133d6629cf02de038e) |
+| **Russian** | teorex3 | **1.6.0** | [Jan 17th, 2020](https://github.com/PCSX2/pcsx2/commit/654af774c88ae790949c89452e9462c8ae8b95d4) |
 | **Slovakian** | None | No | N/A |
 | **Spanish** | EduaGdO (Discord) aka resadent (Git) | **1.6.0** | [Jan 23th, 2020](https://github.com/PCSX2/pcsx2/commit/6ef0e9452046322cb01b68bf9f90e755a2ddd1d2) |
 | **Swedish** | pgert | 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) | 
