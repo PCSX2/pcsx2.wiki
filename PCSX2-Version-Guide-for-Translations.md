@@ -1,6 +1,6 @@
 | Language | Translators/Last Translator | GUI version | Last Updated |
 | ---------| ----------- | ----------- | -------------|
-| **Arabic** | Plubu (Discord) | **1.6.0** | Unknown |
+| **Arabic** | Plubu (Discord) | **1.6.0** | [Feb 12th, 2020](https://github.com/PCSX2/pcsx2/commit/9fd8d5c58ce396cf52154d2fee9595ca33b4ec90) |
 | **Bulgarian** | Zuchter (Discord) | **1.6.0** | N/A |
 | **Catalan** | Dokman | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69) |
 | **Chinese (Simplified)** | KazushiMe | 1.5.0 dev | [April 23rd, 2017](https://github.com/PCSX2/pcsx2/commit/201c9cd2a449128ee19d01983a0241fae849c03d) |
@@ -11,8 +11,8 @@
 | **Dutch** | RedDevilus (Discord) | **1.6.0**  | [Feb 10th, 2020](https://github.com/PCSX2/pcsx2/commit/b944e548689d1f846d52d31690e3ad61006b05e7) |
 | **Estonian** | None | 1.0.0 r5198 | Unknown |
 | **Finnish** | None | 1.0.0 r5198 | Unknown |
-| **French** | atomic83github | 1.5.0 dev | [Feb 27th, 2018](https://github.com/PCSX2/pcsx2/commit/0c20385ccfb013eee0b07f9e70462f5078973e20) |
-| **German** | XXXBold | **1.6.0** | [Feb 4th, 2020](https://github.com/PCSX2/pcsx2/commit/4b72c32a09b58af9ca8e7838ad3bd3b84c806574)|
+| **French** | RedDevilus | **1.6.0** | [Feb 12th, 2020](https://github.com/PCSX2/pcsx2/commit/9fd8d5c58ce396cf52154d2fee9595ca33b4ec90) |
+| **German** | XXXBold | **1.6.0** | [Feb 12th, 2020](https://github.com/PCSX2/pcsx2/commit/9fd8d5c58ce396cf52154d2fee9595ca33b4ec90)|
 | **Hebrew** | Sorer (Discord) | **1.6.0** | N/A |
 | **Hungarian** | dio (Discord) | **1.6.0** | Unknown |
 | **Indonesian** | None | 0.9.9 r5197 | Unknown |
@@ -25,7 +25,7 @@
 | **Polish** | mavethee (Discord) / manz4rk (Discord) | **1.6.0** | [Feb 10th, 2020](https://github.com/PCSX2/pcsx2/commit/b944e548689d1f846d52d31690e3ad61006b05e7)|
 | **Portuguese (Brazillian)** | [josephg](https://forums.pcsx2.net/User-josephg) / Yahfz (Discord) | **1.6.0** | [Sept 4, 2019](https://github.com/PCSX2/pcsx2/commit/f2b402b0cb9236b902903c29a1924269b7f673b3)|
 | **Romanian** | None | 1.0.0 | Unknown |
-| **Russian** | teorex3 | **1.6.0** | [Feb 4th, 2020](https://github.com/PCSX2/pcsx2/commit/654af774c88ae790949c89452e9462c8ae8b95d4) |
+| **Russian** | teorex3 | **1.6.0** | [Feb 14th, 2020](https://github.com/PCSX2/pcsx2/commit/977075588162f3e27e4920a5dfe71e3c36028cdf) |
 | **Slovakian** | None | No | N/A |
 | **Spanish** | EduaGdO (Discord) aka resadent (Git) | **1.6.0** | [Jan 23th, 2020](https://github.com/PCSX2/pcsx2/commit/6ef0e9452046322cb01b68bf9f90e755a2ddd1d2) |
 | **Swedish** | pgert | 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) | 
