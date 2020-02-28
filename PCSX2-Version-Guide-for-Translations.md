@@ -1,7 +1,7 @@
 | Language | Translators/Last Translator | GUI version | Last Updated |
 | ---------| ----------- | ----------- | -------------|
 | **Arabic** | Plubu (Discord) | **1.6.0** | [Feb 12th, 2020](https://github.com/PCSX2/pcsx2/commit/9fd8d5c58ce396cf52154d2fee9595ca33b4ec90) |
-| **Bulgarian** | Zuchter (Discord) | **1.6.0** | N/A |
+| **Bulgarian** | Zuchter (Discord) | No | N/A |
 | **Catalan** | Dokman | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69) |
 | **Chinese (Simplified)** | KazushiMe | 1.5.0 dev | [April 23rd, 2017](https://github.com/PCSX2/pcsx2/commit/201c9cd2a449128ee19d01983a0241fae849c03d) |
 | **Chinese (Traditional)** | hhhhhojeihsu | **1.6.0** | [Jan 21th, 2020](https://github.com/PCSX2/pcsx2/commit/5aef5030d778ee2c91eea1ab57dda25da6469179) |
@@ -9,8 +9,8 @@
 | **Czech** | frantisekz | 1.5.0 dev | [Jun 30th, 2017](https://github.com/PCSX2/pcsx2/commit/f6c02262c45692c98cd86ec3908c619096b41c9f) |
 | **Danish** | [Jakob5566](https://forums.pcsx2.net/User-Jakob5566)| 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) |
 | **Dutch** | RedDevilus (Discord) | **1.6.0**  | [Feb 10th, 2020](https://github.com/PCSX2/pcsx2/commit/b944e548689d1f846d52d31690e3ad61006b05e7) |
-| **Estonian** | None | 1.0.0 r5198 | Unknown |
-| **Finnish** | None | 1.0.0 r5198 | Unknown |
+| **Estonian** | None | 1.0.0 r5198 | No |
+| **Finnish** | None | 1.0.0 r5198 | Yes |
 | **French** | RedDevilus (Discord) | **1.6.0** | [Feb 19th, 2020](https://github.com/PCSX2/pcsx2/pull/3256/commits/6f0f8e875d9b9a7510a324791eb8f2caf19ccbc0) |
 | **German** | XXXBold | **1.6.0** | [Feb 12th, 2020](https://github.com/PCSX2/pcsx2/commit/9fd8d5c58ce396cf52154d2fee9595ca33b4ec90)|
 | **Hebrew** | Sorer (Discord) | No | N/A |
