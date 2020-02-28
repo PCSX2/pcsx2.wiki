@@ -13,7 +13,7 @@
 | **Finnish** | None | 1.0.0 r5198 | Unknown |
 | **French** | RedDevilus (Discord) | **1.6.0** | [Feb 19th, 2020](https://github.com/PCSX2/pcsx2/pull/3256/commits/6f0f8e875d9b9a7510a324791eb8f2caf19ccbc0) |
 | **German** | XXXBold | **1.6.0** | [Feb 12th, 2020](https://github.com/PCSX2/pcsx2/commit/9fd8d5c58ce396cf52154d2fee9595ca33b4ec90)|
-| **Hebrew** | Sorer (Discord) | **1.6.0** | N/A |
+| **Hebrew** | Sorer (Discord) | Yes | N/A |
 | **Hungarian** | dio (Discord) | **1.6.0** | Unknown |
 | **Indonesian** | None | 0.9.9 r5197 | Unknown |
 | **Italian** | Leucos8 | 1.5.0 dev | [Dec 20th, 2017](https://github.com/PCSX2/pcsx2/commit/13526fc679bdfd4760f8809deb5fd49d34547313) |
