@@ -11,7 +11,7 @@
 | **Dutch** | RedDevilus (Discord) | **1.6.0**  | [Feb 10th, 2020](https://github.com/PCSX2/pcsx2/commit/b944e548689d1f846d52d31690e3ad61006b05e7) |
 | **Estonian** | None | No | Unknown |
 | **Finnish** | None | 1.0.0 r5198 | Yes |
-| **French** | LaneSh4d0w | **1.6.0** | [Apr 28th, 2020](https://github.com/PCSX2/pcsx2/commit/f68bbfba60131e621ace3adf767ce3b5a834925b) |
+| **French** | LaneSh4d0w | **1.6.0** | [May 10th, 2020](https://github.com/PCSX2/pcsx2/commit/6b76db29731070c0edfbbcd637ce1d4df205428e) |
 | **German** | XXXBold | **1.6.0** | [Feb 12th, 2020](https://github.com/PCSX2/pcsx2/commit/9fd8d5c58ce396cf52154d2fee9595ca33b4ec90)|
 | **Hebrew** | Sorer (Discord) | No | Unknown |
 | **Hungarian** | dio-gh | **1.6.0** | [Mar 19th, 2020](https://github.com/PCSX2/pcsx2/commit/2c294fad8e52dc535df7edfe0c0c93618b2d6806) |
