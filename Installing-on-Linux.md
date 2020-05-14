@@ -209,12 +209,11 @@ sudo apt-get update
 ```
 ##### Daily Builds
 
-We also have a PPA with the daily builds of `pcsx2` if
+We also have a PPA with the daily builds of `pcsx2-unstable` if
 you prefer the bleeding edge.
 ```
 sudo add-apt-repository ppa:pcsx2-team/pcsx2-daily
 sudo apt-get update
-sudo apt-get install pcsx2
 ```
 #### Install the package on your system
 To install the latest stable release:
