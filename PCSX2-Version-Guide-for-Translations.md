@@ -17,7 +17,7 @@
 | **Hungarian** | dio-gh | **1.6.0** | [Mar 19th, 2020](https://github.com/PCSX2/pcsx2/commit/2c294fad8e52dc535df7edfe0c0c93618b2d6806) |
 | **Indonesian** | None | 0.9.9 r5197 | Unknown |
 | **Italian** | StarFang208 | **1.6.0** | [Mar 22th, 2020](https://github.com/PCSX2/pcsx2/commit/d652d4e36436b652e8f2d70c65de230f50bcf93f) |
-| **Japanese** | knight-ryu12 | **1.7.0** | [May 5th, 2020](https://github.com/PCSX2/pcsx2/commit/56ea8c4fe6c9f51d40df580054ad935e458ae899) |
+| **Japanese** | knight-ryu12 | **1.6.0** | [May 5th, 2020](https://github.com/PCSX2/pcsx2/commit/56ea8c4fe6c9f51d40df580054ad935e458ae899) |
 | **Korean** | None | 1.0.0 r5366 | Unknown |
 | **Lithuanian** | xddxd aka Jo (Discord) | **1.6.0** | [Feb 29th, 2020](https://github.com/PCSX2/pcsx2/commit/2c4af87e1348c6c06ff25411de45bda55534835c)|
 | **Malaysian** | Ice Queen Zero | 1.0.0 r5198 | Unknown |
