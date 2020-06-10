@@ -263,7 +263,8 @@ sudo apt remove gcc-9 g++-9
 
 sudo apt install cmake g++-10-multilib \
 	libwxgtk3.0-gtk3-dev:i386 libgtk-3-dev:i386 \
-	libaio-dev libasound2-dev liblzma-dev:i386 libsdl2-dev:i386 libsoundtouch-dev:i386 \
+	libaio-dev:i386 libasound2-dev:i386 liblzma-dev:i386 \
+	libsdl2-dev:i386 libsoundtouch-dev:i386 \
 	libxml2-dev:i386 libpcap0.8-dev:i386
 
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
