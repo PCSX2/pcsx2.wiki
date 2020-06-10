@@ -257,6 +257,7 @@ This will build the package, automatically installing all dependencies. It will 
 
 
 ## How to compile PCSX2 in 2020 (Ubuntu 20.04)
+<!---   I've wasted more time than I'd like to admit searching for this   -->
 ```
 sudo apt remove gcc-9 g++-9
 
