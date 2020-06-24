@@ -28,7 +28,7 @@
 | **Romanian** | None | No | Unknown |
 | **Russian** | teorex3 | **1.6.0** | [Feb 14th, 2020](https://github.com/PCSX2/pcsx2/commit/977075588162f3e27e4920a5dfe71e3c36028cdf) |
 | **Slovakian** | None | No | Unknown |
-| **Spanish** | EduaGdO (Discord) aka resadent (Git) | **1.6.0** | [Jan 23th, 2020](https://github.com/PCSX2/pcsx2/commit/6ef0e9452046322cb01b68bf9f90e755a2ddd1d2) |
+| **Spanish** | IlDucci | **1.7.0** | [Jun 24th, 2020](https://github.com/PCSX2/pcsx2/commit/2365e4ff7f050c6b3c028d07e44e3767f7980b98) |
 | **Swedish** | pgert | 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) | 
 | **Thai** | None | 1.3.1 dev | [Sept 21st, 2013](https://github.com/PCSX2/pcsx2/commit/39491f789b9ce60bc47f8871a7e35886c3e4ff2a) | 
 | **Turkish** | JudgeJE (Discord) | **1.6.0** | [Jan 17th, 2020](https://github.com/PCSX2/pcsx2/commit/8e420fe39bac6a6c417e1b868a2ffdec3c03d0fb) |
