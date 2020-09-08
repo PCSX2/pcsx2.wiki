@@ -282,3 +282,18 @@ make -j10
 make install
 cd ../bin
 ```
+## How to compile PCSX2 in 2020 (Gentoo & Derivatives):
+```
+sudo emerge -av net-libs/libpcap x11-libs/wxGTK media-libs/libsoundtouch dev-libs/libaio \
+media-libs/libsdl2 app-arch/lzma net-libs/libpcap dev-libs/libxml2
+
+git clone https://github.com/PCSX2/pcsx2.git
+cd pcsx2 && mkdir build && cd build
+
+cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_REPLAY_LOADERS=TRUE -DCMAKE_BUILD_PO=FALSE -DGTK3_API=TRUE \
+	-DPACKAGE_MODE=TRUE -DwxWidgets_CONFIG_EXECUTABLE="/usr/lib64/wx/config/gtk3-unicode-3.0-gtk3" ..
+
+make -j$(nproc --all)
+make install
+cd ../bin
+```
