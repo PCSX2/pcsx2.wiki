@@ -291,7 +291,8 @@ git clone https://github.com/PCSX2/pcsx2.git
 cd pcsx2 && mkdir build && cd build
 
 cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_REPLAY_LOADERS=TRUE -DCMAKE_BUILD_PO=FALSE -DGTK3_API=TRUE \
-	-DPACKAGE_MODE=TRUE -DwxWidgets_CONFIG_EXECUTABLE="/usr/lib64/wx/config/gtk3-unicode-3.0-gtk3" ..
+	-DwxWidgets_CONFIG_EXECUTABLE="/usr/lib64/wx/config/gtk3-unicode-3.0-gtk3" \
+	-DPACKAGE_MODE=TRUE -DCMAKE_INSTALL_PREFIX=/usr ..
 
 make -j$(nproc --all)
 make install
