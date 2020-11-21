@@ -1,7 +1,6 @@
 | Language | Translators/Last Translator | GUI version | Last Updated |
 | ---------| ----------- | ----------- | -------------|
 | **Arabic** | roxas0zero | **1.6.0** | [April 14th, 2020](https://github.com/PCSX2/pcsx2/commit/58f5a5b915915293b90e7e8f34c33f9c0424d1e8) |
-| **Bulgarian** | Zuchter (Discord) | No | Unknown |
 | **Catalan** | Dokman | 1.4.0 | [Jan 17th, 2016](https://github.com/PCSX2/pcsx2/commit/522ca272438b51766966e478a584048073943c69) |
 | **Chinese (Simplified)** | KazushiMe | 1.5.0 dev | [April 23rd, 2017](https://github.com/PCSX2/pcsx2/commit/201c9cd2a449128ee19d01983a0241fae849c03d) |
 | **Chinese (Traditional)** | hhhhhojeihsu | **1.6.0** | [Jan 21th, 2020](https://github.com/PCSX2/pcsx2/commit/5aef5030d778ee2c91eea1ab57dda25da6469179) |
