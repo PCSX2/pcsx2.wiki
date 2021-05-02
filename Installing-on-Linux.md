@@ -280,7 +280,7 @@ This will build the package, automatically installing all dependencies. It will 
 ```
 sudo apt remove gcc-9 g++-9
 
-sudo apt install sudo apt install cmake g++-10-multilib libaio-dev libasound2-dev libcairo2-dev libegl-dev \
+sudo apt install cmake g++-10-multilib libaio-dev libasound2-dev libcairo2-dev libegl-dev \
         libegl1-mesa-dev libgdk-pixbuf2.0-dev libgirepository-1.0-1 libgl-dev libgl1-mesa-dev libgl1-mesa-dri \
         libgl1 libgles-dev libgles-dev libgles2-mesa-dev libglib2.0-dev libglu1-mesa-dev libglu1-mesa libglvnd-dev \
         libglx-dev libglx-mesa0 libglx0 libgtk-3-dev libgtk2.0-dev libharfbuzz-dev libllvm10 liblzma-dev libpango1.0-dev \
