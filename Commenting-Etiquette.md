@@ -16,5 +16,4 @@ There are a few rules an guidelines that we all need to follow in order for this
   * If you find yourself thinking that the PCSX2 Team is some group of irrational dictators who delete posts simply because we don't like your opinion, then you _probably shouldn't be posting._
 
    [1]: https://github.com/PCSX2/pcsx2/issues
-   [2]: http://forums.pcsx2.net
-  
+   [2]: https://forums.pcsx2.net
