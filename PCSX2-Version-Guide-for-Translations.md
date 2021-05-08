@@ -31,5 +31,3 @@
 | **Swedish** | pgert | 1.5.0 dev | [May 25th, 2019](https://github.com/PCSX2/pcsx2/pull/2969/commits/da94400b16844ff632cc456836ecfbbf708732ea) | 
 | **Thai** | None | 1.3.1 dev | [Sept 21st, 2013](https://github.com/PCSX2/pcsx2/commit/39491f789b9ce60bc47f8871a7e35886c3e4ff2a) | 
 | **Turkish** | JudgeJE (Discord) | **1.6.0** | [Jan 17th, 2020](https://github.com/PCSX2/pcsx2/commit/8e420fe39bac6a6c417e1b868a2ffdec3c03d0fb) |
-
-
