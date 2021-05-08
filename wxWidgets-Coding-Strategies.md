@@ -91,7 +91,7 @@ The simple rule is to not use any windows or linux specific code unless absolute
 
 ### There are two ways to handle separate Windows and Linux implementations
 
-  * Create two separate files, one under /Windows and one under /Linux, that each implement a function as according to the platform needs._(preferred)_
+  * Create two separate files, one under /Windows and one under /Linux, that each implement a function as according to the platform needs. _(preferred)_
   * Use inline #ifdefs to separate behavior. _(useful for very simple/short differences)_
 
 As noted, it's generally preferred to create implementations in platform specific files over using `#ifdef`. This helps keep code much cleaner and saner, and is more friendly toward code editors/IDEs as well (most editors handle `#ifdef` poorly, either failing to gray out the unused defines, or by enforcing an ugly tabbing layout that is only suited to function-level codeblock removal). When using platform specific files it's usually preferred to have each filename assigned the platform's tag. Example:
