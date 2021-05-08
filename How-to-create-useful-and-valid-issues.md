@@ -5,9 +5,9 @@ Unfortunately, most people just want their games fixed and simply post some imag
 You must make sure that **all speed hacks are off** and always check that your testing system is stable (for example not overheating, no unstable overclock, etc.)
 
 Here are some links so you can easily find older versions to test:
-* Current GIT builds: http://buildbot.orphis.net/pcsx2/index.php?m=fulllist
-* Old legacy SVN builds: http://buildbot.orphis.net/pcsx2svn/index.php?m=fulllist
-* Old PCSX2 stable releases : http://pcsx2.net/download/releases/archive-download.html
+* Current GIT builds: https://buildbot.orphis.net/pcsx2/index.php?m=fulllist
+* Old legacy SVN builds: https://buildbot.orphis.net/pcsx2svn/index.php?m=fulllist
+* Old PCSX2 stable releases: https://pcsx2.net/download/releases/archive-download.html
 
 So here are 2 example issues for you, so you can copy/paste this template and use it on your own issue. One is for a core problem and another for a graphics problem.
 
@@ -37,13 +37,12 @@ GPU: Gigabyte Geforce GTX660 Windforce OC 2GB
 OS: Windows 7 SP1 (32-bit or 64-bit)
 
 - Other comments: Some forum member discovered a way to import the data by merging the 2 discs in one ISO which partially works here:
-http://forums.pcsx2.net/Thread-Dynasty-Warriors-XL-problem-SOLVED
+https://forums.pcsx2.net/Thread-Dynasty-Warriors-XL-problem-SOLVED
 In general it looks like the ELF of the switched disc isn't detected properly.
 
 ***
 
 Graphics issue:
-
 
 Issue title:  Rule of Rose NTSC - SLUS-21448 - Black videos in GSdx hardware renderers
 
