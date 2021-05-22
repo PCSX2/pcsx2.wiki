@@ -312,11 +312,11 @@ sudo update-alternatives --install /usr/bin/cc  cc  /usr/bin/gcc 30
 sudo update-alternatives --install /usr/bin/c++ c++ /usr/bin/g++ 30
 
 git clone https://github.com/PCSX2/pcsx2.git
-mkdir pcsx2/build && cd build
+mkdir pcsx2/build && cd pcsx2/build
 git submodule init
 git submodule update
 
-cmake -D CMAKE_BUILD_TYPE=Release -D BUILD_REPLAY_LOADERS=TRUE -D CMAKE_BUILD_PO=FALSE -D GTK3_API=TRUE ..
+cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_REPLAY_LOADERS=TRUE -DCMAKE_BUILD_PO=FALSE -DGTK3_API=TRUE -DDISABLE_SETCAP=TRUE ..
 
 make -j$(nproc)
 make install
@@ -330,7 +330,7 @@ sudo emerge -av net-libs/libpcap x11-libs/wxGTK media-libs/libsoundtouch dev-lib
 media-libs/libsdl2 app-arch/lzma net-libs/libpcap dev-libs/libxml2
 
 git clone https://github.com/PCSX2/pcsx2.git
-mkdir pcsx2/build && cd build
+mkdir pcsx2/build && cd pcsx2/build
 
 cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_REPLAY_LOADERS=TRUE -DCMAKE_BUILD_PO=FALSE -DGTK3_API=TRUE \
 	-DwxWidgets_CONFIG_EXECUTABLE="/usr/lib64/wx/config/gtk3-unicode-3.0-gtk3" \
