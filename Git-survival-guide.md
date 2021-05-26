@@ -46,6 +46,11 @@ Please note that master is actually the default branch
 * Deletes all stale remote-tracking branches under `<remote>`: git remote prune `<remote>`
 * List merged branch (safe to delete): git branch --merged
 
+### Updating submodules
+
+* Clone with submodule: `git clone --recursive -submodules`
+* If already cloned: `git submodule update --init --recursive`
+
 # Git use case example
 
 ### Branch management
