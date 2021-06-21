@@ -9,7 +9,7 @@ NOTE: Only 32-bit architectures are supported, or distributions that allow the i
 5. [OpenSUSE Tumbleweed](#opensuse-tumbleweed)
 6. [Ubuntu PPA](#ubuntu-ppa)
 7. [Arch Linux](#arch-linux)
-8. [Ubuntu 20.04](#how-to-compile-pcsx2-in-2021-ubuntu-2004)
+8. [Ubuntu 20.04 64bit](#how-to-compile-pcsx2-in-2021-ubuntu-2004)
 9. [Gentoo](#how-to-compile-pcsx2-in-2020-gentoo--derivatives)
 
 ## Introduction
@@ -292,7 +292,7 @@ makepkg -csi
 This will build the package, automatically installing all dependencies. It will then prompt for your password to install the package with pacman. 
 
 
-## How to compile PCSX2 in 2021 (Ubuntu 20.04)
+## How to compile PCSX2 in 2021 (Ubuntu 20.04) (64bit)
 
 <!---   I've wasted more time than I'd like to admit searching for this   -->
 ```
