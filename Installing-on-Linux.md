@@ -323,6 +323,10 @@ make install
 cd ../bin
 ```
 
+## How to compile PCSX2 in 2021 (Fedora)
+
+See [the latest instructions on the PCSX2 wiki](https://wiki.pcsx2.net/PCSX2_Documentation/Compiling_on_Linux).
+
 ## How to compile PCSX2 in 2020 (Gentoo & Derivatives):
 
 ```
