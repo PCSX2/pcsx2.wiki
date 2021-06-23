@@ -10,7 +10,8 @@ NOTE: Only 32-bit architectures are supported, or distributions that allow the i
 6. [Ubuntu PPA](#ubuntu-ppa)
 7. [Arch Linux](#arch-linux)
 8. [Ubuntu 20.04 64bit](#how-to-compile-pcsx2-in-2021-ubuntu-2004)
-9. [Gentoo](#how-to-compile-pcsx2-in-2020-gentoo--derivatives)
+9. [Fedora](#how-to-compile-pcsx2-in-2021-fedora)
+10. [Gentoo](#how-to-compile-pcsx2-in-2020-gentoo--derivatives)
 
 ## Introduction
 
