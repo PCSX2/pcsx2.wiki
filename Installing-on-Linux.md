@@ -276,7 +276,7 @@ sudo pacman -S pcsx2
 
 Add or uncomment the following lines in `/etc/pacman.conf`:
 ```
-[Multilib]
+[multilib]
 Include = /etc/pacman.d/mirrorlist
 ```
 Refresh the package list and update:
