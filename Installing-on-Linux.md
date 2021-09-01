@@ -19,7 +19,7 @@ This is intended to give you an idea of how to compile PCSX2 from Git in Linux. 
 
 ## CMake Build System
 
-### Debian/Ubuntu build dependencies
+### Debian/Ubuntu build dependencies (32bit) 
 
 #### Enable 32-bit libraries
 
