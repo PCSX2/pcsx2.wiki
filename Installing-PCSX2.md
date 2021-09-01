@@ -19,7 +19,7 @@ The PCSX2 Team recommends that if all you are concerned with is playing games th
 
 See Also: [Installing on Linux](https://github.com/PCSX2/pcsx2/wiki/Installing-on-Linux)
 
-### Binaries
+## Binaries
 
 | System  | Type      | Version      | Link                                                         | Notes                                                        |
 | ------- | --------- | ------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
