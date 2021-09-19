@@ -46,14 +46,6 @@ You're welcome to the [Linux contribution thread](https://forums.pcsx2.net/Threa
 * Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, port OSD from OGL, etc.) 
 * Gameplay recording (so far, framebuffer is dumped every frame)
 
-### zzogl (plugin is kinds of dropped)
-
-* Reduce OpenGL requirement to 3.3 with OpenGL 4 extension
-* Use multibind
-* Fix EGL
-* Port GLSL to window
-* Drop old GLSL backend (and much later Nvidia CG)
-
 ### Debian package
 
 * Needs a refresh to the latest standard
