@@ -2,7 +2,7 @@ Since GitHub has a very nice issue feature with labeling and tracking, we really
 
 Unfortunately, most people just want their games fixed and simply post some image of the problem or some vague description, which are both completely useless to the developers.
 
-You must make sure that **all speed hacks are off** and always check that your testing system is stable (for example not overheating, no unstable overclock, etc.)
+You must make sure that **all speed hacks are off** (default settings with balanced preset is fine) and always check that your testing system is stable (for example not overheating, no unstable overclock, etc.)
 
 Here are some links so you can easily find older versions to test:
 * Current GIT builds: https://buildbot.orphis.net/pcsx2/index.php?m=fulllist
