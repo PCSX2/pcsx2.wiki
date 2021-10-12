@@ -9,7 +9,7 @@
 ![](https://i.imgur.com/QA5oBiL.png)
 
 ## Linux (AppImage)
-- After extracting the `.AppImage` file, you may need to make the file executable. A few ways to do this:
+- You will likely have to make the AppImage file executable. There are a few ways to do this:
   - Right-click and make it executable
   - In a terminal, run `chmod +x <path-to-AppImage-file>`
 - You should be able to open the file like any other application.
