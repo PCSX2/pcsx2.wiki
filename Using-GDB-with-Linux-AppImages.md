@@ -1,4 +1,4 @@
-# Using GDB with Linux AppImages (32 bit and 64 bit)
+## Using GDB with Linux AppImages (32 bit and 64 bit)
 
 This guide is useful if for example you'd like to debug a 32 bit crash but cannot build a 32 bit PCSX2.
 
