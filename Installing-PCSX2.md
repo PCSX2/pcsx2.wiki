@@ -25,8 +25,8 @@ See Also: [Installing on Linux](https://github.com/PCSX2/pcsx2/wiki/Installing-o
 | ------- | --------- | ------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Windows | installer | stable       | [link](https://pcsx2.net/download/releases/windows.html)     | select "Stand Alone Installer"                               |
 | Windows | portable  | stable       | [link](https://pcsx2.net/download/releases/windows.html)     | select "Windows Binary"                                      |
-| Windows | portable  | dev          | [link](https://buildbot.orphis.net/pcsx2/index.php)          | select the top download from the list                        |
-| Linux   | appimage  | dev          | [link](https://github.com/PCSX2/pcsx2/actions/workflows/linux-workflow.yml?query=branch%3Amaster) | select the top item in the list and download the 64 bit artifact (requires Github account) |
+| Windows | portable  | dev          | [link](https://github.com/PCSX2/pcsx2/releases)          | select the top download from the list                        |
+| Linux   | appimage  | dev          | [link](https://github.com/PCSX2/pcsx2/releases) | select the top item in the list and download the 64 bit artifact|
 | macos   | App       | dev (branch) | [link](https://forums.pcsx2.net/Thread-Native-Mac-Testing-Build) | unofficial build provided by PCSX2 dev TellowKrinkle         |
 
 
