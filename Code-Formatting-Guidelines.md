@@ -14,9 +14,9 @@ Besides being obscenely ugly, this naming convention is totally impractical for 
 
 **Just don't do it. _Ever._**
 
-## Topic 2: Using PCSX2 and wxWidgets base types instead of C/C++ atomic types.
+## Topic 2: Using PCSX2 base types instead of C/C++ atomic types.
 
-Most of the time you want to use either PCSX2 or wxWidgets cross-platform types in the place of C++ atomic types. Most of the common types are:
+Most of the time you want to use either PCSX2 cross-platform types in the place of C++ atomic types. Most of the common types are:
 ```C++
 u8, s8, u16, s16, u32, s32, u64, s64, u128, s128, uptr, sptr
 ```
@@ -25,6 +25,8 @@ These types ensure consistent operand sizes on all compilers and platforms, and 
 Note that using the C++ atomic types `float` and `double` are acceptable, and that there are no defined alternatives at this time.
 
 **Special note:** PCSX2-specific types `uptr` and `sptr` are meant to be integer-typed containers for pointer addresses, and should be used in situations where pointer arithmetic is needed. `uptr/sptr` definitions are not type safe and `void*` or `u8*` should be used for parameter passing instead, when possible.
+
+wxWidgets base types are no longer preferred, and should be avoided when possible, though they can be used as needed when dealing with gui code.
 
 ## Topic 3: Do not use `private` class members; use `protected` instead.
 
