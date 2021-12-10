@@ -269,6 +269,7 @@ sudo pacman -S pcsx2
 ```
 
 ### Aur
+Note that pcap functionality will be enabled on AUR for netplay use.
 
 Clone the AUR package, then cd to the correct folder, make and install the package:
 ```
