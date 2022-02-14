@@ -315,6 +315,7 @@ cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_REPLAY_LOADERS=TRUE -DCMAKE_BUILD_PO=FA
 make -j$(nproc)
 make install
 cd ../bin
+./pcsx2
 ```
 
 ## How to compile PCSX2 in 2021 (Fedora)
