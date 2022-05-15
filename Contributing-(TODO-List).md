@@ -43,7 +43,7 @@ You're welcome to the [Linux contribution thread](https://forums.pcsx2.net/Threa
 
 ### GSdx
 
-* Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, port OSD from OGL, etc.) 
+* Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, etc.) 
 * Gameplay recording (so far, framebuffer is dumped every frame)
 
 ### Debian package
@@ -55,7 +55,5 @@ You're welcome to the [Linux contribution thread](https://forums.pcsx2.net/Threa
 
 Those features will require a lot of work, and an organized long-term effort.
 * PS2 ROM re-implementation (wrongly named HLE BIOS)
-* 64-bit port (32-bit yields better performance for the moment)
 * Android X86 port
 * Linux ARM port
-* MacOS support
