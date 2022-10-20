@@ -10,6 +10,7 @@ Run the python script to generate a baseline:
 ```
 python test_run_dumps.py -runner path\to\baseline\pcsx2-gsrunnerx64-avx2.exe -dumpdir path\to\dump\baseline -gsdir path\to\gs\dumps -renderer dx11
 ```
+Note: Renderer options are 'auto', 'dx11', 'dx12', 'gl', 'vulkan' or 'sw'
 
 Compile the build with the changes you want to test.
 
