@@ -12,10 +12,12 @@ python test_run_dumps.py -runner path\to\baseline\pcsx2-gsrunnerx64-avx2.exe -du
 ```
 
 Compile the build with the changes you want to test.
+
 Run the python script again to generate a test set:
 ```
 python test_run_dumps.py -runner path\to\modified\pcsx2-gsrunnerx64-avx2.exe -dumpdir path\to\dump\modified -gsdir path\to\gs\dumps -renderer dx11
 ```
+Note: Renderer options are 'auto', 'dx11', 'dx12', 'gl', 'vulkan' or 'sw'
 
 Now, you can compare them:
 ```
