@@ -3,7 +3,7 @@ The OSD contains a lot of acronyms and abbreviations which can be confusing to u
 ### Statistics (Usually in the top right)
 
 Hardware Mode:
-
+```
 HC = Hash Cache size (in MB)
 P = Primitives
 D = GS(PS2) Draws
@@ -12,18 +12,18 @@ B = Barriers
 RB = Readbacks
 TC = Texture Copies
 TU = Texture Uploads
-
+```
 Software:
-
+```
 S = Syncs
 P = Polygons
 D = Draws
 U = Texture Swizzling (for storing data in the correct format in GS memory)
 D = Texture DeSwizzling (for reading textures out of GS memory)
 mpps = Million pixels per second
-
+```
 ### Settings (Usually in the bottom right)
-
+```
 CR = EE Cycle Rate
 CS = EE Cycle Skip
 FCDVD = Fast CDVD Enabled
@@ -50,4 +50,4 @@ HPO = Half-Pixel Offset
 RS = Round Sprite
 TCO = Texture Offsets
 CSBW = CPU Sprite Render BW
-SD = Skip Draw
+SD = Skip Draw```
