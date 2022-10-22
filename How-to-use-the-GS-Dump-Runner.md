@@ -6,9 +6,11 @@ The GS dump runner is designed to automatically run and compare a large number o
 
 To use:
 
+Note: You can add the parameter `-parallel 4` as a parameter for it to run multiple dumps at once (preferred), replace 4 with the number you want to do at once, but this is the recommended value.
+
 Run the python script to generate a baseline:
 ```
-python test_run_dumps.py -runner path\to\baseline\pcsx2-gsrunnerx64-avx2.exe -dumpdir path\to\dump\baseline -gsdir path\to\gs\dumps -renderer dx11
+python test_run_dumps.py -runner path\to\baseline-build\pcsx2-gsrunnerx64-avx2.exe -dumpdir path\to\results\baseline -gsdir path\to\gs\dumps -renderer vulkan
 ```
 Note: Renderer options are 'auto', 'dx11', 'dx12', 'gl', 'vulkan' or 'sw'
 
@@ -16,13 +18,13 @@ Compile the build with the changes you want to test.
 
 Run the python script again to generate a test set:
 ```
-python test_run_dumps.py -runner path\to\modified\pcsx2-gsrunnerx64-avx2.exe -dumpdir path\to\dump\modified -gsdir path\to\gs\dumps -renderer dx11
+python test_run_dumps.py -runner path\to\modified-build\pcsx2-gsrunnerx64-avx2.exe -dumpdir path\to\results\modified -gsdir path\to\gs\dumps -renderer vulkan
 ```
 Note: Renderer options are 'auto', 'dx11', 'dx12', 'gl', 'vulkan' or 'sw'
 
 Now, you can compare them:
 ```
-python test_check_dumps.py -baselinedir path\to\dump\baseline -testdir path\to\dump\modified changes.html
+python test_check_dumps.py -baselinedir path\to\results\baseline -testdir path\to\results\modified changes.html
 ```
 
 It will log any different frames to both the terminal, as well as the HTML file you specify. It ain't pretty, but it gets the job done.
