@@ -6,7 +6,7 @@ The GS dump runner is designed to automatically run and compare a large number o
 
 To use:
 
-Note: You can add the parameter `-parallel 4` as a parameter for it to run multiple dumps at once (preferred), replace 4 with the number you want to do at once, but this is the recommended value.
+Note: You can add the `-parallel 4` as a parameter for it to run multiple dumps at once (preferred), replace 4 with the number you want to do at once, but this is the recommended value.
 
 Run the python script to generate a baseline:
 ```
