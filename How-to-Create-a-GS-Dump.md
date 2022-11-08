@@ -12,8 +12,9 @@ Use the key combination `Shift + F8`
 GS dumps are saved to the /snaps folder.
 - If you used the PCSX2 installer, you will find it in `Documents/PCSX2`.
 - If you are using a nightly build, you will find it next to the PCSX2 executable.
+- If you are using Linux and QT, the default directory is `$HOME/.config/PCSX2/`
 
+----
 **Your graphics settings DO NOT affect the dump, and you will not need to change renderers, hardware fixes or any other settings.**
 
-More information on the PCSX2 forums:
-https://forums.pcsx2.net/Thread-How-to-create-a-proper-GS-dump
+More information is available on the [PCSX2 forums](https://forums.pcsx2.net/Thread-How-to-create-a-proper-GS-dump)
