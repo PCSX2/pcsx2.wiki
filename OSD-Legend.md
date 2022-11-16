@@ -50,4 +50,5 @@ HPO = Half-Pixel Offset
 RS = Round Sprite
 TCO = Texture Offsets
 CSBW = CPU Sprite Render BW
-SD = Skip Draw```
+SD = Skip Draw
+```
