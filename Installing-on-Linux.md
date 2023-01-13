@@ -80,8 +80,14 @@ cmake .. <other options>
 
 #### Do the compilation:
 
+Either:
 ```
-make 
+make -j <jobs. Should be the number of cores you have. 4/6'll probably be fine>
+```
+
+or, if you are a ninja, or at least using ninja:
+```
+ninja
 ```
 
 ### Reporting CMake bugs
@@ -249,12 +255,27 @@ makepkg -csi
 ```
 This will build the package, automatically installing all dependencies. It will then prompt for your password to install the package with pacman.
 
-Alternatively use an AUR helper like yay
+Alternatively use an AUR helper like yay or paru
 
 ```
 yay -S pcsx2-git
 ```
+## On to some outdated stuff!!##
 
+Note, it is 2023, not 2021. Both 2021 sets of instructions are outdated, as they are for wx builds. Leaving until they can be properly updated to qt 6, as most of the list of dependencies should be useful.
+
+For Ubuntu 22.04+, I'd suggest:
+apt install qt6-base-dev qt6-base-private-dev qt6-tools-dev qt6-tools-dev-tools qt6-l10n-tools
+
+For 20.04, probably this:
+sudo add-apt-repository ppa:okirby/qt6-backports
+sudo apt-get update
+apt install qt6-base-dev qt6-base-private-dev qt6-tools-dev qt6-tools-dev-tools qt6-l10n-tools
+
+And Fedora'd be something like:
+yum install qt6-qtbase-devel qt6-qtbase-private-devel qt6-qttools-devel
+
+All of those worked at some point, but haven't been tested recently.
 
 ## How to compile PCSX2 in 2021 (Ubuntu 20.04) (64bit)
 
