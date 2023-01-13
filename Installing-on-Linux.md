@@ -20,18 +20,27 @@ This is intended to give you an idea of how to compile PCSX2 from Git in Linux. 
 
 #### Build system
 
-`gcc`, `cmake` 
+You need:
+`gcc`, `cmake`, `git`
 
-#### Libaries. Note that wxgtk3 is AUR only. Depencies may change in the future
+Optionally, you can build with:
 
-`libaio` `libpng` `portaudio` `sdl2` `soundtouch` `wxgtk3` `libx11` `xz` `libsamplerate`
+`clang`, `lld`, & `ninja`
+
+#### Libraries. Dependencies may change in the future
+
+`libaio` `libpng` `sdl2` `soundtouch` `libx11` `xz`
 
 ### Using CMake
 
 #### Basic mode: straightforward compilation
 
-Run the `build.sh` script.
-You can view the available options with `build.sh -help`
+Use one of the cmake presets:
+`mkdir build && cd build && cmake --preset=<preset> ..` and then either `make -j <cores>` or `ninja`, depending on the preset.
+
+For gcc and make, use `gcc-debug`, `gcc-devel`, or `gcc-release`.
+For gcc and ninja, use `gcc-debug-ninja`, `gcc-devel-ninja`, or `gcc-release-ninja`.
+For clang, lld, and ninja, use `clang-debug`, `clang-devel`, or `clang-release`. This is currently the only lto preset.
 
 #### Expert mode: CMake build parameters
 
@@ -40,8 +49,7 @@ Basic parameters:
   - `Release`: Best in speed, but provides little or no debug/crash info.
   - `Devel`: Adds detailed trace logging abilities, but still lacks debug/crash info.
   - `Debug`: No compiler optimizations. Very good for debug/crash info but also very slow.
-- Follow XDG standard : `-DXDG_STD=TRUE`
-- Build all plugins (not much use): `-DEXTRA_PLUGINS=TRUE`
+- Follow XDG standard : `-DUSE_LEGACY_USER_DIRECTORY=TRUE`
 
 Expert parameters (not supported, the best is to use the default options):
 - Tune C flags : `-DUSER_CMAKE_C_FLAGS:STRING="cflags"`
@@ -52,23 +60,11 @@ Expert debugging parameters (typical developer-only option):
 - Build GS replayer: `-DBUILD_REPLAY_LOADERS=TRUE`
 - Use Address Sanitizer: `-DUSE_ASAN=TRUE`
 
-Experimental parameters (not supported, the best is to use the default options):
-- zzogl: Use GLSL for shading instead of Nvidia CG : `-DGLSL_API=TRUE`
-- zzogl: Use EGL instead of GLX : `-DEGL_API=TRUE`
-- GSdx: Use OpenGL ES3.1 instead of pure openGL : `-DGLES_API=TRUE` 
-- Use SDL1.2 (use if wxWidgets is linked against SDL1) : `-DSDL2_API=FALSE`
-- Use GTK3 (wxWidgets must be built with GTK3 support) : `-DGTK3_API=TRUE`
-- Use Clang (works) : `-DUSE_CLANG=TRUE`
-- 64-bit support (nothing work): `-D64BIT_BUILD_DONT_WORK=TRUE`
-
 Expert options for package creation:
 - Enable package mode : follow the FHS for distribution `-DPACKAGE_MODE=TRUE`
-- Plugin install path in package mode : `-DPLUGIN_DIR="/usr/lib/pcsx2"`
 - GameDB install path in package mode : `-DGAMEINDEX_DIR="/usr/share/games/pcsx2"`
 - Documentation install path in package mode : `-DDOC_DIR="/usr/share/doc/pcsx2"`
 - GLSL shader install directory : `-DGLSL_SHADER_DIR="/usr/share/games/pcsx2"`
-- Update po (translation file) : `-DCMAKE_BUILD_PO=TRUE`
-- Rebuild shader : `-DREBUILD_SHADER=TRUE`
 - Disable AVX: `-DDISABLE_ADVANCE_SIMD=TRUE`
 - Enable/disable the stipping : `-DCMAKE_BUILD_STRIP=TRUE|FALSE`
   - `TRUE`: Remove debugging information.
@@ -86,12 +82,6 @@ cmake .. <other options>
 
 ```
 make 
-```
-
-#### Install files:
-
-```
-make install 
 ```
 
 ### Reporting CMake bugs
