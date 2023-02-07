@@ -8,13 +8,22 @@ To use:
 
 Note: You can add the `-parallel 4` as a parameter for it to run multiple dumps at once (preferred), replace 4 with the number you want to do at once, but this is the recommended value.
 
+To use hardware hacks by using the `-renderhacks` parameter followed by the following
+
+af = AutoFlush
+cpufb = CPU Framebuffer Conversion
+dds = Disable Depth Support
+dpi = Disable Partial Invalidation
+dsf = Disable Safe Features
+tinrt = Texture in Render Target
+
+You can string them together like `afcpufbddsdpidsftinrt` and it will split them out.
+
 Run the python script to generate a baseline:
 ```
 python test_run_dumps.py -runner path\to\baseline-build\pcsx2-gsrunnerx64-avx2.exe -dumpdir path\to\results\baseline -gsdir path\to\gs\dumps -renderer vulkan
 ```
 Note: Renderer options are 'auto', 'dx11', 'dx12', 'gl', 'vulkan' or 'sw'
-
-Compile the build with the changes you want to test.
 
 Run the python script again to generate a test set:
 ```
