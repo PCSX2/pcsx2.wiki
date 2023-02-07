@@ -10,12 +10,12 @@ Note: You can add the `-parallel 4` as a parameter for it to run multiple dumps 
 
 To use hardware hacks by using the `-renderhacks` parameter followed by the following
 
-af = AutoFlush
-cpufb = CPU Framebuffer Conversion
-dds = Disable Depth Support
-dpi = Disable Partial Invalidation
-dsf = Disable Safe Features
-tinrt = Texture in Render Target
+* af = AutoFlush
+* cpufb = CPU Framebuffer Conversion
+* dds = Disable Depth Support
+* dpi = Disable Partial Invalidation
+* dsf = Disable Safe Features
+* tinrt = Texture in Render Target
 
 You can string them together like `afcpufbddsdpidsftinrt` and it will split them out.
 
