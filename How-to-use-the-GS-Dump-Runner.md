@@ -16,8 +16,9 @@ To use hardware hacks by using the `-renderhacks` parameter followed by the foll
 * dpi = Disable Partial Invalidation
 * dsf = Disable Safe Features
 * tinrt = Texture in Render Target
+* plf = Preload Frame Data
 
-You can string them together like `afcpufbddsdpidsftinrt` and it will split them out.
+You can string them together like `afcpufbddsdpidsftinrtplf` and it will split them out.
 
 Run the python script to generate a baseline:
 ```
