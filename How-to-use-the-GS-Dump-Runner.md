@@ -18,7 +18,7 @@ To use hardware hacks by using the `-renderhacks` parameter followed by the foll
 * tinrt = Texture in Render Target
 * plf = Preload Frame Data
 
-You can string them together like `afcpufbddsdpidsftinrtplf` and it will split them out.
+You can string them together like `afcpufbddsdpidsftinrtplf` or separate with commans/colons and it will split them out.
 
 Run the python script to generate a baseline:
 ```
