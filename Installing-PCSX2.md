@@ -23,12 +23,11 @@ See Also: [Installing on Linux](https://github.com/PCSX2/pcsx2/wiki/Installing-o
 
 | System  | Type      | Version      | Link                                                         | Notes                                                        |
 | ------- | --------- | ------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Windows | Installer | stable       | [link](https://pcsx2.net/downloads)     | select "Latest Stable" then the installer                               |
-| Windows | Portable  | stable       | [link](https://pcsx2.net/downloads)     | select "Latest Stable" then portable                                     |
-| Windows | Portable  | dev          | [link](https://pcsx2.net/downloads)          | select "Latest Nightly" then the Windows version                        |
-| Linux   | Appimage  | dev          | [link](https://pcsx2.net/downloads) | select "Latest Nightly" then the Linux version                  
-|
-| MacOS   | App       | dev          | [link](https://pcsx2.net/downloads) | select "Latest Nightly" then the MacOS version                              |
+| Windows | Installer | stable       | [link](https://pcsx2.net/downloads) | select "Latest Stable" then the installer        |
+| Windows | Portable  | stable       | [link](https://pcsx2.net/downloads) | select "Latest Stable" then portable             |
+| Windows | Portable  | dev          | [link](https://pcsx2.net/downloads) | select "Latest Nightly" then the Windows version |
+| Linux   | Appimage  | dev          | [link](https://pcsx2.net/downloads) | select "Latest Nightly" then the Linux version   |
+| MacOS   | App       | dev          | [link](https://pcsx2.net/downloads) | select "Latest Nightly" then the MacOS version   |
 
 
 
