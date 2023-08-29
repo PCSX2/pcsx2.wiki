@@ -23,5 +23,6 @@ Reach out in the respective help channel in the [Discord](https://discord.com/in
 ## Compiling from Source
 
 If you'd prefer to compile from source, see the following articles:
-- [Windows](https://github.com/PCSX2/pcsx2/wiki/Setting-up-the-PCSX2-repository-on-Windows)
-- [Linux](https://github.com/PCSX2/pcsx2/wiki/Installing-on-Linux)
+- [Linux](https://github.com/PCSX2/pcsx2/wiki/10-Building-on-Linux)
+- [Mac](https://github.com/PCSX2/pcsx2/wiki/11-Building-on-MacOS)
+- [Windows](https://github.com/PCSX2/pcsx2/wiki/12-Building-on-Windows)
