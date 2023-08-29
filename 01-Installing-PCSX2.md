@@ -28,7 +28,4 @@ A lot of changes have been made since the last stable release, so performance an
 | Fedora   | dnf (via rpmfusion) | `sudo dnf install pcsx2`     | stable  | [link](https://admin.rpmfusion.org/pkgdb/package/nonfree/pcsx2/) |
 | OpenSUSE | zypper              | `zypper in pcsx2`            | stable  | [link](https://software.opensuse.org/package/pcsx2)          |
 
-See Also: [Installing on Linux](https://github.com/PCSX2/pcsx2/wiki/Installing-on-Linux)
-
-
-
+See Also: [Building on Linux](https://github.com/PCSX2/pcsx2/wiki/10-Building-on-Linux)
