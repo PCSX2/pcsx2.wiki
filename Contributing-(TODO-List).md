@@ -46,14 +46,8 @@ You're welcome to the [Linux contribution thread](https://forums.pcsx2.net/Threa
 * Implement DirectX features on OpenGL (and vice versa, if applicable)(video recording, etc.) 
 * Gameplay recording (so far, framebuffer is dumped every frame)
 
-### Debian package
-
-* Needs a refresh to the latest standard
-* Clean Debian/copyright => debmake -k
-
 ## Very long term features
 
 Those features will require a lot of work, and an organized long-term effort.
-* PS2 ROM re-implementation (wrongly named HLE BIOS)
 * Android X86 port
 * Linux ARM port
