@@ -1,6 +1,7 @@
 ## Should I use Nightly or Stable?
 
-We recommend using the latest nightly instead of the stable release.
+A lot of changes have been made since the last stable release, so performance and compatibility is much higher on the latest nightly builds, plus a new interface.  Unless you are running windows 8 or below or have a very old computer, we recommend using the nightly release.
+
 ## Package Managers
 
 **Note:** The packages here are not maintained officially by the pcsx2 team. Any bugs or issues using the package need to be submitted through their respective package maintainers.
