@@ -1,5 +1,5 @@
-# Main page:
-PCSX2 documentation is on our main wiki, [located here](http://wiki.pcsx2.net/index.php/PCSX2_Documentation).
+# Welcome to the PCSX2 GitHub Wiki!
+The GitHub Wiki is, as of this writing in 2023, the most up-to-date resource. Legacy documentation can be found in the [PCSX2 wiki](http://wiki.pcsx2.net/index.php/PCSX2_Documentation). If you have questions, the best place to ask is on our [Discord](https://discord.com/invite/TCz3t9k) or [forums](https://forums.pcsx2.net).
 
-# Translators:
-Languages supported by PCSX2 is [located here](PCSX2-Version-Guide-for-Translations).
+### For Translators
+Translations are done via [Crowdin](https://crowdin.com/project/pcsx2-emulator) then synchronized with GitHub.
