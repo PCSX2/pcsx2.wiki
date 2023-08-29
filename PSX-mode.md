@@ -1,3 +1,11 @@
+## Can PCSX2 run PSX games?
+
+PCSX2 can run some PSX (PS1) games but this feature is **highly experimental and not intended for general use**. Expect plenty of visual bugs, hangs and low compatibility in general.
+
+Instead, please consider using one of the many PSX emulators that already exist. We suggest [DuckStation](https://github.com/stenzek/duckstation/releases/tag/latest).
+
+-----
+
 This page documents the development of PSX backward compatibility in PCSX2.
 
 ## How the hardware does it (early consoles)
