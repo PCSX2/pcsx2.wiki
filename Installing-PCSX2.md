@@ -1,7 +1,6 @@
-## Should I use Development or Stable?
+## Should I use Nightly or Stable?
 
-The PCSX2 Team recommends that if all you are concerned with is playing games that you install the latest stable version. If you are interested in helping the development of PCSX2 by submitting bug reports, translations or just wanna use the latest and greatest but don't mind the occasional bug use the development builds.
-
+We recommend using the latest nightly instead of the stable release.
 ## Package Managers
 
 **Note:** The packages here are not maintained officially by the pcsx2 team. Any bugs or issues using the package need to be submitted through their respective package maintainers.
