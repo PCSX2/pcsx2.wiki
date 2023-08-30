@@ -1,8 +1,8 @@
-### ... or "How to post comments without making everyone else not like you."
+## ... or "How to post comments without making everyone else not like you."
 
 GitHub allows users to comment nearly everywhere. You can comment on issues, on commits, or even on one concrete line of a commit. This is a very powerful tool, but also has a great potential for abuse.
 
-## Keeping it real
+### Keeping it real
 
 The comment system is not a forum, and is generally _**not**_ for idle chat. Many of the devs have comments feeding directly into our inboxes, and a bunch of spam for smileys or statements like "make it faster plz" isn't what we consider a good time. So please be considerate.
 
