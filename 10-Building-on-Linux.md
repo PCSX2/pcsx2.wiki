@@ -1,3 +1,9 @@
+# Warning
+
+This page is likely out of date with the current process to build PCSX2. You should follow the same steps as our CI:
+ - https://github.com/PCSX2/pcsx2/blob/master/.github/workflows/linux_build_qt.yml
+ - https://github.com/PCSX2/pcsx2/tree/master/.github/workflows/scripts/linux
+
 ## Index
 
 1. [Introduction](#introduction)
