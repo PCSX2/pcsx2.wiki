@@ -16,3 +16,5 @@ Some games like [Mad Maestro!](https://en.wikipedia.org/wiki/Mad_Maestro!) and [
 
 The auto binding system doesn't fully support it, but the backend does.
 * Bind all your keys, then close PCSX2 and edit the inis to delete all the buttons and change all the axes from `-Axis##` or `+Axis##` to `FullAxis##`
+
+On Linux, you may need to [add udev rules to give PCSX2 access to the controller](https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration#On_Linux)
