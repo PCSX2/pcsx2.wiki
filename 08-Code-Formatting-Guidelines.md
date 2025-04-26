@@ -44,7 +44,8 @@ It is highly recommended to prefix protected class members with `m_`; such as `m
 void DoSomething() { Function1(); Function2(); var += 1; }
 
 // Good...
-void DoSomething() {
+void DoSomething()
+{
     Function1(); Function2();	var += 1;
 }
 ```
