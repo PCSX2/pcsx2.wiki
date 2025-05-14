@@ -13,7 +13,6 @@ There are a few rules an guidelines that we all need to follow in order for this
   * Statements like "please make it faster" or "please fix my game" are not acceptable and will be deleted.
   * Phrasing the statement as a question like "Will this make it faster?" or "Will this fix my game?" is not acceptable either, and will also be deleted.
   * If we delete your post, there was a good reason for it. Deleting posts without justification would be counter-productive, much the same way that allowing posts with no relevant content would also be counter-productive.
-  * If you find yourself thinking that the PCSX2 Team is some group of irrational dictators who delete posts simply because we don't like your opinion, then you _probably shouldn't be posting._
 
    [1]: https://github.com/PCSX2/pcsx2/issues
    [2]: https://forums.pcsx2.net
